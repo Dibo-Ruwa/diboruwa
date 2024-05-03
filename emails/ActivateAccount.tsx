@@ -52,6 +52,11 @@ const ActivateAccount: React.FC<Props> = ({ customerName, activationLink }) => {
         <p style={messageStyle}>
           If the button doesn&#39;t work, you can also copy and paste the following link into your browser&#39;s address bar:
           <br />
+          <a href={activationLink} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline", color: "blue" }}>
+          {activationLink} 
+        </a>
+
+          <br />
         </p>
         <p style={messageStyle}>Welcome to the Dibo Ruwa family!</p>
         <p style={messageStyle}>
