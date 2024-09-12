@@ -2106,7 +2106,7 @@ export const products: Product[] = [
   {
     id: "12",
     title: "Jolof Rice with Plantain and Goat meat",
-    price: 1100,
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706804954/Screenshot_from_2024-02-01_17-23-44_comph2.png",
     categories: ["Rice and grains"],
