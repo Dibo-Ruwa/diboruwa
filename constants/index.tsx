@@ -894,7 +894,7 @@ export const products: Product[] = [
     slug: "sp1",
     categories: ["Rice and Grains"],
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
     // discount: 0,
     extras: [
       {
@@ -2084,7 +2084,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp10",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   // {
   //   id: "11",
@@ -2097,13 +2097,13 @@ export const products: Product[] = [
   //   opening_time: "11:00 AM",
   //   slug: "sp11",
   //   vendor: "EatWithEesha",
-  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   //   // discount: 0.5,
   // },
   {
     id: "12",
     title: "Jolof Rice with Plantain and Goat meat",
-    price: 1100,
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706804954/Screenshot_from_2024-02-01_17-23-44_comph2.png",
     categories: ["Rice and grains"],
@@ -2111,7 +2111,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp12",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "13",
@@ -2150,7 +2150,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp15",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
     extras: [
       {
         id: "1",
@@ -2178,7 +2178,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp16",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
     // discount: 0.5,
   },
   {
@@ -2192,12 +2192,12 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp17",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "18",
     title: "Goat pepper soup",
-    price: 1050,
+    price: 1550,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211347/Screenshot_from_2023-11-28_23-40-21_iixjzs.png",
     categories: ["Soup"],
@@ -2205,7 +2205,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp18",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat",],
 
     // discount: 0.5,
   },
@@ -2220,7 +2220,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp19",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "20",
@@ -2233,7 +2233,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp20",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
 
     // discount: 0.5,
   },
@@ -2248,7 +2248,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp21",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
 
     // discount: 0.5,
   },
@@ -2263,7 +2263,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp22",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: [],
 
     extras: [
       {
@@ -3858,7 +3858,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp34",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
 
     // discount: 0.5,
   },
@@ -8379,7 +8379,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp113",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "114",
@@ -8392,7 +8392,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp114",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "115",
@@ -8405,7 +8405,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp115",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "116",
@@ -8418,7 +8418,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp116",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "117",
@@ -8431,7 +8431,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp117",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "118",
@@ -8444,7 +8444,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp118",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
     extras: [
       {
         id: "1",
@@ -8472,7 +8472,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp119",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
     extras: [
       {
         id: "1",
@@ -8500,7 +8500,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp119",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
     extras: [
       {
         id: "1",
@@ -8528,7 +8528,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp121",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "122",
@@ -8541,7 +8541,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp122",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "123",
@@ -8554,7 +8554,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp123",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "124",
@@ -8567,7 +8567,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp124",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "125",
@@ -8580,7 +8580,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp125",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   {
     id: "126",
@@ -8593,7 +8593,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp126",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
     extras: [
       {
         id: "1",
@@ -8621,7 +8621,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp127",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
     extras: [
       {
         id: "1",
@@ -8649,7 +8649,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp128",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
 
     // discount: 0.5,
   },
@@ -8664,7 +8664,7 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp129",
     vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   // previous
   // {
