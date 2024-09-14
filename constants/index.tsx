@@ -2081,8 +2081,21 @@ export const products: Product[] = [
   },
   {
     id: "10",
+    title: "Jolof Rice with Goat meat",
+    price: 1400,
+    imageURL:
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706804954/Screenshot_from_2024-02-01_17-23-44_comph2.png",
+    categories: ["Rice and grains"],
+    prep_time: "20 minutes",
+    opening_time: "11:00 AM",
+    slug: "sp12",
+    vendor: "EatWithEesha",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  },
+  {
+    id: "11",
     title: "Efo riro",
-    price: 1300,
+    price: 1800,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1691938479/diboruwa/Screenshot_from_2023-08-13_15-53-36_juo2h5.png",
     categories: ["Soup"],
@@ -2093,7 +2106,7 @@ export const products: Product[] = [
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   // {
-  //   id: "11",
+  //   id: "12",
   //   title: "White rice with vegetable soup",
   //   price: 1350,
   //   imageURL:
@@ -2108,17 +2121,20 @@ export const products: Product[] = [
   // },
   {
     id: "12",
-    title: "Jolof Rice with Plantain and Goat meat",
-    price: 1400,
+    title: "Pounded yam with egusi soup and beef",
+    price: 1450,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706804954/Screenshot_from_2024-02-01_17-23-44_comph2.png",
-    categories: ["Rice and grains"],
-    prep_time: "20 minutes",
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
+    categories: ["Swallow"],
+    prep_time: "30 minutes",
     opening_time: "11:00 AM",
-    slug: "sp12",
+    slug: "sp21",
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+
+    // discount: 0.5,
   },
+ 
   {
     id: "13",
     title: "Dan wake",
@@ -2147,8 +2163,8 @@ export const products: Product[] = [
   },
   {
     id: "15",
-    title: "Amala with vegetable Soup and Beef",
-    price: 1100,
+    title: "2 wraps of Amala with beef",
+    price: 1950,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
     categories: ["Swallow"],
@@ -2161,7 +2177,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Extra Protein",
-        price: 200,
+        price: 300,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
         categories: ["Drinks"],
@@ -2176,7 +2192,7 @@ export const products: Product[] = [
   {
     id: "16",
     title: "White rice with vegetable soup, and beef",
-    price: 800,
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210490/White%20rice%20with%20vegetable%20soup%20and%20plantain%201500.jpg",
     categories: ["Rice and Grains"],
@@ -2189,7 +2205,7 @@ export const products: Product[] = [
   },
   {
     id: "17",
-    title: "Ewa agoyin (beans) with ponmo and plantain ",
+    title: "Ewa agoyin (beans)",
     price: 1100,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706867920/Screenshot_from_2024-02-02_10-57-18_vk4hgo.png",
@@ -2215,23 +2231,23 @@ export const products: Product[] = [
 
     // discount: 0.5,
   },
-  {
-    id: "19",
-    title: "1 liter of stew with fish, Ponmo, and boiled egg",
-    price: 8990,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211999/Screenshot_from_2023-11-28_23-47-35_luktkz.png",
-    categories: ["Soup"],
-    prep_time: "30 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp19",
-    vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-  },
+  // {
+  //   id: "19",
+  //   title: "1 liter of stew with fish, Ponmo, and boiled egg",
+  //   price: 12990,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211999/Screenshot_from_2023-11-28_23-47-35_luktkz.png",
+  //   categories: ["Soup"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp19",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  // },
   {
     id: "20",
-    title: "Jolof spaghetti with chicken and plantain",
-    price: 1690,
+    title: "Jolof spaghetti with chicken",
+    price: 3500,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212285/photo_5967755370602545228_y_rnxkis.jpg",
     categories: ["Rice and Grains"],
@@ -2246,7 +2262,7 @@ export const products: Product[] = [
   {
     id: "21",
     title: "Pounded yam with egusi soup and goat meat",
-    price: 900,
+    price: 1500,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -3863,20 +3879,33 @@ export const products: Product[] = [
      
     ],
   },
+  // {
+  //   id: "34",
+  //   title: "Ewa agoyin with plantain and bread",
+  //   price: 1800,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211063/photo_5967755370602545226_y_gxixvt.jpg",
+  //   categories: ["Reans"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp34",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+
+  //   // discount: 0.5,
+  // },
   {
     id: "34",
-    title: "Ewa agoyin with plantain and bread",
-    price: 1200,
+    title: "Ewa agoyin with plantain",
+    price: 1300,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211063/photo_5967755370602545226_y_gxixvt.jpg",
-    categories: ["Reans"],
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706867920/Screenshot_from_2024-02-02_10-57-18_vk4hgo.png",
+    categories: ["Beans"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp34",
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-
-    // discount: 0.5,
   },
   {
     id: "35",
@@ -8408,8 +8437,8 @@ export const products: Product[] = [
   },
   {
     id: "113",
-    title: "Fried Rice With Chicken and Plantain",
-    price: 1750,
+    title: "Jolof rice With Chicken",
+    price: 2450,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807187/Party_jolof_rice_-_fried_rice_with_chicken_1500_with_plantain_1700_tahoc5.jpg",
     categories: ["Rice and grains"],
@@ -8419,36 +8448,64 @@ export const products: Product[] = [
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
+  // {
+  //   id: "114",
+  //   title: "Fried Rice with Chicken",
+  //   price: 2450,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807187/Party_jolof_rice_-_fried_rice_with_chicken_1500_with_plantain_1700_tahoc5.jpg",
+  //   categories: ["Rice and grains"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp114",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  // },
   {
     id: "114",
-    title: "Fried Rice with Chicken",
-    price: 1550,
+    title: "2 wraps of Amala with Chicken",
+    price: 3000,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807187/Party_jolof_rice_-_fried_rice_with_chicken_1500_with_plantain_1700_tahoc5.jpg",
-    categories: ["Rice and grains"],
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
+    categories: ["Swallow"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp114",
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    extras: [
+      {
+        id: "1",
+        title: "Extra Protein",
+        price: 400,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
+        categories: ["Drinks"],
+        prep_time: "20 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp114",
+        vendor: "EatWithEesha",
+      },
+    
+    ],
   },
-  {
-    id: "115",
-    title: "Rice and Beans with Chicken",
-    price: 1750,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1707067092/Rice_with_beans_and_chicken_1700_x1w6pl.jpg",
-    categories: ["Rice and grains"],
-    prep_time: "30 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp115",
-    vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-  },
+  // {
+  //   id: "115",
+  //   title: "Rice and Beans with Chicken",
+  //   price: 1750,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1707067092/Rice_with_beans_and_chicken_1700_x1w6pl.jpg",
+  //   categories: ["Rice and grains"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp115",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  // },
   {
     id: "116",
-    title: "Amala with Egusi Soup and Ponmo",
-    price: 1100,
+    title: "2 wraps of Amala with Intestine",
+    price: 1850,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1707067205/Amala_with_Egusi_soup_abula_vegetable_soup_ogbono_soup_with_beef_assorted_ponmo_1100_okryee.jpg",
     categories: ["Rice and grains"],
@@ -8461,7 +8518,7 @@ export const products: Product[] = [
   {
     id: "117",
     title: "Boiled Yam With Egg Sauce",
-    price: 1100,
+    price: 1700,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807186/Boiled_yam_with_egg_sauce_1300_xjoszw.jpg",
     categories: ["Swallow"],
@@ -8474,7 +8531,7 @@ export const products: Product[] = [
   {
     id: "118",
     title: "Ogbono with Fufu Akpu",
-    price: 1350,
+    price: 1750,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807186/Ogbono_with_fufu_Akpu_1300_with_extra_protein_1500_m6lkxf.jpg",
     categories: ["Swallow"],
@@ -8487,7 +8544,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Extra Protein",
-        price: 200,
+        price: 300,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
         categories: ["Drinks"],
@@ -8501,7 +8558,7 @@ export const products: Product[] = [
   },
   {
     id: "119",
-    title: "Egusi Soup with Semovita and Cow Leg",
+    title: "2 wraps of Semovita and Beef",
     price: 1550,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807186/Egusi_soup_with_Semovita_and_cow_leg_1500_with_extra_protein_1700_wyr8kw.jpg",
@@ -8515,7 +8572,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Extra Protein",
-        price: 200,
+        price: 300,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
         categories: ["Drinks"],
@@ -8527,37 +8584,37 @@ export const products: Product[] = [
     
     ],
   },
-  {
-    id: "120",
-    title: "Amala with Gbegeri and Ewedu and Beef",
-    price: 1100,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808551/Amala_with_gbegeri_ewedu_and_proteins_1300_with_extra_protein_1500_sukafy.jpg",
-    categories: ["Swallow"],
-    prep_time: "20 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp119",
-    vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-    extras: [
-      {
-        id: "1",
-        title: "Extra Protein",
-        price: 200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
-        categories: ["Drinks"],
-        prep_time: "20 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp120",
-        vendor: "EatWithEesha",
-      },
+  // {
+  //   id: "120",
+  //   title: "Amala with Gbegeri and Ewedu and Beef",
+  //   price: 1100,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808551/Amala_with_gbegeri_ewedu_and_proteins_1300_with_extra_protein_1500_sukafy.jpg",
+  //   categories: ["Swallow"],
+  //   prep_time: "20 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp119",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Extra Protein",
+  //       price: 200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "20 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp120",
+  //       vendor: "EatWithEesha",
+  //     },
     
-    ],
-  },
+  //   ],
+  // },
   {
     id: "121",
-    title: "Ewa agoyin (beans) with plantain and beef ",
+    title: "Ewa agoyin (beans)",
     price: 1100,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706867920/Screenshot_from_2024-02-02_10-57-18_vk4hgo.png",
@@ -8571,7 +8628,7 @@ export const products: Product[] = [
   {
     id: "122",
     title: "Ewa agoyin (beans) with plantain and assorted ",
-    price: 1100,
+    price: 1800,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706867920/Screenshot_from_2024-02-02_10-57-18_vk4hgo.png",
     categories: ["Beans"],
@@ -8584,7 +8641,7 @@ export const products: Product[] = [
   {
     id: "123",
     title: "Pounded Yam with egusi soup and beef",
-    price: 800,
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -8597,7 +8654,7 @@ export const products: Product[] = [
   {
     id: "124",
     title: "Pounded Yam with egusi soup and ponmo",
-    price: 800,
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -8610,7 +8667,7 @@ export const products: Product[] = [
   {
     id: "125",
     title: "Pounded Yam with egusi soup and assorted",
-    price: 800,
+    price: 1600,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -8620,38 +8677,38 @@ export const products: Product[] = [
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
-  {
-    id: "126",
-    title: "Amala with Egusi Soup and beef",
-    price: 1100,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
-    categories: ["Swallow"],
-    prep_time: "30 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp126",
-    vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-    extras: [
-      {
-        id: "1",
-        title: "Extra Protein",
-        price: 200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
-        categories: ["Drinks"],
-        prep_time: "20 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp126",
-        vendor: "EatWithEesha",
-      },
+  // {
+  //   id: "126",
+  //   title: "2 wraps of Amala with beef",
+  //   price: 1900,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
+  //   categories: ["Swallow"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp126",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Extra Protein",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "20 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp126",
+  //       vendor: "EatWithEesha",
+  //     },
     
-    ],
-  },
+  //   ],
+  // },
   {
     id: "127",
     title: "Amala with Ogbono Soup and Assorted",
-    price: 1100,
+    price: 2000,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1707066542/Amala_with_ogbono_soup_with_assorted_1100_ocif4w.jpg",
     categories: ["Swallow"],
@@ -8664,7 +8721,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Extra Protein",
-        price: 200,
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
         categories: ["Drinks"],
@@ -8679,7 +8736,7 @@ export const products: Product[] = [
   {
     id: "128",
     title: "Pounded yam with egusi soup and Chicken",
-    price: 1650,
+    price: 2550,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -8693,14 +8750,27 @@ export const products: Product[] = [
   },
   {
     id: "129",
-    title: "Amala with Ewedu and Gbegiri and Chicken",
-    price: 1550,
+    title: "2 wraps of Amala with Chicken",
+    price: 3000,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
     categories: ["Swallow"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp129",
+    vendor: "EatWithEesha",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  },
+  {
+    id: "130",
+    title: "Fried Rice With Chicken",
+    price: 2450,
+    imageURL:
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807187/Party_jolof_rice_-_fried_rice_with_chicken_1500_with_plantain_1700_tahoc5.jpg",
+    categories: ["Rice and grains"],
+    prep_time: "30 minutes",
+    opening_time: "11:00 AM",
+    slug: "sp130",
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
