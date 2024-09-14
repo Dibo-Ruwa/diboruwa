@@ -8518,7 +8518,7 @@ export const products: Product[] = [
   {
     id: "117",
     title: "Boiled Yam With Egg Sauce",
-    price: 1700,
+    price: 2550,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807186/Boiled_yam_with_egg_sauce_1300_xjoszw.jpg",
     categories: ["Swallow"],
