@@ -58,7 +58,7 @@ export const authOptions: NextAuthOptions = {
               activationLink: `${baseUrl}/verifyMail/${activationLink}`,
             })
           );
-          throw new Error("please check your mail for a verification link");
+          throw new Error("Please check your mail for a verification link");
         }
 
         await closeDB();

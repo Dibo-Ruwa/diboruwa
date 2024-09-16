@@ -25,7 +25,7 @@ export async function POST(req: Request, res: Response) {
 
     if (userExists) {
       return new Response(
-        "User already exists. Try entering other email address",
+        "User already exists. Please enter other email address.",
         { status: 400 }
       );
     }
