@@ -278,6 +278,7 @@ export function activateAccnt(data: any) {
                       following link into your browser&#39;s address bar:
                       <br />
                     </p>
+                    <p> ${data?.activationLink} </p>
                     <p>Welcome to the Dibo Ruwa family!</p>
                     <p>
                       If you have any questions or need assistance, feel free to contact

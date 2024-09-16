@@ -26,7 +26,7 @@ export async function POST(req: Request, res: Response) {
 
     if (!userExists) {
       return new Response(
-        "No user found, Try entering the correct email address",
+        "No user found. Please enter the correct email address.",
         { status: 400 }
       );
     }
