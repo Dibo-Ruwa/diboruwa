@@ -1780,7 +1780,7 @@ export const products: Product[] = [
     price: 2250,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/jolof_rice_chicken_vvmvh3.png",
-    categories: ["Breakfast"],
+    categories: ["Rice and Grains"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp2",
@@ -1793,7 +1793,7 @@ export const products: Product[] = [
         price: 1400,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1805,7 +1805,7 @@ export const products: Product[] = [
         price: 200,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1817,7 +1817,7 @@ export const products: Product[] = [
         price: 100,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1829,7 +1829,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1841,7 +1841,7 @@ export const products: Product[] = [
         price: 700,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1853,7 +1853,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1865,7 +1865,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1877,7 +1877,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1889,7 +1889,7 @@ export const products: Product[] = [
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp2",
@@ -1978,7 +1978,7 @@ export const products: Product[] = [
     price: 2250,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409369/Fried_rice_with_chicken_n7ldik.jpg",
-    categories: ["Breakfast"],
+    categories: ["Rice and Grains"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp3",
@@ -1991,7 +1991,7 @@ export const products: Product[] = [
         price: 1400,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2003,7 +2003,7 @@ export const products: Product[] = [
         price: 200,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2015,7 +2015,7 @@ export const products: Product[] = [
         price: 100,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2027,7 +2027,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2039,7 +2039,7 @@ export const products: Product[] = [
         price: 700,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2051,7 +2051,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2063,7 +2063,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2075,7 +2075,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2087,7 +2087,7 @@ export const products: Product[] = [
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp3",
@@ -2176,7 +2176,7 @@ export const products: Product[] = [
     price: 1100,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409358/jolof_rice_with_beef_bdveti.png",
-    categories: ["Breakfast"],
+    categories: ["Rice and Grains"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp4",
@@ -2189,7 +2189,7 @@ export const products: Product[] = [
         price: 1400,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2201,7 +2201,7 @@ export const products: Product[] = [
         price: 200,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2213,7 +2213,7 @@ export const products: Product[] = [
         price: 100,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2225,7 +2225,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2237,7 +2237,7 @@ export const products: Product[] = [
         price: 700,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2249,7 +2249,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2261,7 +2261,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2273,7 +2273,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2285,7 +2285,7 @@ export const products: Product[] = [
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp4",
@@ -2386,7 +2386,7 @@ export const products: Product[] = [
         price: 1400,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2398,7 +2398,7 @@ export const products: Product[] = [
         price: 200,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2410,7 +2410,7 @@ export const products: Product[] = [
         price: 100,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp5",
@@ -2422,7 +2422,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp5",
@@ -2434,7 +2434,7 @@ export const products: Product[] = [
         price: 700,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp5",
@@ -2446,7 +2446,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp5",
@@ -2458,7 +2458,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp5",
@@ -2470,7 +2470,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp5",
@@ -2482,7 +2482,7 @@ export const products: Product[] = [
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp5",
@@ -2571,7 +2571,7 @@ export const products: Product[] = [
     price: 1000,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726411130/fried_rice_qeqstl.png",
-    categories: ["Breakfast"],
+    categories: ["Rice and Grains"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp6",
@@ -2584,7 +2584,7 @@ export const products: Product[] = [
         price: 1400,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2596,7 +2596,7 @@ export const products: Product[] = [
         price: 200,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2608,7 +2608,7 @@ export const products: Product[] = [
         price: 100,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2620,7 +2620,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2632,7 +2632,7 @@ export const products: Product[] = [
         price: 700,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2644,7 +2644,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2656,7 +2656,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2668,7 +2668,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2680,7 +2680,7 @@ export const products: Product[] = [
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
@@ -2769,7 +2769,7 @@ export const products: Product[] = [
     price: 1000,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726411147/fried_riece_qxmtni.png",
-    categories: ["Breakfast"],
+    categories: ["Rice and Grains"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp7",
@@ -2782,7 +2782,7 @@ export const products: Product[] = [
         price: 1400,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2794,7 +2794,7 @@ export const products: Product[] = [
         price: 200,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2806,7 +2806,7 @@ export const products: Product[] = [
         price: 100,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2818,7 +2818,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2830,7 +2830,7 @@ export const products: Product[] = [
         price: 700,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2842,7 +2842,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2854,7 +2854,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2866,7 +2866,7 @@ export const products: Product[] = [
         price: 550,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2878,7 +2878,7 @@ export const products: Product[] = [
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
-        categories: ["Rice and Grains"],
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
@@ -2970,7 +2970,7 @@ export const products: Product[] = [
     price: 2000,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726441880/shawarma_sp9avs.png",
-    categories: ["Breakfast"],
+    categories: ["Snacks"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp8",
@@ -3061,7 +3061,7 @@ export const products: Product[] = [
     price: 1800,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409376/beef_shawarma_qouqfj.png",
-    categories: ["Breakfast"],
+    categories: ["Snacks"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp8",
@@ -3152,7 +3152,7 @@ export const products: Product[] = [
     price: 2200,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409388/chicken_shawarma_ykbsko.png",
-    categories: ["Breakfast"],
+    categories: ["Snacks"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp9",
