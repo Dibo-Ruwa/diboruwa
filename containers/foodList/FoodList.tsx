@@ -120,7 +120,7 @@ const FoodList: React.FC<IFoodListProps> = ({}) => {
       hour12: false,
     });
     const currentHour = parseInt(currentTime);
-    return currentHour >= 10 && currentHour < 16;
+    return currentHour >= 10 && currentHour < 18;
   };
 
   useEffect(() => {
