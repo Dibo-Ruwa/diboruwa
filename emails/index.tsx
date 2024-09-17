@@ -265,7 +265,7 @@ export const AdminEmailComponent: React.FC<{
   };
 
   return (
-    <EmailTemplate subject="  New Partner Notification!!!">
+    <EmailTemplate subject="  New Partner Notification">
       <div style={emailStyles}>
         <div style={contentStyles}>
           <p>
@@ -514,7 +514,7 @@ export const PartnerOrderNotificationComponent: React.FC<{
   };
 
   return (
-    <EmailTemplate subject=" New Order Received!!!">
+    <EmailTemplate subject="New Order Received">
       <div style={emailStyles}>
         <div style={contentStyles}>
           <p>

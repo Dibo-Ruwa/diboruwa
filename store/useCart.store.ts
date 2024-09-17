@@ -122,7 +122,7 @@ const useCartStore = create<CartState>()((set) => ({
       set((state) => ({
         subscriptions: [...response.data.subscriptions],
       }));
-      toast.success("Subscription removed successfully!!!", {
+      toast.success("Subscription removed successfully", {
         position: "top-center",
         duration: 3000,
       });
@@ -137,24 +137,29 @@ const useCartStore = create<CartState>()((set) => ({
 
   addToCart: async (productObj) => {
     try {
-      toast.loading("Adding item to cart!!!", {
+      toast.loading("Adding item to cart...", {
         duration: 1000,
         position: "top-center",
       });
 
       const response = await addCartItemAPI(productObj);
-      console.log(response);
+      // console.log(response);
       set((state) => ({
         cartItems: [...response.data.cart.cartItems],
       }));
       if (response) {
-        set({
-          modal: {
-            isOpen: true,
-            message: "Item added successfully!!!",
-            type: "success",
-          },
+        // set({
+        //   modal: {
+        //     isOpen: true,
+        //     message: "Item added successfully",
+        //     type: "success",
+        //   },
+        // });
+        toast.success("Item added successfully", {
+          duration: 3000,
+          position: "top-center",
         });
+        // console.log("Added to card")
       }
     } catch (error: any) {
       set({
@@ -166,14 +171,51 @@ const useCartStore = create<CartState>()((set) => ({
       });
     }
   },
+
+  addDetailsToCart: async (productObj) => {
+    try {
+      toast.loading("Adding item to cart...", {
+        duration: 1000,
+        position: "top-center",
+      });
+
+      const response = await addCartItemAPI(productObj);
+      // console.log(response);
+      set((state) => ({
+        cartItems: [...response.data.cart.cartItems],
+      }));
+      if (response) {
+        set({
+          modal: {
+            isOpen: true,
+            message: "Item added successfully",
+            type: "success",
+          },
+        });
+        // toast.success("Item added successfully", {
+        //   duration: 3000,
+        //   position: "top-center",
+        // });
+        // console.log("Added to card")
+      }
+    } catch (error: any) {
+      set({
+        modal: {
+          isOpen: true,
+          message: error.response.data.error,
+          type: "error",
+        },
+      });
+    }
+  },
+  
   removeFromCart: async (id) => {
     try {
-      toast.loading("Removing item from cart!!!", {
+      toast.loading("Removing item from cart...", {
         duration: 1000,
         position: "top-center",
       });
       const response = await removeCartItemAPI(id);
-
       set(
         (state) => (
           removeCartItem(state.cartItems, id),
@@ -182,7 +224,7 @@ const useCartStore = create<CartState>()((set) => ({
           }
         )
       );
-      toast.success("Item removed successfully!!!", {
+      toast.success("Item removed successfully", {
         duration: 3000,
         position: "top-center",
       });
@@ -196,7 +238,7 @@ const useCartStore = create<CartState>()((set) => ({
   },
   updateQuantity: async (id, action) => {
     try {
-      toast.loading("Updating item quantity!!!", {
+      toast.loading("Updating item quantity...", {
         duration: 1000,
         position: "top-center",
       });
@@ -211,7 +253,7 @@ const useCartStore = create<CartState>()((set) => ({
         )
       );
 
-      toast.success("Item updated successfuly!!!", {
+      toast.success("Item updated successfully", {
         duration: 3000,
         position: "top-center",
       });
@@ -225,7 +267,7 @@ const useCartStore = create<CartState>()((set) => ({
   },
   clearCart: async () => {
     try {
-      toast.loading("Clearing cart!!!", {
+      toast.loading("Clearing cart...", {
         duration: 1000,
         position: "top-center",
       });
@@ -236,7 +278,7 @@ const useCartStore = create<CartState>()((set) => ({
         subscriptions: response.data.subscriptions,
       });
 
-      toast.success("Cart cleared successfully!!!", {
+      toast.success("Cart cleared successfully", {
         duration: 1000,
         position: "top-center",
       });

@@ -134,7 +134,7 @@ const useQuote = (): QuoteHook => {
           const res = await interceptor.post(`/quotes/moving`, { data });
           setLoading(false);
           setError(null);
-          openModal("success", "Submitted successfully!!!");
+          openModal("success", "Submitted successfully");
 
           setTimeout(() => {
             router.push(`/dashboard/requests/${res.data.quote._id}`);
@@ -143,7 +143,7 @@ const useQuote = (): QuoteHook => {
          const res = await interceptor.post(`/quotes`, { data });
           setLoading(false);
           setError(null);
-          openModal("success", "Submitted successfully!!!");
+          openModal("success", "Submitted successfully");
           setTimeout(() => {
             router.push(`/dashboard/requests/${res.data.quote._id}`);
           }, 2000);

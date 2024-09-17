@@ -660,7 +660,7 @@ export function NewPartnerAdminNotification(data: any) {
       </div>
       <div class="email-container">
         <div class="email-header">
-          <h1> New Partner Notification!!!</h1>
+          <h1> New Partner Notification</h1>
         </div>
         <div class="email-content">
           <p>Hey <strong>${data.adminFirstName}</strong>,</p>
@@ -1364,7 +1364,7 @@ export function OrderConfirmation(data: any) {
       </div>
       <div class="email-container">
         <div class="email-header">
-          <h1>New Order Received!!!</h1>
+          <h1>New Order Received</h1>
         </div>
         <div class="email-content">
         <p>
@@ -1630,7 +1630,7 @@ export function PartnerOrderNotification(data: any) {
       </div>
       <div class="email-container">
         <div class="email-header">
-          <h1>New Order Received!!!</h1>
+          <h1>New Order Received</h1>
         </div>
         <div class="email-content">
           <p>
@@ -1913,7 +1913,7 @@ export function AdminOrderNotification(data: any) {
         </div>
         <div class="email-container">
           <div class="email-header">
-            <h1>New Order Received!!!</h1>
+            <h1>New Order Received</h1>
           </div>
           <div class="email-content">
             <p>Admin Team,</p>
@@ -2493,7 +2493,7 @@ export function PartnerOrderAssignment(data: any) {
         </div>
         <div class="email-container">
           <div class="email-header">
-            <h1>New Order Assigned to You!!!</h1>
+            <h1>New Order Assigned to You</h1>
           </div>
           <div class="email-content">
             <p>
@@ -2778,7 +2778,7 @@ export function DispatchStatus(data: any) {
         </div>
         <div class="email-container">
           <div class="email-header">
-            <h1> Your Order #${data.orderNumber} Has Been Dispatched!!</h1>
+            <h1> Your Order #${data.orderNumber} Has Been Dispatched.</h1>
           </div>
           <div class="email-content">
           <p>

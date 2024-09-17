@@ -178,7 +178,7 @@ const useAuth = (): AuthHook => {
       setLoading(false);
       setError(null);
 
-      openModal("success", "Profile updated successfully!!!");
+      openModal("success", "Profile updated successfully");
     } catch (error: any) {
       setLoading(false);
       setError(error.message);

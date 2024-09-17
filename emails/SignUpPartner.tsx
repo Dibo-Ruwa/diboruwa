@@ -50,7 +50,7 @@ export const AdminEmailComponent: React.FC<{
           alignItems: "center",
         }}
       >
-        New Partner Notification!!!
+        New Partner Notification
       </header>
       <div style={contentStyles}>
         <p>
@@ -341,7 +341,7 @@ export const PartnerOrderNotificationComponent: React.FC<{
           alignItems: "center",
         }}
       >
-        New Order Received!!!
+        New Order Received
       </header>
 
       <div style={contentStyles}>

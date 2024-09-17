@@ -1840,7 +1840,7 @@ export const products: Product[] = [
         title: "Panla fish",
         price: 700,
         imageURL:
-          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.pngg",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
         categories: ["Rice and Grains"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
@@ -2038,7 +2038,7 @@ export const products: Product[] = [
         title: "Panla fish",
         price: 700,
         imageURL:
-          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.pngg",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
         categories: ["Rice and Grains"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
@@ -2236,7 +2236,7 @@ export const products: Product[] = [
         title: "Panla fish",
         price: 700,
         imageURL:
-          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.pngg",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
         categories: ["Rice and Grains"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
@@ -2433,7 +2433,7 @@ export const products: Product[] = [
         title: "Panla fish",
         price: 700,
         imageURL:
-          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.pngg",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
         categories: ["Rice and Grains"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
@@ -2631,7 +2631,7 @@ export const products: Product[] = [
         title: "Panla fish",
         price: 700,
         imageURL:
-          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.pngg",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
         categories: ["Rice and Grains"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
@@ -2829,7 +2829,7 @@ export const products: Product[] = [
         title: "Panla fish",
         price: 700,
         imageURL:
-          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.pngg",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
         categories: ["Rice and Grains"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",

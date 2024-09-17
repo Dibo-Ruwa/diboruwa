@@ -63,6 +63,7 @@ export const ImageContainer = styled.div<{ disabled: boolean }>`
   position: relative;
   overflow: hidden;
   transition: all 0.3s ease;
+  cursor: pointer;
 
   .discount_card {
     position: absolute;
@@ -126,6 +127,15 @@ export const ProductInfo = styled.div`
       color: var(--primary);
     }
   }
+
+  .product_name{
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #ccc;
+      transition: all 0.33s ease-in-out;
+      cursor: pointer;
+    }
 `;
 export const ProductName = styled(Link)`
   font-size: 16px;
@@ -141,4 +151,7 @@ export const ProductPrice = styled.div`
   font-weight: light;
   font-size: 12px;
   color: var(--primary);
+  // display: flex;
+  //  align-items: center;
+  // justify-content: space-between;
 `;
