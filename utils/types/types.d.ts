@@ -85,6 +85,7 @@ export type CartState = {
   addSubscription: (item: Subscription) => void;
   removeSubscription: (itemId: string | undefined) => void;
   addToCart: (item: Product) => void;
+  addDetailsToCart: (item: Product) => void;
   removeFromCart: (itemId: string) => void;
   updateQuantity: (id: string, action: "increase" | "decrease") => void;
   clearCart: () => void;

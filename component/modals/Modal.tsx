@@ -55,25 +55,25 @@ const ModalButtons = styled.div`
 `;
 
 const ModalCloseButton = styled.button`
-  padding: 10px 20px;
+  padding: 5px 20px;
   border: none;
-  height: 45px;
+  height: 40px;
   background: transparent;
   border: 1px solid #f2274c;
   color: #f2274c;
   border-radius: 8px;
   cursor: pointer;
-  font-size: 17px;
+  font-size: 14px;
 `;
 const ModalCartButton = styled.button`
-  padding: 10px 20px;
+  padding: 5px 20px;
   border: none;
-  height: 45px;
+  height: 40px;
   background-color: var(--primary);
   color: white;
   border-radius: 8px;
   cursor: pointer;
-  font-size: 17px;
+  font-size: 14px;
 `;
 
 const Modal: React.FC<ModalProps> = ({ isOpen, type, message, onClose }) => {

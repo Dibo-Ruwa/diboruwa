@@ -153,7 +153,7 @@ const RequestList: React.FC = () => {
         ) : (
           <EmptyServices>
             <div className="image"></div>
-            <h3>Oh No!!</h3>
+            <h3>Oh No!</h3>
             <p>You have no services yet.</p>
           </EmptyServices>
         )}

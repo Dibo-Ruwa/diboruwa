@@ -120,7 +120,7 @@ const FoodList: React.FC<IFoodListProps> = ({}) => {
       hour12: false,
     });
     const currentHour = parseInt(currentTime);
-    return currentHour >= 10 && currentHour < 16;
+    return currentHour >= 10 && currentHour < 18;
   };
 
   useEffect(() => {
@@ -159,12 +159,12 @@ const FoodList: React.FC<IFoodListProps> = ({}) => {
     return seeMore
       ? filteredProducts.map((menuItem) => (
           <div key={menuItem.id} className="card">
-            <ProductCard product={menuItem} active={true} />
+            <ProductCard product={menuItem} active={true} detailPage={false} />
           </div>
         ))
       : filteredProducts.slice(0, 12).map((menuItem) => (
           <div key={menuItem.id} className="card">
-            <ProductCard product={menuItem} active={true} />
+            <ProductCard product={menuItem} active={true} detailPage={false} />
           </div>
         ));
   };

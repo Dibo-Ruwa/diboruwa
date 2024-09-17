@@ -20,6 +20,10 @@ export const Container = styled.div`
   display: grid;
   gap: 20px;
   padding: 10%;
+
+   @media screen and (max-width: 768px) {
+    margin-top: 80px;
+  }
 `;
 export const Banner = styled.div`
   width: 500px;
@@ -121,7 +125,7 @@ const calculateDiscountedPrice = (price: any, discount: any) => {
 const FoodDetail: React.FC<IFoodDetailProps> = ({ id }) => {
   const [product, setProduct] = useState<Product | null | undefined>(null);
 
-  const { modal, closeModal, addToCart } = useCartStore();
+  const { modal, closeModal, addToCart, addDetailsToCart, } = useCartStore();
 
   const { data: session } = useSession();
   const router = useRouter();
@@ -139,7 +143,7 @@ const FoodDetail: React.FC<IFoodDetailProps> = ({ id }) => {
           price: discountedPrice,
           id,
         };
-        addToCart(productWithDiscountedPrice);
+        addDetailsToCart(productWithDiscountedPrice);
       }
     } else {
       router.push("/signin");
@@ -207,6 +211,7 @@ const FoodDetail: React.FC<IFoodDetailProps> = ({ id }) => {
                   <ProductCard
                     product={prod}
                     active={true}
+                    detailPage={true}
                     // restaurant={restaurant.id}
                   />
                   {/* <h3>{menuItem.title}</h3>

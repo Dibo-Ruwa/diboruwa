@@ -16,13 +16,14 @@ import useCartStore from "@/store/useCart.store";
 
 import { toast } from "react-hot-toast";
 import { useSession } from "next-auth/react";
-import { useRouter } from "next/navigation";
+import { useRouter, } from "next/navigation";
 import Image from "next/image";
 import { Product } from "@/constants";
 
 interface ProductCardProps {
   product: Product;
   active: boolean;
+  detailPage: boolean;
   restaurant?: string;
 }
 
@@ -30,7 +31,7 @@ const calculateDiscountedPrice = (price: any, discount: any) => {
   return price - price * discount;
 };
 
-const ProductCard: FC<ProductCardProps> = ({ product, active, restaurant }) => {
+const ProductCard: FC<ProductCardProps> = ({ product, active, detailPage, restaurant }) => {
   const { data: session } = useSession();
   const router = useRouter();
   const { addToCart } = useCartStore();
@@ -62,24 +63,48 @@ const ProductCard: FC<ProductCardProps> = ({ product, active, restaurant }) => {
 
   return (
     <Container isOpen={isProductOpen()}>
-      <ImageContainer disabled={!active}>
+      <ImageContainer disabled={!active} 
+      onClick={() => {
+        if(!detailPage){
+          router.push(`/food/${product?.slug}`);
+        }
+      }} >
         <div className="discount_card">{product.discount}</div>
         <Image src={product?.imageURL} alt=".." fill={true} />
         <div className="vendor">{product?.vendor}</div>
         <CartOverlay>
-          <CartBtn onClick={putToCart}>
+          <CartBtn 
+            onClick={() => {
+              if(detailPage === true){
+                putToCart()
+              }
+            }}
+          >
             <HiShoppingBag />
           </CartBtn>
           <PrepTime><p>ready in:</p> <span>{product.prep_time}</span></PrepTime>
         </CartOverlay>
       </ImageContainer>
       <ProductInfo>
-        <ProductName
-          href={`/food/${product?.slug}`}
+        {/* <ProductName
+          href={!detailPage ? `/food/${product?.slug}` : `#`}
           style={{ textDecoration: "none" }}
         >
           {product?.title}
-        </ProductName>
+        </ProductName> */}
+        {!detailPage ? (
+  <ProductName
+    href={`/food/${product?.slug}`}
+    style={{ textDecoration: "none" }}
+  >
+    {product?.title}
+  </ProductName>
+) : (
+  <p className="product_name" >
+    {product?.title}
+  </p>
+)}
+
 
         <ProductPrice>₦{product.price}</ProductPrice>
       </ProductInfo>

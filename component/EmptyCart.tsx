@@ -16,7 +16,7 @@ export const Container = styled.div`
     font-size: 30px;
   }
   p {
-    font-size: 26px;
+    font-size: 20px;
   }
 
   a {
@@ -32,9 +32,9 @@ const EmptyCart = () => {
   return (
     <Container>
       <>
-        <h4>Ooooppppsss!!!</h4>
-        <p>no item in Cart add a few items</p>
-        <Link href="/">Go select somethings?</Link>
+        <h4>Ooooppppsss!</h4>
+        <p>No item in the cart. You can go back to add a few items.</p>
+        <Link href="/food">Go back</Link>
       </>
     </Container>
   );

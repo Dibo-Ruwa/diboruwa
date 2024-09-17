@@ -37,7 +37,7 @@ export async function GET(
     );
 
     return NextResponse.json(
-      { success: true, message: "Account activated Successfully!!!" },
+      { success: true, message: "Account activated Successfully" },
       { status: 200 }
     );
   } catch (err) {
