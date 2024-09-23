@@ -3584,8 +3584,8 @@ export const products: Product[] = [
   // },
   {
     id: "12",
-    title: "Pounded yam with egusi soup and beef",
-    price: 1450,
+    title: "Jolof Rice with Plantain and Goat meat",
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
