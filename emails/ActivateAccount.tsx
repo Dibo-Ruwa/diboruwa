@@ -54,13 +54,13 @@ const ActivateAccount: React.FC<Props> = ({ customerName, activationLink }) => {
           <br />
           <p>{activationLink}</p>
         </p>
-        <p style={messageStyle}>Welcome to the Dibo Ruwa family!</p>
+        <p style={messageStyle}>Welcome to the Diboruwa family!</p>
         <p style={messageStyle}>
           If you have any questions or need assistance, feel free to contact our support team.
         </p>
         <p style={messageStyle}>
           Best Regards, <br />
-          The Dibo Ruwa Team
+          The Diboruwa Team
         </p>
       </div>
     </EmailTemplate>

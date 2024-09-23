@@ -324,11 +324,11 @@ export const PrivacyContent = [
     bulletList: [
       {
         header: "Service Provision",
-        text: "We use your personal information to fulfill your service requests, process transactions, and provide you with the services you have requested from Dibo Ruwa. ",
+        text: "We use your personal information to fulfill your service requests, process transactions, and provide you with the services you have requested from Diboruwa. ",
       },
       {
         header: "Communication",
-        text: "We may use your contact information to communicate with you regarding your service orders, updates, promotions, and other relevant information related to Dibo Ruwa.",
+        text: "We may use your contact information to communicate with you regarding your service orders, updates, promotions, and other relevant information related to Diboruwa.",
       },
       {
         header: "Improving Our Services",
@@ -388,7 +388,7 @@ export const TermsContent = [
     bulletList: [
       {
         header: "License",
-        text: "Dibo Ruwa grants you a limited, non-exclusive, non-transferable, and revocable license to access and use our website for personal and non-commercial purposes.",
+        text: "Diboruwa grants you a limited, non-exclusive, non-transferable, and revocable license to access and use our website for personal and non-commercial purposes.",
       },
       {
         header: "Prohibited Conduct",
@@ -401,11 +401,11 @@ export const TermsContent = [
     bulletList: [
       {
         header: "Ownership",
-        text: "All content, trademarks, logos, and intellectual property displayed on our website are the sole property of Dibo Ruwa or its licensors and are protected by copyright and other intellectual property laws ",
+        text: "All content, trademarks, logos, and intellectual property displayed on our website are the sole property of Diboruwa or its licensors and are protected by copyright and other intellectual property laws ",
       },
       {
         header: "Use of Content",
-        text: "You may not copy, reproduce, modify, distribute, or otherwise use any content from our website without obtaining prior written consent from Dibo Ruwa",
+        text: "You may not copy, reproduce, modify, distribute, or otherwise use any content from our website without obtaining prior written consent from Diboruwa",
       },
     ],
   },
@@ -415,7 +415,7 @@ export const TermsContent = [
     bulletList: [
       {
         header: "Service Providers",
-        text: "By placing an order for our services, you agree to pay the specified fees for the selected services. All service orders are subject to availability and acceptance by Dibo Ruwa. ",
+        text: "By placing an order for our services, you agree to pay the specified fees for the selected services. All service orders are subject to availability and acceptance by Diboruwa. ",
       },
       {
         header: "Payment",
@@ -429,11 +429,11 @@ export const TermsContent = [
     bulletList: [
       {
         header: "",
-        text: 'Our website and services are provided on an "as is" and "as available" basis. Dibo Ruwa makes no warranties or representations of any kind, whether express or implied, regarding the accuracy, reliability, or suitability of our website or services for your specific needs.',
+        text: 'Our website and services are provided on an "as is" and "as available" basis. Diboruwa makes no warranties or representations of any kind, whether express or implied, regarding the accuracy, reliability, or suitability of our website or services for your specific needs.',
       },
       {
         header: "",
-        text: "Dibo Ruwa does not guarantee that our website will be error-free, uninterrupted, or free from harmful code. We disclaim any liability arising from any technical issues, errors, or interruptions in the functioning of our website.",
+        text: "Diboruwa does not guarantee that our website will be error-free, uninterrupted, or free from harmful code. We disclaim any liability arising from any technical issues, errors, or interruptions in the functioning of our website.",
       },
     ],
   },
@@ -443,17 +443,17 @@ export const TermsContent = [
     bulletList: [
       {
         header: "",
-        text: ". In no event shall Dibo Ruwa, its officers, directors, employees, or agents be liable for any direct, indirect, incidental, special, or consequential damages resulting from your use of our website or services. ",
+        text: ". In no event shall Diboruwa, its officers, directors, employees, or agents be liable for any direct, indirect, incidental, special, or consequential damages resulting from your use of our website or services. ",
       },
       {
         header: "",
-        text: "Dibo Ruwa's total liability to you for any claims arising out of your use of our website or services shall not exceed the amount paid by you for the specific services in question. ",
+        text: "Diboruwa's total liability to you for any claims arising out of your use of our website or services shall not exceed the amount paid by you for the specific services in question. ",
       },
     ],
   },
   {
     header: "Indemnification",
-    text: "You agree to indemnify and hold Dibo Ruwa and its affiliates, employees, and agents harmless from any claims, losses, damages, liabilities, and expenses, including legal fees, arising out of your use of our website or services or any violation of these Terms and Conditions",
+    text: "You agree to indemnify and hold Diboruwa and its affiliates, employees, and agents harmless from any claims, losses, damages, liabilities, and expenses, including legal fees, arising out of your use of our website or services or any violation of these Terms and Conditions",
   },
   {
     header: "Governing Law and Jurisdiction",
@@ -461,7 +461,7 @@ export const TermsContent = [
   },
   {
     header: "Changes to Terms and Conditions",
-    text: "Dibo Ruwa reserves the right to modify or update these Terms and Conditions at any time without prior notice. Any changes will be effective immediately upon posting on this page. We encourage you to review these terms periodically to stay informed about any updates.",
+    text: "Diboruwa reserves the right to modify or update these Terms and Conditions at any time without prior notice. Any changes will be effective immediately upon posting on this page. We encourage you to review these terms periodically to stay informed about any updates.",
   },
   {
     header: "Contact Us",
@@ -534,7 +534,7 @@ export const planDetails: PlanDetails = {
     {
       title: "Lite Laundry",
       features: [
-        // "Dibo Ruwa Laundry Bag",
+        // "Diboruwa Laundry Bag",
         "20 clothing materials",
         "Gentle washing for delicate fabrics",
         "Stain treatment",
@@ -547,7 +547,7 @@ export const planDetails: PlanDetails = {
     {
       title: "Regular Laundry",
       features: [
-        "Dibo Ruwa Laundry Bag",
+        "Diboruwa Laundry Bag",
         "45 clothing materials",
         "Gentle washing for delicate fabrics",
         "Stain treatment",
@@ -560,7 +560,7 @@ export const planDetails: PlanDetails = {
     {
       title: "Family",
       features: [
-        "Dibo Ruwa Laundry Bag",
+        "Diboruwa Laundry Bag",
         "100 clothing materials",
         "Gentle washing for delicate fabrics",
         "Stain treatment",

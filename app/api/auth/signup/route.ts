@@ -25,9 +25,10 @@ export async function POST(req: Request, res: Response) {
 
     if (userExists) {
       return new Response(
-        "User already exists. Please enter other email address.",
+        "User already exists. Please enter other email address or sign in.",
         { status: 400 }
       );
+      
     }
 
     // Hash password
