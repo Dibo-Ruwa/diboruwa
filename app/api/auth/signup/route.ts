@@ -25,9 +25,10 @@ export async function POST(req: Request, res: Response) {
 
     if (userExists) {
       return new Response(
-        "User already exists. Try entering other email address",
+        "User already exists. Please enter other email address or sign in.",
         { status: 400 }
       );
+      
     }
 
     // Hash password
@@ -83,7 +84,7 @@ export async function POST(req: Request, res: Response) {
     return NextResponse.json(
       {
         message:
-          "You have signed up successfuly!!!\n a verification email hs been sent to you\n please verify your account.",
+          "You have signed up successfuly.\n A verification email hs been sent to you\n please verify your account.",
         user,
         success: true,
       },

@@ -2,10 +2,9 @@
 
 import ProductCard from "@/component/ProductCard/ProductCard";
 import Modal from "@/component/modals/Modal";
-import BackButton from "@/component/ui/BackButton/BackButton";
 import Dropdown from "@/component/ui/Dropdown";
 import Button from "@/component/ui/button/Button";
-import { Restaurant, products, restaurants } from "@/constants";
+import { products } from "@/constants";
 import useCartStore from "@/store/useCart.store";
 import React, { ChangeEvent, useEffect, useState } from "react";
 import { CiSearch } from "react-icons/ci";
@@ -19,13 +18,12 @@ export const Container = styled.div`
   padding-bottom: 5%;
   padding-top: 4%;
 
-
   h2 {
     text-align: center;
     margin-bottom: 15px;
   }
 
-  p{
+  p {
     text-align: center;
     margin-bottom: 30px;
   }
@@ -55,8 +53,6 @@ export const Header = styled.div`
 
 const SearchContainer = styled.div`
   width: 50%;
-  /* margin: auto; */
-
   position: relative;
 
   @media screen and (max-width: 768px) {
@@ -88,7 +84,6 @@ const SearchInput = styled.input`
   border-radius: 40px;
   width: 100%;
   height: 40px;
-
   transition: all 0.5s ease-in-out;
 
   &:focus {
@@ -106,14 +101,6 @@ export const ProductListing = styled.div`
   @media screen and (max-width: 768px) {
     flex-direction: column;
   }
-
-  /* .card {
-    width: max-content;
-  } */
-
-  /* @media screen and (max-width: 768px) {
-    grid-template-columns: repeat(2, 1fr);
-  } */
 `;
 
 const FoodList: React.FC<IFoodListProps> = ({}) => {
@@ -122,10 +109,25 @@ const FoodList: React.FC<IFoodListProps> = ({}) => {
   const [searchTerm, setSearchTerm] = useState<string>("");
   const [seeMore, setSeeMore] = useState<boolean>(false);
   const [filter, setFilter] = useState<string>("vendor");
+  const [isFoodOpen, setIsFoodOpen] = useState<boolean>(false);
   const options = ["Name", "Vendor", "Category"];
 
+  // Function to check if the current time is between 10 AM and 6 PM WAT (West Africa Time)
+  const checkTimeWindow = () => {
+    const currentTime = new Date().toLocaleString("en-US", {
+      timeZone: "Africa/Lagos",
+      hour: "numeric",
+      hour12: false,
+    });
+    const currentHour = parseInt(currentTime);
+    return currentHour >= 10 && currentHour < 18;
+  };
+
+  useEffect(() => {
+    setIsFoodOpen(checkTimeWindow());
+  }, []);
+
   const handleSelect = (selectedOption: string) => {
-    console.log(`Selected option: ${selectedOption}`);
     setFilter(selectedOption.toLowerCase());
   };
 
@@ -157,47 +159,60 @@ const FoodList: React.FC<IFoodListProps> = ({}) => {
     return seeMore
       ? filteredProducts.map((menuItem) => (
           <div key={menuItem.id} className="card">
-            <ProductCard product={menuItem} active={true} />
+            <ProductCard product={menuItem} active={true} detailPage={false} />
           </div>
         ))
       : filteredProducts.slice(0, 12).map((menuItem) => (
           <div key={menuItem.id} className="card">
-            <ProductCard product={menuItem} active={true} />
+            <ProductCard product={menuItem} active={true} detailPage={false} />
           </div>
         ));
   };
+
   return (
     <Container>
-      <h2>Don&apos;t want to subscribe yet? We&apos;ve  got you covered </h2>
+      <h2>Don&apos;t want to subscribe yet? We&apos;ve got you covered</h2>
       <p>Try our food before you subscribe. Check the menu below.</p>
-      <Header>
-        <SearchContainer>
-          <SearchInput
-            type="text"
-            placeholder={`Search by ${filter}`}
-            value={searchTerm}
-            onChange={(e: ChangeEvent<HTMLInputElement>) =>
-              setSearchTerm(e.target.value)
-            }
-          />
-          <SearchButton>
-            <CiSearch />
-          </SearchButton>
-        </SearchContainer>
 
-        <Dropdown options={options} onSelect={handleSelect} />
-      </Header>
+      {isFoodOpen ? (
+        <>
+          <Header>
+            <SearchContainer>
+              <SearchInput
+                type="text"
+                placeholder={`Search by ${filter}`}
+                value={searchTerm}
+                onChange={(e: ChangeEvent<HTMLInputElement>) =>
+                  setSearchTerm(e.target.value)
+                }
+              />
+              <SearchButton>
+                <CiSearch />
+              </SearchButton>
+            </SearchContainer>
 
-      <ProductListing>{renderMenuItems()}</ProductListing>
+            <Dropdown options={options} onSelect={handleSelect} />
+          </Header>
 
+          <ProductListing>{renderMenuItems()}</ProductListing>
 
-
-      <div className="btn">
-        {!seeMore && <Button size="large" color="primary" onClick={() => setSeeMore(true)}>
-          See more
-        </Button>}
-        
-      </div>
+          <div className="btn">
+            {!seeMore && (
+              <Button
+                size="large"
+                color="primary"
+                onClick={() => setSeeMore(true)}
+              >
+                See more
+              </Button>
+            )}
+          </div>
+        </>
+      ) : (
+        <p style={{ textAlign: "center", marginTop: "50px", fontSize: "20px" }}>
+          The menu is currently unavailable. Please check back later.
+        </p>
+      )}
 
       <Modal
         isOpen={modal.isOpen}

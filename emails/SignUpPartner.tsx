@@ -51,7 +51,7 @@ export const AdminEmailComponent: React.FC<{
           alignItems: "center",
         }}
       >
-        New Partner Notification!!!
+        New Partner Notification
       </header>
       <div style={contentStyles}>
         <p>
@@ -146,9 +146,9 @@ export const PartnerWelcomeEmailComponent: React.FC<{
         <p>
           Hello <strong>{partnerFirstName}</strong>,
         </p>
-        <p>Warm greetings from Dibo Ruwa!</p>
+        <p>Warm greetings from Diboruwa</p>
         <p>
-          We are thrilled to have you onboard as our latest partner. Dibo Ruwa
+          We are thrilled to have you onboard as our latest partner. Diboruwa
           prides itself on building lasting partnerships, offering top-quality
           services, and emphasizing environmental sustainability.
         </p>
@@ -179,10 +179,10 @@ export const PartnerWelcomeEmailComponent: React.FC<{
         <p>
           Welcome to our community! We&#39;re confident that together, we&#39;ll
           create exceptional experiences for our customers and bring forward the
-          spirit of innovation and sustainability that defines Dibo Ruwa.
+          spirit of innovation and sustainability that defines Diboruwa.
         </p>
         <p>Looking forward to a fruitful association.</p>
-        <p>Warm Regards, The Dibo Ruwa Team</p>
+        <p>Warm Regards, The Diboruwa Team</p>
       </div>
     </div>
   );
@@ -237,7 +237,7 @@ export const PartnerVerificationEmailComponent: React.FC<{
           Hello <strong>{partnerFirstName}</strong> ,
         </p>
         <p>
-          Great news! Your partnership verification with Dibo Ruwa is now
+          Great news! Your partnership verification with Diboruwa is now
           complete. We&#39;re excited to have you on board and can&#39;t wait to
           see all the incredible value you&#39;ll bring to our platform.
         </p>
@@ -259,10 +259,10 @@ export const PartnerVerificationEmailComponent: React.FC<{
           {supportEmail} or {supportPhoneNumber}.
         </p>
         <p>
-          Welcome to the Dibo Ruwa family. Let&#39;s create amazing experiences
+          Welcome to the Diboruwa family. Let&#39;s create amazing experiences
           together!
         </p>
-        <p>Best wishes, The Dibo Ruwa Team</p>
+        <p>Best wishes, The Diboruwa Team</p>
       </div>
     </div>
   );
@@ -342,7 +342,7 @@ export const PartnerOrderNotificationComponent: React.FC<{
           alignItems: "center",
         }}
       >
-        New Order Received!!!
+        New Order Received
       </header>
 
       <div style={contentStyles}>
@@ -381,7 +381,7 @@ export const PartnerOrderNotificationComponent: React.FC<{
           For any queries or assistance, feel free to reach out to our support
           team.
         </p>
-        <p>Best Regards, Dibo Ruwa Support</p>
+        <p>Best Regards, Diboruwa Support</p>
       </div>
     </div>
   );
@@ -503,7 +503,7 @@ export const AdminOrderNotificationComponent: React.FC<{
           Thank you for ensuring our customers receive the best service
           possible.
         </p>
-        <p>Warm Regards, Dibo Ruwa Operations</p>
+        <p>Warm Regards, Diboruwa Operations</p>
       </div>
     </div>
   );
@@ -632,7 +632,7 @@ export const AdminOrderCancelNotificationComponent: React.FC<{
           Thank you for your swift attention to this matter. Let&#39;s ensure
           our customers experience minimal inconvenience.
         </p>
-        <p>Best Regards, Dibo Ruwa Operations</p>
+        <p>Best Regards, Diboruwa Operations</p>
       </div>
     </div>
   );
@@ -755,7 +755,7 @@ export const PartnerOrderAssignmentNotificationComponent: React.FC<{
           Thank you for your dedication and hard work. Together, we continue to
           provide exceptional service to our valued customers.
         </p>
-        <p>Warm Regards, Dibo Ruwa Operations</p>
+        <p>Warm Regards, Diboruwa Operations</p>
       </div>
     </div>
   );
@@ -819,7 +819,7 @@ export const DispatchStatusNotificationComponent: React.FC<{
       <div style={contentStyles}>
         <p>Dear {customerFirstName},</p>
         <p>
-          Great news! Your order with Dibo Ruwa has been dispatched and is on
+          Great news! Your order with Diboruwa has been dispatched and is on
           its way to you!
         </p>
         <p>
@@ -843,10 +843,10 @@ export const DispatchStatusNotificationComponent: React.FC<{
           {contactNumber}. Our team is always here to assist you.
         </p>
         <p>
-          Thank you for choosing Dibo Ruwa. We appreciate your trust in us and
+          Thank you for choosing Diboruwa. We appreciate your trust in us and
           hope to continue being your preferred choice.
         </p>
-        <p>Warm Regards, The Dibo Ruwa Team</p>
+        <p>Warm Regards, The Diboruwa Team</p>
       </div>
     </div>
   );
@@ -918,7 +918,7 @@ export const DeliveredStatusNotificationComponent: React.FC<{
       <div style={contentStyles}>
         <p>Dear {customerFirstName},</p>
         <p>
-          We&#39;re pleased to inform you that your order from Dibo Ruwa has
+          We&#39;re pleased to inform you that your order from Diboruwa has
           been successfully delivered. We hope everything is in order and up to
           your expectations!
         </p>
@@ -938,7 +938,7 @@ export const DeliveredStatusNotificationComponent: React.FC<{
           </li>
         </ul>
         <p>
-          At Dibo Ruwa, we continuously strive to enhance our services. Your
+          At Diboruwa, we continuously strive to enhance our services. Your
           feedback is invaluable to us. If you could take a moment to share your
           experience, it would help us serve you better in the future.
         </p>
@@ -952,10 +952,10 @@ export const DeliveredStatusNotificationComponent: React.FC<{
           help.
         </p>
         <p>
-          Thank you for choosing Dibo Ruwa, and we look forward to serving you
+          Thank you for choosing Diboruwa, and we look forward to serving you
           again!
         </p>
-        <p>Warmest Regards, The Dibo Ruwa Team</p>
+        <p>Warmest Regards, The Diboruwa Team</p>
       </div>
     </div>
   );
@@ -1014,7 +1014,7 @@ export const PaymentNotificationPartner: React.FC<{
         Thank you for being a valued partner. We look forward to another
         fruitful month ahead!
       </p>
-      <p>Best Regards, Dibo Ruwa Finance Team</p>
+      <p>Best Regards, Diboruwa Finance Team</p>
     </div>
   );
 };
@@ -1073,7 +1073,7 @@ export const PaymentNotificationAdmin: React.FC<{
         Thank you for ensuring our partners are compensated timely and
         accurately.
       </p>
-      <p>Warm Regards, Dibo Ruwa Finance Team</p>
+      <p>Warm Regards, Diboruwa Finance Team</p>
     </div>
   );
 };
@@ -1149,7 +1149,7 @@ export const NewQuoteRequestNotificationAdmin: React.FC<{
         Please ensure the request is addressed promptly, and a comprehensive
         quote is provided to the user. Your prompt action is appreciated.
       </p>
-      <p>Best Regards, Dibo Ruwa Operations Team</p>
+      <p>Best Regards, Diboruwa Operations Team</p>
     </div>
   );
 };
@@ -1215,10 +1215,10 @@ export const QuoteRequestConfirmationUser: React.FC<{
         please don&#39;t hesitate to contact us at  {" "}{adminContactInfo}.
       </p>
       <p>
-        Thank you for considering Dibo Ruwa for your {serviceType} needs.
+        Thank you for considering Diboruwa for your {serviceType} needs.
         We&#39;re eager to serve you!
       </p>
-      <p>Warm Regards, The Dibo Ruwa Team</p>
+      <p>Warm Regards, The Diboruwa Team</p>
     </div>
   );
 };

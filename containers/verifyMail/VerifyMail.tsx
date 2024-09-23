@@ -23,8 +23,8 @@ const SuccessComponent: React.FC = () => {
       </div>
       <h2>Verification Successful</h2>
       <p>
-        Your email has been verified successfully!!!. <br /> you will be
-        redirected to the Sign In page shortly
+        Your email has been verified successfully. <br /> You will be
+        redirected to the Sign In page shortly. 
       </p>
     </SuccessContainer>
   );
@@ -36,7 +36,7 @@ const FailureComponent: React.FC = () => {
       <div className="icon">
         <BsFillEnvelopeExclamationFill />{" "}
       </div>
-      <h2>Verification Failed</h2>
+      <h2>Verification failed</h2>
       <p>There was an issue verifying your email. Please try again.</p>
     </FailureContainer>
   );

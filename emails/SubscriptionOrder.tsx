@@ -41,7 +41,7 @@ const SubscriptionConfirmation: React.FC<SubscriptionConfirmationProps> = ({
   return (
     <div style={containerStyle}>
       <h1 style={headingStyle}>
-        Your Subscription with Dibo Ruwa is Confirmed!
+        Your Subscription with Diboruwa is Confirmed!
       </h1>
       <p>Hello {customerName},</p>
       <p>
@@ -57,11 +57,11 @@ const SubscriptionConfirmation: React.FC<SubscriptionConfirmationProps> = ({
           - Subscription Period: {startDate} to {endDate}
         </p>
       </div>
-      <p>Thank you for trusting Dibo Ruwa. We&#39;re excited to serve you!</p>
+      <p>Thank you for trusting Diboruwa. We&#39;re excited to serve you!</p>
       <p>
         Warmly,
         <br />
-        The Dibo Ruwa Team
+        The Diboruwa Team
       </p>
     </div>
   );

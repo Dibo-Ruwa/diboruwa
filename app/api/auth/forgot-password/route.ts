@@ -26,7 +26,7 @@ export async function POST(req: Request, res: Response) {
 
     if (!userExists) {
       return new Response(
-        "No user found, Try entering the correct email address",
+        "No user found. Please enter the correct email address.",
         { status: 400 }
       );
     }
@@ -39,7 +39,7 @@ export async function POST(req: Request, res: Response) {
 
     await sendEmail(
       userExists.email,
-      "Reset Password!!!",
+      "Reset Password",
       PasswordRecoveryEmail({
         userName: userExists.firstName,
         passwordResetLink: `${baseUrl}/reset-password?token=${resetToken}`,
@@ -48,7 +48,7 @@ export async function POST(req: Request, res: Response) {
 
     return NextResponse.json(
       {
-        message: "An email has been sent to reset your password",
+        message: "An email has been sent to verify your account successfuly.",
         resetToken,
         success: true,
       },

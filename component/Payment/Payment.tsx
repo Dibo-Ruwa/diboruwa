@@ -114,8 +114,8 @@ const Payment: FC<Props> = ({ modal }) => {
   const statesAndRegions: StateAndRegionData = {
     Kano: {
       locations: [
-        { name: "Danbare", fee: 300 },
-        { name: "Rimin Gata", fee: 300 },
+        { name: "Danbare", fee: 400 },
+        { name: "Rimin Gata", fee: 400 },
         { name: "Rijia Zaki", fee: 400 },
         { name: "Jambulo", fee: 500 },
         { name: "Buk Old Site", fee: 500 },

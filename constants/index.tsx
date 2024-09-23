@@ -324,11 +324,11 @@ export const PrivacyContent = [
     bulletList: [
       {
         header: "Service Provision",
-        text: "We use your personal information to fulfill your service requests, process transactions, and provide you with the services you have requested from Dibo Ruwa. ",
+        text: "We use your personal information to fulfill your service requests, process transactions, and provide you with the services you have requested from Diboruwa. ",
       },
       {
         header: "Communication",
-        text: "We may use your contact information to communicate with you regarding your service orders, updates, promotions, and other relevant information related to Dibo Ruwa.",
+        text: "We may use your contact information to communicate with you regarding your service orders, updates, promotions, and other relevant information related to Diboruwa.",
       },
       {
         header: "Improving Our Services",
@@ -388,7 +388,7 @@ export const TermsContent = [
     bulletList: [
       {
         header: "License",
-        text: "Dibo Ruwa grants you a limited, non-exclusive, non-transferable, and revocable license to access and use our website for personal and non-commercial purposes.",
+        text: "Diboruwa grants you a limited, non-exclusive, non-transferable, and revocable license to access and use our website for personal and non-commercial purposes.",
       },
       {
         header: "Prohibited Conduct",
@@ -401,11 +401,11 @@ export const TermsContent = [
     bulletList: [
       {
         header: "Ownership",
-        text: "All content, trademarks, logos, and intellectual property displayed on our website are the sole property of Dibo Ruwa or its licensors and are protected by copyright and other intellectual property laws ",
+        text: "All content, trademarks, logos, and intellectual property displayed on our website are the sole property of Diboruwa or its licensors and are protected by copyright and other intellectual property laws ",
       },
       {
         header: "Use of Content",
-        text: "You may not copy, reproduce, modify, distribute, or otherwise use any content from our website without obtaining prior written consent from Dibo Ruwa",
+        text: "You may not copy, reproduce, modify, distribute, or otherwise use any content from our website without obtaining prior written consent from Diboruwa",
       },
     ],
   },
@@ -415,7 +415,7 @@ export const TermsContent = [
     bulletList: [
       {
         header: "Service Providers",
-        text: "By placing an order for our services, you agree to pay the specified fees for the selected services. All service orders are subject to availability and acceptance by Dibo Ruwa. ",
+        text: "By placing an order for our services, you agree to pay the specified fees for the selected services. All service orders are subject to availability and acceptance by Diboruwa. ",
       },
       {
         header: "Payment",
@@ -429,11 +429,11 @@ export const TermsContent = [
     bulletList: [
       {
         header: "",
-        text: 'Our website and services are provided on an "as is" and "as available" basis. Dibo Ruwa makes no warranties or representations of any kind, whether express or implied, regarding the accuracy, reliability, or suitability of our website or services for your specific needs.',
+        text: 'Our website and services are provided on an "as is" and "as available" basis. Diboruwa makes no warranties or representations of any kind, whether express or implied, regarding the accuracy, reliability, or suitability of our website or services for your specific needs.',
       },
       {
         header: "",
-        text: "Dibo Ruwa does not guarantee that our website will be error-free, uninterrupted, or free from harmful code. We disclaim any liability arising from any technical issues, errors, or interruptions in the functioning of our website.",
+        text: "Diboruwa does not guarantee that our website will be error-free, uninterrupted, or free from harmful code. We disclaim any liability arising from any technical issues, errors, or interruptions in the functioning of our website.",
       },
     ],
   },
@@ -443,17 +443,17 @@ export const TermsContent = [
     bulletList: [
       {
         header: "",
-        text: ". In no event shall Dibo Ruwa, its officers, directors, employees, or agents be liable for any direct, indirect, incidental, special, or consequential damages resulting from your use of our website or services. ",
+        text: ". In no event shall Diboruwa, its officers, directors, employees, or agents be liable for any direct, indirect, incidental, special, or consequential damages resulting from your use of our website or services. ",
       },
       {
         header: "",
-        text: "Dibo Ruwa's total liability to you for any claims arising out of your use of our website or services shall not exceed the amount paid by you for the specific services in question. ",
+        text: "Diboruwa's total liability to you for any claims arising out of your use of our website or services shall not exceed the amount paid by you for the specific services in question. ",
       },
     ],
   },
   {
     header: "Indemnification",
-    text: "You agree to indemnify and hold Dibo Ruwa and its affiliates, employees, and agents harmless from any claims, losses, damages, liabilities, and expenses, including legal fees, arising out of your use of our website or services or any violation of these Terms and Conditions",
+    text: "You agree to indemnify and hold Diboruwa and its affiliates, employees, and agents harmless from any claims, losses, damages, liabilities, and expenses, including legal fees, arising out of your use of our website or services or any violation of these Terms and Conditions",
   },
   {
     header: "Governing Law and Jurisdiction",
@@ -461,7 +461,7 @@ export const TermsContent = [
   },
   {
     header: "Changes to Terms and Conditions",
-    text: "Dibo Ruwa reserves the right to modify or update these Terms and Conditions at any time without prior notice. Any changes will be effective immediately upon posting on this page. We encourage you to review these terms periodically to stay informed about any updates.",
+    text: "Diboruwa reserves the right to modify or update these Terms and Conditions at any time without prior notice. Any changes will be effective immediately upon posting on this page. We encourage you to review these terms periodically to stay informed about any updates.",
   },
   {
     header: "Contact Us",
@@ -534,7 +534,7 @@ export const planDetails: PlanDetails = {
     {
       title: "Lite Laundry",
       features: [
-        // "Dibo Ruwa Laundry Bag",
+        // "Diboruwa Laundry Bag",
         "20 clothing materials",
         "Gentle washing for delicate fabrics",
         "Stain treatment",
@@ -547,7 +547,7 @@ export const planDetails: PlanDetails = {
     {
       title: "Regular Laundry",
       features: [
-        "Dibo Ruwa Laundry Bag",
+        "Diboruwa Laundry Bag",
         "45 clothing materials",
         "Gentle washing for delicate fabrics",
         "Stain treatment",
@@ -560,7 +560,7 @@ export const planDetails: PlanDetails = {
     {
       title: "Family",
       features: [
-        "Dibo Ruwa Laundry Bag",
+        "Diboruwa Laundry Bag",
         "100 clothing materials",
         "Gentle washing for delicate fabrics",
         "Stain treatment",
@@ -894,7 +894,8 @@ export const products: Product[] = [
     slug: "sp1",
     categories: ["Rice and Grains"],
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
     // discount: 0,
     extras: [
       {
@@ -971,7 +972,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -1067,763 +1068,2231 @@ export const products: Product[] = [
       },
     ],
   },
+  // {
+  //   id: "2",
+  //   title: "Plain rice with chicken",
+  //   price: 2800,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701672664/plain_rice_beef_ll54l8.jpg",
+  //   categories: ["Rice and Grains"],
+  //   prep_time: "25 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp2",
+  //   vendor: "Pecan City",
+  //   // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+  //   openingDays: [],
+
+
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Sprite",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-00-32_bjqqtu.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "2",
+  //       title: "Water",
+  //       price: 200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "3",
+  //       title: "Can malt",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "4",
+  //       title: "Fanta",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_11-59-25_ncn2rn.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "5",
+  //       title: "Monster",
+  //       price: 800,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230974/Screenshot_from_2024-01-14_12-02-34_tqudb6.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "6",
+  //       title: "Predator",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231610/Screenshot_from_2024-01-14_12-26-26_x6cmkz.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "7",
+  //       title: "5 Alive Pulpy Orange",
+  //       price: 800,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "8",
+  //       title: "1L Hollandia Yoghurt",
+  //       price: 1200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231763/Screenshot_from_2024-01-14_12-29-09_c6vyzd.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "9",
+  //       title: "Chi Exotic - 1L",
+  //       price: 1200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232100/Screenshot_from_2024-01-14_12-33-52_jofkzf.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "10",
+  //       title: "CWAY Nutri-Milk Peach 50 cl",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232290/Screenshot_from_2024-01-14_12-37-54_macvts.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "11",
+  //       title: "Coke",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "12",
+  //       title: "Plantain",
+  //       price: 100,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234815/Screenshot_from_2024-01-14_13-19-46_xhm0nq.png",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "13",
+  //       title: "Fries",
+  //       price: 1000,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234979/Screenshot_from_2024-01-14_13-22-06_zl0ndp.png",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "14",
+  //       title: "Yamarita",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642843/Yamarita_evhgh6.jpg",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp2",
+  //       vendor: "Pecan City",
+  //     },
+  //   ],
+  // },
+  // {
+  //   id: "3",
+  //   title: "Fried rice with chicken",
+  //   price: 2850,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642840/fried_rice_beef_vt3j0y.jpg",
+  //   categories: ["Rice and Grains"],
+  //   prep_time: "25 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp3",
+  //   vendor: "Pecan City",
+  //   // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  //   openingDays: [],
+
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Sprite",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-00-32_bjqqtu.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "2",
+  //       title: "Water",
+  //       price: 200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "3",
+  //       title: "Can malt",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "4",
+  //       title: "Fanta",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_11-59-25_ncn2rn.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "5",
+  //       title: "Monster",
+  //       price: 800,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230974/Screenshot_from_2024-01-14_12-02-34_tqudb6.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "6",
+  //       title: "Predator",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231610/Screenshot_from_2024-01-14_12-26-26_x6cmkz.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "7",
+  //       title: "5 Alive Pulpy Orange",
+  //       price: 800,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "8",
+  //       title: "1L Hollandia Yoghurt",
+  //       price: 1200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231763/Screenshot_from_2024-01-14_12-29-09_c6vyzd.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "9",
+  //       title: "Chi Exotic - 1L",
+  //       price: 1200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232100/Screenshot_from_2024-01-14_12-33-52_jofkzf.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "10",
+  //       title: "CWAY Nutri-Milk Peach 50 cl",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232290/Screenshot_from_2024-01-14_12-37-54_macvts.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "11",
+  //       title: "Coke",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp3",
+  //       vendor: "Pecan City",
+  //     },
+  //   ],
+  // },
+  // {
+  //   id: "4",
+  //   title: "Fried rice with beef",
+  //   price: 1650,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642840/fried_rice_beef_vt3j0y.jpg",
+  //   categories: ["Rice and Grains"],
+  //   prep_time: "25 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp4",
+  //   vendor: "Pecan City",
+  //   // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  //   openingDays: [],
+
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Sprite",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-00-32_bjqqtu.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "2",
+  //       title: "Water",
+  //       price: 200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "3",
+  //       title: "Can malt",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp03",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "4",
+  //       title: "Fanta",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_11-59-25_ncn2rn.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "5",
+  //       title: "Monster",
+  //       price: 800,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230974/Screenshot_from_2024-01-14_12-02-34_tqudb6.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "6",
+  //       title: "Predator",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231610/Screenshot_from_2024-01-14_12-26-26_x6cmkz.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "7",
+  //       title: "5 Alive Pulpy Orange",
+  //       price: 800,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "8",
+  //       title: "1L Hollandia Yoghurt",
+  //       price: 1200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231763/Screenshot_from_2024-01-14_12-29-09_c6vyzd.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "9",
+  //       title: "Chi Exotic - 1L",
+  //       price: 1200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232100/Screenshot_from_2024-01-14_12-33-52_jofkzf.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "10",
+  //       title: "CWAY Nutri-Milk Peach 50 cl",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232290/Screenshot_from_2024-01-14_12-37-54_macvts.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "11",
+  //       title: "Coke",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "12",
+  //       title: "Plantain",
+  //       price: 100,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234815/Screenshot_from_2024-01-14_13-19-46_xhm0nq.png",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "13",
+  //       title: "Fries",
+  //       price: 1000,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234979/Screenshot_from_2024-01-14_13-22-06_zl0ndp.png",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "14",
+  //       title: "Yamarita",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642843/Yamarita_evhgh6.jpg",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp4",
+  //       vendor: "Pecan City",
+  //     },
+  //   ],
+  // },
+
+  // {
+  //   id: "5",
+  //   title: "Meat pie",
+  //   price: 650,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1691938468/diboruwa/Screenshot_from_2023-08-13_15-52-34_fofcpm.png",
+  //   categories: ["Snacks"],
+  //   prep_time: "25 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp5",
+  //   vendor: "Pecan City",
+  //   // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  //   openingDays: [],
+
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Sprite",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-00-32_bjqqtu.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "2",
+  //       title: "Water",
+  //       price: 200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "3",
+  //       title: "Can malt",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "4",
+  //       title: "Fanta",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_11-59-25_ncn2rn.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "5",
+  //       title: "Monster",
+  //       price: 800,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230974/Screenshot_from_2024-01-14_12-02-34_tqudb6.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "6",
+  //       title: "Predator",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231610/Screenshot_from_2024-01-14_12-26-26_x6cmkz.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "7",
+  //       title: "5 Alive Pulpy Orange",
+  //       price: 800,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "8",
+  //       title: "1L Hollandia Yoghurt",
+  //       price: 1200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231763/Screenshot_from_2024-01-14_12-29-09_c6vyzd.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "9",
+  //       title: "Chi Exotic - 1L",
+  //       price: 1200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232100/Screenshot_from_2024-01-14_12-33-52_jofkzf.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "10",
+  //       title: "CWAY Nutri-Milk Peach 50 cl",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232290/Screenshot_from_2024-01-14_12-37-54_macvts.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "11",
+  //       title: "Coke",
+  //       price: 300,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "12",
+  //       title: "Plantain",
+  //       price: 100,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234815/Screenshot_from_2024-01-14_13-19-46_xhm0nq.png",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "13",
+  //       title: "Fries",
+  //       price: 1000,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234979/Screenshot_from_2024-01-14_13-22-06_zl0ndp.png",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp013",
+  //       vendor: "Pecan City",
+  //     },
+  //     {
+  //       id: "14",
+  //       title: "Yamarita",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642843/Yamarita_evhgh6.jpg",
+  //       categories: ["Extras"],
+  //       prep_time: "25 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp5",
+  //       vendor: "Pecan City",
+  //     },
+  //   ],
+  // },
   {
     id: "2",
-    title: "Plain rice with chicken",
-    price: 2800,
+    title: "Jollof rice with chicken",
+    price: 2250,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701672664/plain_rice_beef_ll54l8.jpg",
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/jolof_rice_chicken_vvmvh3.png",
     categories: ["Rice and Grains"],
-    prep_time: "25 minutes",
+    prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp2",
-    vendor: "Pecan City",
+    vendor: "88 Take Out",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
-
     extras: [
       {
         id: "1",
-        title: "Sprite",
-        price: 300,
+        title: "Chicken",
+        price: 1400,
         imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-00-32_bjqqtu.png",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "2",
+        title: "Ponmo",
+        price: 200,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Beef",
+        price: 100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "4",
+        title: "Fish",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Panla fish",
+        price: 700,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "Moimoi",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "7",
+        title: "Plantain",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "8",
+        title: "Cowleg",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "9",
+        title: "Cowslaw",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "10",
+        title: "Sosa Fruit Drink",
+        price: 1100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp2",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
       {
-        id: "2",
+        id: "11",
         title: "Water",
-        price: 200,
+        price: 250,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp2",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
       {
-        id: "3",
-        title: "Can malt",
-        price: 400,
+        id: "12",
+        title: "Maltina",
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp2",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
+      
       {
-        id: "4",
-        title: "Fanta",
-        price: 300,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_11-59-25_ncn2rn.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "5",
-        title: "Monster",
-        price: 800,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230974/Screenshot_from_2024-01-14_12-02-34_tqudb6.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "6",
-        title: "Predator",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231610/Screenshot_from_2024-01-14_12-26-26_x6cmkz.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "7",
-        title: "5alive Pulpy Orange",
-        price: 800,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "8",
-        title: "1L Hollandia Yoghurt",
-        price: 1200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231763/Screenshot_from_2024-01-14_12-29-09_c6vyzd.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "9",
-        title: "Chi Exotic - 1L",
-        price: 1200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232100/Screenshot_from_2024-01-14_12-33-52_jofkzf.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "10",
-        title: "CWAY Nutri-Milk Peach 50 cl",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232290/Screenshot_from_2024-01-14_12-37-54_macvts.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "11",
+        id: "13",
         title: "Coke",
-        price: 300,
+        price: 400,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "12",
-        title: "Plantain",
-        price: 100,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234815/Screenshot_from_2024-01-14_13-19-46_xhm0nq.png",
-        categories: ["Extras"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
-      },
-      {
-        id: "13",
-        title: "Fries",
-        price: 1000,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234979/Screenshot_from_2024-01-14_13-22-06_zl0ndp.png",
-        categories: ["Extras"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp2",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
       {
         id: "14",
-        title: "Yamarita",
-        price: 400,
+        title: "Cway peach fruit drink",
+        price: 450,
         imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642843/Yamarita_evhgh6.jpg",
-        categories: ["Extras"],
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+        categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp2",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
+      {
+        id: "15",
+        title: "5 Alive Pulpy Orange",
+        price: 1200,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp2",
+        vendor: "88 Take Out",
+      },
+      
     ],
   },
+
   {
     id: "3",
     title: "Fried rice with chicken",
-    price: 2850,
+    price: 2250,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642840/fried_rice_beef_vt3j0y.jpg",
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409369/Fried_rice_with_chicken_n7ldik.jpg",
     categories: ["Rice and Grains"],
-    prep_time: "25 minutes",
+    prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp3",
-    vendor: "Pecan City",
+    vendor: "88 Take Out",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
-
     extras: [
       {
         id: "1",
-        title: "Sprite",
-        price: 300,
+        title: "Chicken",
+        price: 1400,
         imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-00-32_bjqqtu.png",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "2",
+        title: "Ponmo",
+        price: 200,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Beef",
+        price: 100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "4",
+        title: "Fish",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Panla fish",
+        price: 700,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "Moimoi",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "7",
+        title: "Plantain",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "8",
+        title: "Cowleg",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "9",
+        title: "Cowslaw",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "10",
+        title: "Sosa Fruit Drink",
+        price: 1100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp3",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
       {
-        id: "2",
+        id: "11",
         title: "Water",
-        price: 200,
+        price: 250,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp3",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
       {
-        id: "3",
-        title: "Can malt",
-        price: 400,
+        id: "12",
+        title: "Maltina",
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp3",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
+      
       {
-        id: "4",
-        title: "Fanta",
-        price: 300,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_11-59-25_ncn2rn.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp3",
-        vendor: "Pecan City",
-      },
-      {
-        id: "5",
-        title: "Monster",
-        price: 800,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230974/Screenshot_from_2024-01-14_12-02-34_tqudb6.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp3",
-        vendor: "Pecan City",
-      },
-      {
-        id: "6",
-        title: "Predator",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231610/Screenshot_from_2024-01-14_12-26-26_x6cmkz.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp3",
-        vendor: "Pecan City",
-      },
-      {
-        id: "7",
-        title: "5alive Pulpy Orange",
-        price: 800,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp3",
-        vendor: "Pecan City",
-      },
-      {
-        id: "8",
-        title: "1L Hollandia Yoghurt",
-        price: 1200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231763/Screenshot_from_2024-01-14_12-29-09_c6vyzd.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp3",
-        vendor: "Pecan City",
-      },
-      {
-        id: "9",
-        title: "Chi Exotic - 1L",
-        price: 1200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232100/Screenshot_from_2024-01-14_12-33-52_jofkzf.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp3",
-        vendor: "Pecan City",
-      },
-      {
-        id: "10",
-        title: "CWAY Nutri-Milk Peach 50 cl",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232290/Screenshot_from_2024-01-14_12-37-54_macvts.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp3",
-        vendor: "Pecan City",
-      },
-      {
-        id: "11",
+        id: "13",
         title: "Coke",
-        price: 300,
+        price: 400,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp3",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
+      {
+        id: "14",
+        title: "Cway peach fruit drink",
+        price: 450,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "15",
+        title: "5 Alive Pulpy Orange",
+        price: 1200,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      
     ],
+   
   },
   {
     id: "4",
-    title: "Fried rice with beef",
-    price: 1650,
+    title: "Jollof rice with beef",
+    price: 1100,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642840/fried_rice_beef_vt3j0y.jpg",
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409358/jolof_rice_with_beef_bdveti.png",
     categories: ["Rice and Grains"],
-    prep_time: "25 minutes",
+    prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp4",
-    vendor: "Pecan City",
+    vendor: "88 Take Out",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
-
     extras: [
       {
         id: "1",
-        title: "Sprite",
-        price: 300,
+        title: "Chicken",
+        price: 1400,
         imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-00-32_bjqqtu.png",
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "2",
+        title: "Ponmo",
+        price: 200,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Beef",
+        price: 100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "4",
+        title: "Fish",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Panla fish",
+        price: 700,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "Moimoi",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "7",
+        title: "Plantain",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "8",
+        title: "Cowleg",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "9",
+        title: "Cowslaw",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "10",
+        title: "Sosa Fruit Drink",
+        price: 1100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp4",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
       {
-        id: "2",
+        id: "11",
         title: "Water",
-        price: 200,
+        price: 250,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp4",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
       {
-        id: "3",
-        title: "Can malt",
-        price: 400,
+        id: "12",
+        title: "Maltina",
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
-        slug: "sp03",
-        vendor: "Pecan City",
-      },
-      {
-        id: "4",
-        title: "Fanta",
-        price: 300,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_11-59-25_ncn2rn.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
         slug: "sp4",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
+      
       {
-        id: "5",
-        title: "Monster",
-        price: 800,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230974/Screenshot_from_2024-01-14_12-02-34_tqudb6.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp4",
-        vendor: "Pecan City",
-      },
-      {
-        id: "6",
-        title: "Predator",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231610/Screenshot_from_2024-01-14_12-26-26_x6cmkz.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp4",
-        vendor: "Pecan City",
-      },
-      {
-        id: "7",
-        title: "5alive Pulpy Orange",
-        price: 800,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp4",
-        vendor: "Pecan City",
-      },
-      {
-        id: "8",
-        title: "1L Hollandia Yoghurt",
-        price: 1200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231763/Screenshot_from_2024-01-14_12-29-09_c6vyzd.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp4",
-        vendor: "Pecan City",
-      },
-      {
-        id: "9",
-        title: "Chi Exotic - 1L",
-        price: 1200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232100/Screenshot_from_2024-01-14_12-33-52_jofkzf.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp4",
-        vendor: "Pecan City",
-      },
-      {
-        id: "10",
-        title: "CWAY Nutri-Milk Peach 50 cl",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232290/Screenshot_from_2024-01-14_12-37-54_macvts.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp4",
-        vendor: "Pecan City",
-      },
-      {
-        id: "11",
+        id: "13",
         title: "Coke",
-        price: 300,
+        price: 400,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
         categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp4",
-        vendor: "Pecan City",
-      },
-      {
-        id: "12",
-        title: "Plantain",
-        price: 100,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234815/Screenshot_from_2024-01-14_13-19-46_xhm0nq.png",
-        categories: ["Extras"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp4",
-        vendor: "Pecan City",
-      },
-      {
-        id: "13",
-        title: "Fries",
-        price: 1000,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234979/Screenshot_from_2024-01-14_13-22-06_zl0ndp.png",
-        categories: ["Extras"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp4",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
       },
       {
         id: "14",
-        title: "Yamarita",
-        price: 400,
+        title: "Cway peach fruit drink",
+        price: 450,
         imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642843/Yamarita_evhgh6.jpg",
-        categories: ["Extras"],
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+        categories: ["Drinks"],
         prep_time: "25 minutes",
         opening_time: "11:00 AM",
         slug: "sp4",
-        vendor: "Pecan City",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "15",
+        title: "5 Alive Pulpy Orange",
+        price: 1200,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp4",
+        vendor: "88 Take Out",
       },
     ],
+   
   },
-
   {
     id: "5",
-    title: "Meat pie",
-    price: 650,
+    title: "Fried rice with beef",
+    price: 1100,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1691938468/diboruwa/Screenshot_from_2023-08-13_15-52-34_fofcpm.png",
-    categories: ["Snacks"],
-    prep_time: "25 minutes",
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409353/fried_ricd_with_beef_esvqfx.png",
+    categories: ["Breakfast"],
+    prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp5",
-    vendor: "Pecan City",
+    vendor: "88 Take Out",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
-
     extras: [
       {
         id: "1",
-        title: "Sprite",
-        price: 300,
+        title: "Chicken",
+        price: 1400,
         imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-00-32_bjqqtu.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "2",
-        title: "Water",
-        price: 200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "3",
-        title: "Can malt",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "4",
-        title: "Fanta",
-        price: 300,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_11-59-25_ncn2rn.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "5",
-        title: "Monster",
-        price: 800,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230974/Screenshot_from_2024-01-14_12-02-34_tqudb6.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "6",
-        title: "Predator",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231610/Screenshot_from_2024-01-14_12-26-26_x6cmkz.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "7",
-        title: "5alive Pulpy Orange",
-        price: 800,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "8",
-        title: "1L Hollandia Yoghurt",
-        price: 1200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705231763/Screenshot_from_2024-01-14_12-29-09_c6vyzd.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "9",
-        title: "Chi Exotic - 1L",
-        price: 1200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232100/Screenshot_from_2024-01-14_12-33-52_jofkzf.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "10",
-        title: "CWAY Nutri-Milk Peach 50 cl",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232290/Screenshot_from_2024-01-14_12-37-54_macvts.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "11",
-        title: "Coke",
-        price: 300,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
-        categories: ["Drinks"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "12",
-        title: "Plantain",
-        price: 100,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234815/Screenshot_from_2024-01-14_13-19-46_xhm0nq.png",
-        categories: ["Extras"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-      {
-        id: "13",
-        title: "Fries",
-        price: 1000,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705234979/Screenshot_from_2024-01-14_13-22-06_zl0ndp.png",
-        categories: ["Extras"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp013",
-        vendor: "Pecan City",
-      },
-      {
-        id: "14",
-        title: "Yamarita",
-        price: 400,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701642843/Yamarita_evhgh6.jpg",
-        categories: ["Extras"],
-        prep_time: "25 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp5",
-        vendor: "Pecan City",
-      },
-    ],
-  },
-  {
-    id: "6",
-    title: "Custard and Akara",
-    price: 520,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1691931043/diboruwa/Screenshot_from_2023-07-23_12-51-05_kt11tb.png",
-    categories: ["Breakfast"],
-    prep_time: "25 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp6",
-    vendor: "Sharon's Cook House",
-    openingDays: ["wed", "thu", "fri"],
-
-    extras: [
-      {
-        id: "1",
-        title: "Moimoi",
-        price: 370,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229390/Screenshot_from_2024-01-14_11-14-22_nokgba.png",
-        categories: ["Rice and Grains"],
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp6",
-        vendor: "Sharon's Cook House",
+        vendor: "88 Take Out",
       },
+      {
+        id: "2",
+        title: "Ponmo",
+        price: 200,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Beef",
+        price: 100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp5",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "4",
+        title: "Fish",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp5",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Panla fish",
+        price: 700,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp5",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "Moimoi",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp5",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "7",
+        title: "Plantain",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp5",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "8",
+        title: "Cowleg",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp5",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "9",
+        title: "Cowslaw",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp5",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "10",
+        title: "Sosa Fruit Drink",
+        price: 1100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "11",
+        title: "Water",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "12",
+        title: "Maltina",
+        price: 500,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      
+      {
+        id: "13",
+        title: "Coke",
+        price: 400,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "14",
+        title: "Cway peach fruit drink",
+        price: 450,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp3",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "15",
+        title: "5 Alive Pulpy Orange",
+        price: 1200,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp5",
+        vendor: "88 Take Out",
+      },
+      
     ],
+   
   },
   {
-    id: "7",
-    title: "Pap and Beans Cake (Kunu and Kose)",
-    price: 520,
+    id: "6",
+    title: "Plain Fried rice",
+    price: 1000,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1691931001/diboruwa/Screenshot_from_2023-07-23_12-48-37_aeja1o.png",
-    categories: ["Breakfast"],
-    prep_time: "25 minutes",
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726411130/fried_rice_qeqstl.png",
+    categories: ["Rice and Grains"],
+    prep_time: "30 minutes",
     opening_time: "11:00 AM",
-    slug: "sp7",
-    vendor: "Sharon's Cook House",
-    openingDays: ["wed", "thu", "fri"],
-
+    slug: "sp6",
+    vendor: "88 Take Out",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
     extras: [
       {
         id: "1",
-        title: "Moimoi",
-        price: 370,
+        title: "Chicken",
+        price: 1400,
         imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229390/Screenshot_from_2024-01-14_11-14-22_nokgba.png",
-        categories: ["Rice and Grains"],
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "2",
+        title: "Ponmo",
+        price: 200,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Beef",
+        price: 100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "4",
+        title: "Fish",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Panla fish",
+        price: 700,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "Moimoi",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "7",
+        title: "Plantain",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "8",
+        title: "Cowleg",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "9",
+        title: "Cowslaw",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "10",
+        title: "Sosa Fruit Drink",
+        price: 1100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "11",
+        title: "Water",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "12",
+        title: "Maltina",
+        price: 500,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      
+      {
+        id: "13",
+        title: "Coke",
+        price: 400,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "14",
+        title: "Cway peach fruit drink",
+        price: 450,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "15",
+        title: "5 Alive Pulpy Orange",
+        price: 1200,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp6",
+        vendor: "88 Take Out",
+      },
+      
+    ],
+   
+  },
+  {
+    id: "7",
+    title: "Plain Jollof rice",
+    price: 1000,
+    imageURL:
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726411147/fried_riece_qxmtni.png",
+    categories: ["Rice and Grains"],
+    prep_time: "30 minutes",
+    opening_time: "11:00 AM",
+    slug: "sp7",
+    vendor: "88 Take Out",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    extras: [
+      {
+        id: "1",
+        title: "Chicken",
+        price: 1400,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
+        categories: ["Protein"],
         prep_time: "24 hours",
         opening_time: "11:00 AM",
         slug: "sp7",
-        vendor: "Sharon's Cook House",
+        vendor: "88 Take Out",
       },
+      {
+        id: "2",
+        title: "Ponmo",
+        price: 200,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/Ponmo_jokomp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Beef",
+        price: 100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409372/extra_beef_l3subi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "4",
+        title: "Fish",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409342/fish_oss625.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Panla fish",
+        price: 700,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409341/Panla_fish_galemz.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "Moimoi",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "7",
+        title: "Plantain",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "8",
+        title: "Cowleg",
+        price: 550,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "9",
+        title: "Cowslaw",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
+        categories: ["Protein"],
+        prep_time: "24 hours",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+
+        {
+          id: "10",
+          title: "Sosa Fruit Drink",
+          price: 1100,
+          imageURL:
+            "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
+          categories: ["Drinks"],
+          prep_time: "25 minutes",
+          opening_time: "11:00 AM",
+          slug: "sp7",
+          vendor: "88 Take Out",
+        },
+        {
+          id: "11",
+          title: "Water",
+          price: 250,
+          imageURL:
+            "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+          categories: ["Drinks"],
+          prep_time: "25 minutes",
+          opening_time: "11:00 AM",
+          slug: "sp7",
+          vendor: "88 Take Out",
+        },
+        {
+          id: "12",
+          title: "Maltina",
+          price: 500,
+          imageURL:
+            "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+          categories: ["Drinks"],
+          prep_time: "25 minutes",
+          opening_time: "11:00 AM",
+          slug: "sp7",
+          vendor: "88 Take Out",
+        },
+        
+        {
+          id: "13",
+          title: "Coke",
+          price: 400,
+          imageURL:
+            "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+          categories: ["Drinks"],
+          prep_time: "25 minutes",
+          opening_time: "11:00 AM",
+          slug: "sp7",
+          vendor: "88 Take Out",
+        },
+        {
+          id: "14",
+          title: "Cway peach fruit drink",
+          price: 450,
+          imageURL:
+            "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+          categories: ["Drinks"],
+          prep_time: "25 minutes",
+          opening_time: "11:00 AM",
+          slug: "sp7",
+          vendor: "88 Take Out",
+        },
+        {
+          id: "15",
+          title: "5 Alive Pulpy Orange",
+          price: 1200,
+          imageURL:
+            "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+          categories: ["Drinks"],
+          prep_time: "25 minutes",
+          opening_time: "11:00 AM",
+          slug: "sp7",
+          vendor: "88 Take Out",
+        },
+      
+        
+      
     ],
+   
   },
+  {
+    id: "8",
+    title: "Chicken Shawarma",
+    price: 2000,
+    imageURL:
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726441880/shawarma_sp9avs.png",
+    categories: ["Snacks"],
+    prep_time: "30 minutes",
+    opening_time: "11:00 AM",
+    slug: "sp8",
+    vendor: "88 Take Out",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    extras: [
+      {
+        id: "1",
+        title: "Sosa Fruit Drink",
+        price: 1100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "2",
+        title: "Water",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Maltina",
+        price: 500,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      
+      {
+        id: "4",
+        title: "Coke",
+        price: 400,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Cway peach fruit drink",
+        price: 450,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "5 Alive Pulpy Orange",
+        price: 1200,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp7",
+        vendor: "88 Take Out",
+      },
+    
+      
+    ],
+   
+  },
+  {
+    id: "8",
+    title: "Beef Shawarma",
+    price: 1800,
+    imageURL:
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409376/beef_shawarma_qouqfj.png",
+    categories: ["Snacks"],
+    prep_time: "30 minutes",
+    opening_time: "11:00 AM",
+    slug: "sp8",
+    vendor: "88 Take Out",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    extras: [
+      {
+        id: "1",
+        title: "Sosa Fruit Drink",
+        price: 1100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "2",
+        title: "Water",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Maltina",
+        price: 500,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      
+      {
+        id: "4",
+        title: "Coke",
+        price: 400,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Cway peach fruit drink",
+        price: 450,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "5 Alive Pulpy Orange",
+        price: 1200,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp8",
+        vendor: "88 Take Out",
+      },
+    
+      
+    ],
+   
+  },
+  {
+    id: "9",
+    title: "Mixed Shawarma",
+    price: 2200,
+    imageURL:
+      "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409388/chicken_shawarma_ykbsko.png",
+    categories: ["Snacks"],
+    prep_time: "30 minutes",
+    opening_time: "11:00 AM",
+    slug: "sp9",
+    vendor: "88 Take Out",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    extras: [
+      {
+        id: "1",
+        title: "Sosa Fruit Drink",
+        price: 1100,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493326/Sosa_bgzrfu.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp9",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "2",
+        title: "Water",
+        price: 250,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_11-57-15_z4qjke.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp9",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "3",
+        title: "Maltina",
+        price: 500,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230975/Screenshot_from_2024-01-14_12-03-27_tdmsvc.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp9",
+        vendor: "88 Take Out",
+      },
+      
+      {
+        id: "4",
+        title: "Coke",
+        price: 400,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705232362/Screenshot_from_2024-01-14_12-36-40_vyx9ek.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp9",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "5",
+        title: "Cway peach fruit drink",
+        price: 450,
+        imageURL:
+          "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726493655/peach_ionxbk.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp9",
+        vendor: "88 Take Out",
+      },
+      {
+        id: "6",
+        title: "5 Alive Pulpy Orange",
+        price: 1200,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
+        categories: ["Drinks"],
+        prep_time: "25 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp9",
+        vendor: "88 Take Out",
+      },
+    
+      
+    ],
+   
+  },
+  // {
+  //   id: "6",
+  //   title: "Custard and Akara",
+  //   price: 520,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1691931043/diboruwa/Screenshot_from_2023-07-23_12-51-05_kt11tb.png",
+  //   categories: ["Breakfast"],
+  //   prep_time: "25 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp8",
+  //   vendor: "Sharon's Cook House",
+  //   openingDays: ["wed", "thu", "fri"],
+
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Moimoi",
+  //       price: 370,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229390/Screenshot_from_2024-01-14_11-14-22_nokgba.png",
+  //       categories: ["Rice and Grains"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp6",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //   ],
+  // },
+  // {
+  //   id: "7",
+  //   title: "Pap and Beans Cake (Kunu and Kose)",
+  //   price: 520,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1691931001/diboruwa/Screenshot_from_2023-07-23_12-48-37_aeja1o.png",
+  //   categories: ["Breakfast"],
+  //   prep_time: "25 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp7",
+  //   vendor: "Sharon's Cook House",
+  //   openingDays: ["wed", "thu", "fri"],
+
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Moimoi",
+  //       price: 370,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229390/Screenshot_from_2024-01-14_11-14-22_nokgba.png",
+  //       categories: ["Rice and Grains"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp7",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //   ],
+  // },
   {
     id: "8",
     title: "Tuwo and Egusi with Beef",
@@ -1949,134 +3418,147 @@ export const products: Product[] = [
     
     ],
   },
-  {
-    id: "9",
-    title: "Snacks - Doughnuts, Meat Pies, Fish rolls, Puff-puff ",
-    price: 8200,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706780021/Sharoon%20Cook/Doughnut_pie_etc_8000_udvwuj.jpg",
-    categories: ["Snacks"],
-    prep_time: "25 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp9",
-    vendor: "Sharon's Cook House",
-    openingDays: ["wed", "thu", "fri"],
+  // {
+  //   id: "9",
+  //   title: "Snacks - Doughnuts, Meat Pies, Fish rolls, Puff-puff ",
+  //   price: 8200,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706780021/Sharoon%20Cook/Doughnut_pie_etc_8000_udvwuj.jpg",
+  //   categories: ["Snacks"],
+  //   prep_time: "25 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp9",
+  //   vendor: "Sharon's Cook House",
+  //   openingDays: ["wed", "thu", "fri"],
 
-    extras: [
-      {
-        id: "1",
-        title: "Tigernut Drink - Kunu Aya",
-        price: 315,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229493/tigernut_drink_-_kunu_haya_vxa6jh.png",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-      {
-        id: "2",
-        title: "Tigernut Drink - Kunu Aya",
-        price: 525,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229493/tigernut_drink_-_kunu_haya_vxa6jh.png",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-      {
-        id: "3",
-        title: "Millet Drink - Kunu Gero",
-        price: 525,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229488/kunu_gero_vkm5jp.png",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-      {
-        id: "4",
-        title: "Zobo Drink",
-        price: 525,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229493/Screenshot_from_2024-01-14_11-35-19_u1y16t.png",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-      {
-        id: "5",
-        title: "Zobo Drink",
-        price: 315,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229493/Screenshot_from_2024-01-14_11-35-19_u1y16t.png",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-      {
-        id: "6",
-        title: "Heart Juice",
-        price: 1050,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229490/Screenshot_from_2024-01-14_11-37-44_jt3pim.png",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-      {
-        id: "6",
-        title: "Yoghurt",
-        price: 525,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229484/Screenshot_from_2024-01-14_11-39-20_xlalkd.png",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-      {
-        id: "7",
-        title: "Yoghurt",
-        price: 840,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229484/Screenshot_from_2024-01-14_11-39-20_xlalkd.png",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-      {
-        id: "8",
-        title: "Fruit Juice",
-        price: 1050,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706780018/Sharoon%20Cook/Fruit_juice_1000_each_vnwors.jpg",
-        categories: ["Drinks"],
-        prep_time: "24 hours",
-        opening_time: "11:00 AM",
-        slug: "sp9",
-        vendor: "Sharon's Cook House",
-      },
-    ],
-  },
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Tigernut Drink - Kunu Aya",
+  //       price: 315,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229493/tigernut_drink_-_kunu_haya_vxa6jh.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //     {
+  //       id: "2",
+  //       title: "Tigernut Drink - Kunu Aya",
+  //       price: 525,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229493/tigernut_drink_-_kunu_haya_vxa6jh.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //     {
+  //       id: "3",
+  //       title: "Millet Drink - Kunu Gero",
+  //       price: 525,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229488/kunu_gero_vkm5jp.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //     {
+  //       id: "4",
+  //       title: "Zobo Drink",
+  //       price: 525,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229493/Screenshot_from_2024-01-14_11-35-19_u1y16t.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //     {
+  //       id: "5",
+  //       title: "Zobo Drink",
+  //       price: 315,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229493/Screenshot_from_2024-01-14_11-35-19_u1y16t.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //     {
+  //       id: "6",
+  //       title: "Heart Juice",
+  //       price: 1050,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229490/Screenshot_from_2024-01-14_11-37-44_jt3pim.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //     {
+  //       id: "6",
+  //       title: "Yoghurt",
+  //       price: 525,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229484/Screenshot_from_2024-01-14_11-39-20_xlalkd.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //     {
+  //       id: "7",
+  //       title: "Yoghurt",
+  //       price: 840,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705229484/Screenshot_from_2024-01-14_11-39-20_xlalkd.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //     {
+  //       id: "8",
+  //       title: "Fruit Juice",
+  //       price: 1050,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706780018/Sharoon%20Cook/Fruit_juice_1000_each_vnwors.jpg",
+  //       categories: ["Drinks"],
+  //       prep_time: "24 hours",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp9",
+  //       vendor: "Sharon's Cook House",
+  //     },
+  //   ],
+  // },
   {
     id: "10",
+    title: "Jolof Rice with Goat meat",
+    price: 1400,
+    imageURL:
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706804954/Screenshot_from_2024-02-01_17-23-44_comph2.png",
+    categories: ["Rice and grains"],
+    prep_time: "20 minutes",
+    opening_time: "11:00 AM",
+    slug: "sp12",
+    vendor: "EatWithEesha",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  },
+  {
+    id: "11",
     title: "Efo riro",
-    price: 1300,
+    price: 1800,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1691938479/diboruwa/Screenshot_from_2023-08-13_15-53-36_juo2h5.png",
     categories: ["Soup"],
@@ -2087,7 +3569,7 @@ export const products: Product[] = [
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
   // {
-  //   id: "11",
+  //   id: "12",
   //   title: "White rice with vegetable soup",
   //   price: 1350,
   //   imageURL:
@@ -2102,17 +3584,20 @@ export const products: Product[] = [
   // },
   {
     id: "12",
-    title: "Jolof Rice with Plantain and Goat meat",
-    price: 1400,
+    title: "Pounded yam with egusi soup and beef",
+    price: 1450,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706804954/Screenshot_from_2024-02-01_17-23-44_comph2.png",
-    categories: ["Rice and grains"],
-    prep_time: "20 minutes",
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
+    categories: ["Swallow"],
+    prep_time: "30 minutes",
     opening_time: "11:00 AM",
-    slug: "sp12",
+    slug: "sp21",
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+
+    // discount: 0.5,
   },
+ 
   {
     id: "13",
     title: "Dan wake",
@@ -2141,8 +3626,8 @@ export const products: Product[] = [
   },
   {
     id: "15",
-    title: "Amala with vegetable Soup and Beef",
-    price: 1100,
+    title: "2 wraps of Amala with beef",
+    price: 1950,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
     categories: ["Swallow"],
@@ -2155,7 +3640,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Extra Protein",
-        price: 200,
+        price: 300,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
         categories: ["Drinks"],
@@ -2170,7 +3655,7 @@ export const products: Product[] = [
   {
     id: "16",
     title: "White rice with vegetable soup, and beef",
-    price: 800,
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210490/White%20rice%20with%20vegetable%20soup%20and%20plantain%201500.jpg",
     categories: ["Rice and Grains"],
@@ -2183,7 +3668,7 @@ export const products: Product[] = [
   },
   {
     id: "17",
-    title: "Ewa agoyin (beans) with ponmo and plantain ",
+    title: "Ewa agoyin (beans)",
     price: 1100,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706867920/Screenshot_from_2024-02-02_10-57-18_vk4hgo.png",
@@ -2209,23 +3694,23 @@ export const products: Product[] = [
 
     // discount: 0.5,
   },
-  {
-    id: "19",
-    title: "1 liter of stew with fish, Ponmo, and boiled egg",
-    price: 8990,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211999/Screenshot_from_2023-11-28_23-47-35_luktkz.png",
-    categories: ["Soup"],
-    prep_time: "30 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp19",
-    vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-  },
+  // {
+  //   id: "19",
+  //   title: "1 liter of stew with fish, Ponmo, and boiled egg",
+  //   price: 12990,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211999/Screenshot_from_2023-11-28_23-47-35_luktkz.png",
+  //   categories: ["Soup"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp19",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  // },
   {
     id: "20",
-    title: "Jolof spaghetti with chicken and plantain",
-    price: 1690,
+    title: "Jolof spaghetti with chicken",
+    price: 3500,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212285/photo_5967755370602545228_y_rnxkis.jpg",
     categories: ["Rice and Grains"],
@@ -2240,7 +3725,7 @@ export const products: Product[] = [
   {
     id: "21",
     title: "Pounded yam with egusi soup and goat meat",
-    price: 900,
+    price: 1500,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -2340,7 +3825,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -2411,7 +3896,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp23",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -2488,7 +3974,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -2559,7 +4045,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp24",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -2636,7 +4123,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -2707,7 +4194,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp25",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -2784,7 +4272,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -2855,7 +4343,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp26",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -2932,7 +4421,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -3003,7 +4492,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp27",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -3080,7 +4570,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -3151,7 +4641,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp28",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -3228,7 +4719,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -3299,7 +4790,9 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp29",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
+
 
     extras: [
       {
@@ -3376,7 +4869,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -3447,7 +4940,9 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp30",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
+
 
     extras: [
       {
@@ -3524,7 +5019,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -3847,20 +5342,33 @@ export const products: Product[] = [
      
     ],
   },
+  // {
+  //   id: "34",
+  //   title: "Ewa agoyin with plantain and bread",
+  //   price: 1800,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211063/photo_5967755370602545226_y_gxixvt.jpg",
+  //   categories: ["Reans"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp34",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+
+  //   // discount: 0.5,
+  // },
   {
     id: "34",
-    title: "Ewa agoyin with plantain and bread",
-    price: 1200,
+    title: "Ewa agoyin with plantain",
+    price: 1300,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701211063/photo_5967755370602545226_y_gxixvt.jpg",
-    categories: ["Reans"],
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706867920/Screenshot_from_2024-02-02_10-57-18_vk4hgo.png",
+    categories: ["Beans"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp34",
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-
-    // discount: 0.5,
   },
   {
     id: "35",
@@ -3873,7 +5381,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp35",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -3950,7 +5459,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -4057,7 +5566,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp36",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
   },
   {
     id: "37",
@@ -4070,7 +5580,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp37",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -4147,7 +5658,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -4254,7 +5765,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp38",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -4331,7 +5843,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -4438,7 +5950,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp39",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -4515,7 +6028,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -4622,7 +6135,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp40",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -4699,7 +6213,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -4806,7 +6320,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp41",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
 
     extras: [
       {
@@ -4883,7 +6398,7 @@ export const products: Product[] = [
       },
       {
         id: "7",
-        title: "5alive Pulpy Orange",
+        title: "5 Alive Pulpy Orange",
         price: 800,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -4990,7 +6505,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp42",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
   },
   {
     id: "43",
@@ -5003,7 +6519,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp43",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
   },
   {
     id: "44",
@@ -5016,7 +6533,9 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp44",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
+
   },
   {
     id: "45",
@@ -5029,7 +6548,9 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp45",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
+
   },
   {
     id: "46",
@@ -5042,7 +6563,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp46",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
   },
   {
     id: "47",
@@ -5055,11 +6577,12 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp47",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
   },
   {
     id: "48",
-    title: "5alive Pulpy Orange",
+    title: "5 Alive Pulpy Orange",
     price: 800,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1705230976/Screenshot_from_2024-01-14_12-05-21_uywk1y.png",
@@ -5068,7 +6591,9 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp48",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
+
   },
   {
     id: "49",
@@ -5081,7 +6606,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp49",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
   },
   {
     id: "50",
@@ -5094,7 +6620,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp50",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
   },
   {
     id: "51",
@@ -5107,7 +6634,8 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp51",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
   },
   {
     id: "52",
@@ -5120,7 +6648,9 @@ export const products: Product[] = [
     opening_time: "11:00 AM",
     slug: "sp52",
     vendor: "Pecan City",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+    // openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    openingDays: [],
+
   },
   // Thursday to Saturday
   {
@@ -8370,8 +9900,8 @@ export const products: Product[] = [
   },
   {
     id: "113",
-    title: "Fried Rice With Chicken and Plantain",
-    price: 1750,
+    title: "Jolof rice With Chicken",
+    price: 2450,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807187/Party_jolof_rice_-_fried_rice_with_chicken_1500_with_plantain_1700_tahoc5.jpg",
     categories: ["Rice and grains"],
@@ -8381,36 +9911,64 @@ export const products: Product[] = [
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
+  // {
+  //   id: "114",
+  //   title: "Fried Rice with Chicken",
+  //   price: 2450,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807187/Party_jolof_rice_-_fried_rice_with_chicken_1500_with_plantain_1700_tahoc5.jpg",
+  //   categories: ["Rice and grains"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp114",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  // },
   {
     id: "114",
-    title: "Fried Rice with Chicken",
-    price: 1550,
+    title: "2 wraps of Amala with Chicken",
+    price: 3000,
     imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807187/Party_jolof_rice_-_fried_rice_with_chicken_1500_with_plantain_1700_tahoc5.jpg",
-    categories: ["Rice and grains"],
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
+    categories: ["Swallow"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp114",
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+    extras: [
+      {
+        id: "1",
+        title: "Extra Protein",
+        price: 400,
+        imageURL:
+          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
+        categories: ["Drinks"],
+        prep_time: "20 minutes",
+        opening_time: "11:00 AM",
+        slug: "sp114",
+        vendor: "EatWithEesha",
+      },
+    
+    ],
   },
-  {
-    id: "115",
-    title: "Rice and Beans with Chicken",
-    price: 1750,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1707067092/Rice_with_beans_and_chicken_1700_x1w6pl.jpg",
-    categories: ["Rice and grains"],
-    prep_time: "30 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp115",
-    vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-  },
+  // {
+  //   id: "115",
+  //   title: "Rice and Beans with Chicken",
+  //   price: 1750,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1707067092/Rice_with_beans_and_chicken_1700_x1w6pl.jpg",
+  //   categories: ["Rice and grains"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp115",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  // },
   {
     id: "116",
-    title: "Amala with Egusi Soup and Ponmo",
-    price: 1100,
+    title: "2 wraps of Amala with Intestine",
+    price: 1850,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1707067205/Amala_with_Egusi_soup_abula_vegetable_soup_ogbono_soup_with_beef_assorted_ponmo_1100_okryee.jpg",
     categories: ["Rice and grains"],
@@ -8423,7 +9981,7 @@ export const products: Product[] = [
   {
     id: "117",
     title: "Boiled Yam With Egg Sauce",
-    price: 1100,
+    price: 2550,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807186/Boiled_yam_with_egg_sauce_1300_xjoszw.jpg",
     categories: ["Swallow"],
@@ -8436,7 +9994,7 @@ export const products: Product[] = [
   {
     id: "118",
     title: "Ogbono with Fufu Akpu",
-    price: 1350,
+    price: 1750,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807186/Ogbono_with_fufu_Akpu_1300_with_extra_protein_1500_m6lkxf.jpg",
     categories: ["Swallow"],
@@ -8449,7 +10007,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Extra Protein",
-        price: 200,
+        price: 300,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
         categories: ["Drinks"],
@@ -8463,7 +10021,7 @@ export const products: Product[] = [
   },
   {
     id: "119",
-    title: "Egusi Soup with Semovita and Cow Leg",
+    title: "2 wraps of Semovita and Beef",
     price: 1550,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807186/Egusi_soup_with_Semovita_and_cow_leg_1500_with_extra_protein_1700_wyr8kw.jpg",
@@ -8477,7 +10035,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Extra Protein",
-        price: 200,
+        price: 300,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
         categories: ["Drinks"],
@@ -8489,37 +10047,37 @@ export const products: Product[] = [
     
     ],
   },
-  {
-    id: "120",
-    title: "Amala with Gbegeri and Ewedu and Beef",
-    price: 1100,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808551/Amala_with_gbegeri_ewedu_and_proteins_1300_with_extra_protein_1500_sukafy.jpg",
-    categories: ["Swallow"],
-    prep_time: "20 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp119",
-    vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-    extras: [
-      {
-        id: "1",
-        title: "Extra Protein",
-        price: 200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
-        categories: ["Drinks"],
-        prep_time: "20 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp120",
-        vendor: "EatWithEesha",
-      },
+  // {
+  //   id: "120",
+  //   title: "Amala with Gbegeri and Ewedu and Beef",
+  //   price: 1100,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808551/Amala_with_gbegeri_ewedu_and_proteins_1300_with_extra_protein_1500_sukafy.jpg",
+  //   categories: ["Swallow"],
+  //   prep_time: "20 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp119",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Extra Protein",
+  //       price: 200,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "20 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp120",
+  //       vendor: "EatWithEesha",
+  //     },
     
-    ],
-  },
+  //   ],
+  // },
   {
     id: "121",
-    title: "Ewa agoyin (beans) with plantain and beef ",
+    title: "Ewa agoyin (beans)",
     price: 1100,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706867920/Screenshot_from_2024-02-02_10-57-18_vk4hgo.png",
@@ -8533,7 +10091,7 @@ export const products: Product[] = [
   {
     id: "122",
     title: "Ewa agoyin (beans) with plantain and assorted ",
-    price: 1100,
+    price: 1800,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706867920/Screenshot_from_2024-02-02_10-57-18_vk4hgo.png",
     categories: ["Beans"],
@@ -8546,7 +10104,7 @@ export const products: Product[] = [
   {
     id: "123",
     title: "Pounded Yam with egusi soup and beef",
-    price: 800,
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -8559,7 +10117,7 @@ export const products: Product[] = [
   {
     id: "124",
     title: "Pounded Yam with egusi soup and ponmo",
-    price: 800,
+    price: 1400,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -8572,7 +10130,7 @@ export const products: Product[] = [
   {
     id: "125",
     title: "Pounded Yam with egusi soup and assorted",
-    price: 800,
+    price: 1600,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -8582,38 +10140,38 @@ export const products: Product[] = [
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },
-  {
-    id: "126",
-    title: "Amala with Egusi Soup and beef",
-    price: 1100,
-    imageURL:
-      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
-    categories: ["Swallow"],
-    prep_time: "30 minutes",
-    opening_time: "11:00 AM",
-    slug: "sp126",
-    vendor: "EatWithEesha",
-    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
-    extras: [
-      {
-        id: "1",
-        title: "Extra Protein",
-        price: 200,
-        imageURL:
-          "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
-        categories: ["Drinks"],
-        prep_time: "20 minutes",
-        opening_time: "11:00 AM",
-        slug: "sp126",
-        vendor: "EatWithEesha",
-      },
+  // {
+  //   id: "126",
+  //   title: "2 wraps of Amala with beef",
+  //   price: 1900,
+  //   imageURL:
+  //     "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
+  //   categories: ["Swallow"],
+  //   prep_time: "30 minutes",
+  //   opening_time: "11:00 AM",
+  //   slug: "sp126",
+  //   vendor: "EatWithEesha",
+  //   openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  //   extras: [
+  //     {
+  //       id: "1",
+  //       title: "Extra Protein",
+  //       price: 400,
+  //       imageURL:
+  //         "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
+  //       categories: ["Drinks"],
+  //       prep_time: "20 minutes",
+  //       opening_time: "11:00 AM",
+  //       slug: "sp126",
+  //       vendor: "EatWithEesha",
+  //     },
     
-    ],
-  },
+  //   ],
+  // },
   {
     id: "127",
     title: "Amala with Ogbono Soup and Assorted",
-    price: 1100,
+    price: 2000,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1707066542/Amala_with_ogbono_soup_with_assorted_1100_ocif4w.jpg",
     categories: ["Swallow"],
@@ -8626,7 +10184,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Extra Protein",
-        price: 200,
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706808167/Screenshot_from_2024-02-01_18-22-05_pga5sz.png",
         categories: ["Drinks"],
@@ -8641,7 +10199,7 @@ export const products: Product[] = [
   {
     id: "128",
     title: "Pounded yam with egusi soup and Chicken",
-    price: 1650,
+    price: 2550,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701212668/photo_5967755370602545231_y_ard2qd.jpg",
     categories: ["Swallow"],
@@ -8655,14 +10213,27 @@ export const products: Product[] = [
   },
   {
     id: "129",
-    title: "Amala with Ewedu and Gbegiri and Chicken",
-    price: 1550,
+    title: "2 wraps of Amala with Chicken",
+    price: 3000,
     imageURL:
       "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1701210418/-5967755370602545238_121_ruwgxn.jpg",
     categories: ["Swallow"],
     prep_time: "30 minutes",
     opening_time: "11:00 AM",
     slug: "sp129",
+    vendor: "EatWithEesha",
+    openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
+  },
+  {
+    id: "130",
+    title: "Fried Rice With Chicken",
+    price: 2450,
+    imageURL:
+      "https://res.cloudinary.com/zeeson-info-tech-and-innovations/image/upload/v1706807187/Party_jolof_rice_-_fried_rice_with_chicken_1500_with_plantain_1700_tahoc5.jpg",
+    categories: ["Rice and grains"],
+    prep_time: "30 minutes",
+    opening_time: "11:00 AM",
+    slug: "sp130",
     vendor: "EatWithEesha",
     openingDays: ["mon", "tue", "wed", "thu", "fri", "sat"],
   },

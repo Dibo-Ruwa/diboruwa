@@ -136,7 +136,7 @@ export async function POST(req: Request, res: Response) {
     return NextResponse.json(
       {
         subscriptions: allSubscriptions,
-        message: "Subscription added successfully!!!",
+        message: "Subscription added successfully",
         subscription: sub,
         success: true,
       },
