@@ -1885,7 +1885,7 @@ export const products: Product[] = [
       },
       {
         id: "9",
-        title: "Cowslaw",
+        title: "Coleslaw",
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
@@ -2083,7 +2083,7 @@ export const products: Product[] = [
       },
       {
         id: "9",
-        title: "Cowslaw",
+        title: "Coleslaw",
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
@@ -2281,7 +2281,7 @@ export const products: Product[] = [
       },
       {
         id: "9",
-        title: "Cowslaw",
+        title: "Coleslaw",
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
@@ -2478,7 +2478,7 @@ export const products: Product[] = [
       },
       {
         id: "9",
-        title: "Cowslaw",
+        title: "Coleslaw",
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
@@ -2676,7 +2676,7 @@ export const products: Product[] = [
       },
       {
         id: "9",
-        title: "Cowslaw",
+        title: "Coleslaw",
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
@@ -2874,7 +2874,7 @@ export const products: Product[] = [
       },
       {
         id: "9",
-        title: "Cowslaw",
+        title: "Coleslaw",
         price: 250,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409394/coleslaw_zsbx68.png",
