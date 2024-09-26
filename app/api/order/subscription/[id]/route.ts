@@ -87,6 +87,7 @@ export async function PUT(
           type: order.type,
           totalAmount: order.total,
           customerAddress: `${user.address}, ${user.lga}, ${user.state}`,
+          customerPhone: `${user?.phone}`,
           partnerFullName: `un-assigned`,
           orderTimestamp: moment(order.createdAt).format("MMMM D, YYYY"),
           adminDashboardLink: `${process.env.ADMIN_URL}/dashboard/${order._id}`,
