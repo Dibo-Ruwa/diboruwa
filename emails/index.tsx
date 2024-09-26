@@ -593,6 +593,7 @@ export const AdminOrderNotificationComponent: React.FC<{
   type: string;
   totalAmount: string;
   customerAddress: string;
+  customerPhone: string;
   partnerFullName: string;
   orderTimestamp: string;
   adminDashboardLink: string;
@@ -603,6 +604,7 @@ export const AdminOrderNotificationComponent: React.FC<{
   type,
   totalAmount,
   customerAddress,
+  customerPhone,
   partnerFullName,
   orderTimestamp,
   adminDashboardLink,
@@ -655,7 +657,7 @@ export const AdminOrderNotificationComponent: React.FC<{
   };
 
   return (
-    <EmailTemplate subject=" New Order Placed">
+    <EmailTemplate subject="New Order Placed">
       <div style={emailStyles}>
         <div style={contentStyles}>
           <p>Admin Team,</p>
@@ -694,6 +696,10 @@ export const AdminOrderNotificationComponent: React.FC<{
             <li>
               <strong>Delivery Address: </strong>
               {customerAddress}
+            </li>
+            <li>
+              <strong>Phone Number: </strong>
+              {customerPhone}
             </li>
             <li>
               <strong> Assigned Partner:</strong>
