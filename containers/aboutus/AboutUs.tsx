@@ -427,7 +427,7 @@ const AboutUsPage: React.FC = () => {
           {/* <ParagraphText>
             Behind every wrinkle-free shirt, every gleaming floor, and every
             satisfied bite, is a team that&#39;s passionate about delivering the
-            best. Meet the stalwarts who&#39;ve made Dibo Ruwa synonymous with
+            best. Meet the stalwarts who&#39;ve made Diboruwa synonymous with
             trust and quality.
           </ParagraphText> */}
         </div>

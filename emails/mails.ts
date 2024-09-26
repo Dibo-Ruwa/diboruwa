@@ -99,8 +99,8 @@ function subscriptionConfirmed(data: any) {
                     <li>Plan: ${data.planName}</li>
                     <li>Subscription Period: ${data.startDate} to ${data.endDate}</li>
                   </ul>
-                  <p>Thank you for trusting Dibo Ruwa. We're excited to serve you!</p>
-                  <p>Warmly,<br />The Dibo Ruwa Team</p>
+                  <p>Thank you for trusting Diboruwa. We're excited to serve you!</p>
+                  <p>Warmly,<br />The Diboruwa Team</p>
                 </div>
                 <!-- Footer with social links using icons from a CDN (FontAwesome) -->
                 <div class="email-footer">
@@ -258,7 +258,7 @@ export function activateAccnt(data: any) {
                 </div>
                 <div class="email-container">
                   <div class="email-header">
-                    <h1>Welcome to Dibo Ruwa!</h1>
+                    <h1>Welcome to Diboruwa!</h1>
                   </div>
                   <div class="email-content">
                     <p>Hello <strong>${data.customerName}</strong></p>
@@ -279,14 +279,14 @@ export function activateAccnt(data: any) {
                       <br />
                     </p>
                     <p> ${data?.activationLink} </p>
-                    <p>Welcome to the Dibo Ruwa family!</p>
+                    <p>Welcome to the Diboruwa family!</p>
                     <p>
                       If you have any questions or need assistance, feel free to contact
                       our support team.
                     </p>
                     <p>
                       Best Regards, <br />
-                      The Dibo Ruwa Team
+                      The Diboruwa Team
                     </p>
                   </div>
                 </div>
@@ -457,7 +457,7 @@ export function onBoarding(data: any) {
       </div>
       <div class="email-container">
         <div class="email-header">
-          <h1>Welcome to the Dibo Ruwa Family!</h1>
+          <h1>Welcome to the Diboruwa Family!</h1>
         </div>
         <div class="email-content">
           <p>
@@ -466,7 +466,7 @@ export function onBoarding(data: any) {
             ,
           </p>
           <p>
-            You&apos;ve made a fantastic decision! Welcome to the Dibo Ruwa
+            You&apos;ve made a fantastic decision! Welcome to the Diboruwa
             family, where convenience meets quality. Whether you&apos;re here
             for our mouth-watering meals, impeccable cleaning, or our premium
             laundry services, we promise to deliver the best.
@@ -475,10 +475,10 @@ export function onBoarding(data: any) {
             A big thank you for joining us! If you have any questions or need
             assistance, our team is here to help.
           </p>
-          <p>Cheers to an easier life with Dibo Ruwa!</p>
+          <p>Cheers to an easier life with Diboruwa!</p>
           <p class="signature_style">
             Warm Regards, <br />
-            The Dibo Ruwa Team
+            The Diboruwa Team
           </p>
         </div>
       </div>
@@ -698,7 +698,7 @@ export function NewPartnerAdminNotification(data: any) {
           </p>
           <p class="signature_style">
             Warm Regards, <br />
-            The Dibo Ruwa Team
+            The Diboruwa Team
           </p>
         </div>
       </div>
@@ -880,13 +880,13 @@ export function NewPartnerNotification(data: any) {
       </div>
       <div class="email-container">
         <div class="email-header">
-          <h1>Welcome to the Dibo Ruwa Family!</h1>
+          <h1>Welcome to the Diboruwa Family!</h1>
         </div>
         <div class="email-content">
           <p>Hello <strong>${data.partnerFirstName}</strong>,</p>
-          <p>Warm greetings from Dibo Ruwa!</p>
+          <p>Warm greetings from Diboruwa!</p>
           <p>
-            We are thrilled to have you onboard as our latest partner. Dibo Ruwa
+            We are thrilled to have you onboard as our latest partner. Diboruwa
             prides itself on building lasting partnerships, offering top-quality
             services, and emphasizing environmental sustainability.
           </p>
@@ -918,12 +918,12 @@ export function NewPartnerNotification(data: any) {
             Welcome to our community! We&#39;re confident that together,
             we&#39;ll create exceptional experiences for our customers and bring
             forward the spirit of innovation and sustainability that defines
-            Dibo Ruwa.
+            Diboruwa.
           </p>
           <p>Looking forward to a fruitful association.</p>
           <p class="signature_style">
             Warm Regards, <br />
-            The Dibo Ruwa Team
+            The Diboruwa Team
           </p>
         </div>
       </div>
@@ -1112,7 +1112,7 @@ export function PartnerVrification(data: any) {
           <div class="email-content">
             <p>Hello <strong>${data.partnerFirstName}</strong> ,</p>
             <p>
-              Great news! Your partnership verification with Dibo Ruwa is now
+              Great news! Your partnership verification with Diboruwa is now
               complete. We&#39;re excited to have you on board and can&#39;t wait
               to see all the incredible value you&#39;ll bring to our platform.
             </p>
@@ -1136,12 +1136,12 @@ export function PartnerVrification(data: any) {
               ${data.supportEmail} or ${data.supportPhoneNumber}.
             </p>
             <p>
-              Welcome to the Dibo Ruwa family. Let&#39;s create amazing
+              Welcome to the Diboruwa family. Let&#39;s create amazing
               experiences together!
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -1407,7 +1407,7 @@ export function OrderConfirmation(data: any) {
           <p>Sit back and relax, your items are on their way!</p>
           <p class="signature_style">
             Warm Regards, <br />
-            The Dibo Ruwa Team
+            The Diboruwa Team
           </p>
         </div>
       </div>
@@ -1690,7 +1690,7 @@ export function PartnerOrderNotification(data: any) {
           </p>
           <p class="signature_style">
             Warm Regards, <br />
-            The Dibo Ruwa Team
+            The Diboruwa Team
           </p>
         </div>
       </div>
@@ -1980,7 +1980,7 @@ export function AdminOrderNotification(data: any) {
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -2270,7 +2270,7 @@ export function AdminOrderCancelNotification(data: any) {
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -2555,7 +2555,7 @@ export function PartnerOrderAssignment(data: any) {
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -2789,7 +2789,7 @@ export function DispatchStatus(data: any) {
           ,
         </p>
         <p>
-          Great news! Your order with Dibo Ruwa has been dispatched and is on
+          Great news! Your order with Diboruwa has been dispatched and is on
           its way to you!
         </p>
   
@@ -2834,12 +2834,12 @@ export function DispatchStatus(data: any) {
               help.
             </p>
             <p>
-              Thank you for choosing Dibo Ruwa, and we look forward to serving you
+              Thank you for choosing Diboruwa, and we look forward to serving you
               again!
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -3071,7 +3071,7 @@ export function DeliveredStatus(data: any) {
               ,
             </p>
             <p>
-              We&#39;re pleased to inform you that your order from Dibo Ruwa has
+              We&#39;re pleased to inform you that your order from Diboruwa has
               been successfully delivered. We hope everything is in order and up
               to your expectations!
             </p>
@@ -3115,12 +3115,12 @@ export function DeliveredStatus(data: any) {
               help.
             </p>
             <p>
-              Thank you for choosing Dibo Ruwa, and we look forward to serving you
+              Thank you for choosing Diboruwa, and we look forward to serving you
               again!
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -3384,14 +3384,14 @@ export function UserQuoteRequestConfirmation(data: any) {
               <strong>${data.adminContact}</strong>.
             </p>
             <p>
-              Thank you for considering Dibo Ruwa for your
+              Thank you for considering Diboruwa for your
               <strong>${
                 data.serviceType
               }</strong> needs. We&#39;re eager to serve you!
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -3622,7 +3622,7 @@ export function AdminQuoteResponse(data: any) {
           Hello <strong>${data.firstName}</strong>,
         </p>
         <p>
-          Thank you for considering Dibo Ruwa for your <strong>${data.serviceType}</strong> needs.
+          Thank you for considering Diboruwa for your <strong>${data.serviceType}</strong> needs.
           We appreciate your interest and have prepared a quote for your request.
         </p>
         <h3>Quote Details:</h3>
@@ -3656,7 +3656,7 @@ export function AdminQuoteResponse(data: any) {
         </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -3911,7 +3911,7 @@ export function AdminLaundryQuoteRequest(data: any) {
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -4170,7 +4170,7 @@ export function AdminHomeCleaningQuoteRequest(data: any) {
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -4450,7 +4450,7 @@ export function MovingRequestEmail(data: any) {
             <p>Thank you,</p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -4673,7 +4673,7 @@ export function SubscriptionConfirmationEmail(data: any) {
         </div>
         <div class="email-container">
           <div class="email-header">
-            <h1>Your Subscription with Dibo Ruwa is Confirmed!</h1>
+            <h1>Your Subscription with Diboruwa is Confirmed!</h1>
           </div>
           <div class="email-content">
             <p>
@@ -4696,11 +4696,11 @@ export function SubscriptionConfirmationEmail(data: any) {
               </li>
             </ul>
             <p>
-              Thank you for trusting Dibo Ruwa. We&#39;re excited to serve you!
+              Thank you for trusting Diboruwa. We&#39;re excited to serve you!
             </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -4945,7 +4945,7 @@ export function AdminSubscriptionNotification(data: any) {
       </p>
             <p class="signature_style">
               Warm Regards, <br />
-              The Dibo Ruwa Team
+              The Diboruwa Team
             </p>
           </div>
         </div>
@@ -5168,12 +5168,12 @@ export function PasswordRecorvery(data: any) {
       </div>
       <div class="email-container">
         <div class="email-header">
-          <h1>Your Subscription with Dibo Ruwa is Confirmed!</h1>
+          <h1>Your Subscription with Diboruwa is Confirmed!</h1>
         </div>
         <div class="email-content">
           <p>Hello ${data.userName},</p>
           <p>
-            We received a request to reset your password for your Dibo Ruwa
+            We received a request to reset your password for your Diboruwa
             account. If you didn&#39;t make this request, please ignore this
             email.
           </p>
@@ -5192,7 +5192,7 @@ export function PasswordRecorvery(data: any) {
           </p>
           <p class="signature_style">
             Warm Regards, <br />
-            The Dibo Ruwa Team
+            The Diboruwa Team
           </p>
         </div>
       </div>

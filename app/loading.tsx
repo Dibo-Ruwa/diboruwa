@@ -1,7 +1,7 @@
 import Loader from "@/component/ui/loader/Loader";
 
-const loader = () => {
+const LoaderComponent = () => {
   return <Loader />;
 };
 
-export default loader;
+export default LoaderComponent;

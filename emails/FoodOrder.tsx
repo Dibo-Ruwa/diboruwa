@@ -96,7 +96,7 @@ const OrderConfirmation: React.FC<OrderConfirmationProps> = ({
         <p>
           Cheers,
           <br />
-          The Dibo Ruwa Team
+          The Diboruwa Team
         </p>
       </div>
     </EmailTemplate>
@@ -129,7 +129,7 @@ export const SessionConfirmation: React.FC<SessionConfirmationProps> = ({
   };
 
   return (
-    <EmailTemplate subject="Your Dibo Ruwa Cleaning Service Booking is Confirmed!">
+    <EmailTemplate subject="Your Diboruwa Cleaning Service Booking is Confirmed!">
       <div style={containerStyle}>
         <p>
           Dear{" "}
@@ -164,7 +164,7 @@ export const SessionConfirmation: React.FC<SessionConfirmationProps> = ({
         <p>
           warm regards
           <br />
-          The Dibo Ruwa Team
+          The Diboruwa Team
         </p>
       </div>
     </EmailTemplate>
