@@ -502,7 +502,7 @@ export const planDetails: PlanDetails = {
         "Delivered once a week",
         "Ideal for weekend treats",
       ],
-      total: 9600,
+      total: 18600,
       planCode: "PLN_m04fkdsulh9m98p",
     },
     {
@@ -514,7 +514,7 @@ export const planDetails: PlanDetails = {
         "Delivered 5 times a week",
         "Perfect for workweek meals",
       ],
-      total: 23900,
+      total: 43900,
       planCode: "PLN_xxcu87dxaxhmuii",
     },
     {
@@ -526,7 +526,7 @@ export const planDetails: PlanDetails = {
         "Delivered 7 times a week",
         "Perfect for everyday meals",
       ],
-      total: 36400,
+      total: 86400,
       planCode: "PLN_wgi2tzagnxmwdex",
     },
   ],
