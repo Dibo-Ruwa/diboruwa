@@ -1,54 +1,36 @@
-// lib/mongoose.ts
+import mongoose from "mongoose";
 
-import mongoose from "mongoose"
-
-const MONGODB_URI =
-  process.env.MONGO_URI
-
-if (!MONGODB_URI) {
-  throw new Error(
-    "Please define the MONGODB_URI environment variable inside .env.local"
-  )
+if (!process.env.MONGO_URI) {
+  throw new Error('Invalid/Missing environment variable: "MONGO_URI"');
 }
 
-interface MongooseCache {
-  conn: mongoose.Connection | null
-  promise: Promise<mongoose.Connection> | null
-}
+const uri = process.env.MONGO_URI;
+let isConnected = false; // Track the connection state
 
-const globalWithMongoose = global as typeof global & {
-  mongoose: MongooseCache
-}
-
-let cached = globalWithMongoose.mongoose
-
-if (!cached) {
-  cached = globalWithMongoose.mongoose = { conn: null, promise: null }
-}
-
-async function dbConnect() {
-  if (cached.conn) {
-    return cached.conn
+// Function to connect to MongoDB using Mongoose
+export async function connectDB() {
+  if (isConnected) {
+    console.log("Already connected to MongoDB");
+    return;
   }
-
-  if (!cached.promise) {
-    const opts = {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
-      bufferCommands: false,
-    }
-
-    cached.promise = mongoose.connect(MONGODB_URI as string, opts).then(mongoose => {
-      console.log("Db connected")
-      return mongoose.connection
-    })
+  try {
+    await mongoose.connect(uri, {
+      // These options are default as of Mongoose 6.x
+      dbName: process.env.DB_NAME, // If you have a specific DB name, set it here
+    });
+    isConnected = true;
+    console.log("Successfully connected to MongoDB");
+  } catch (err: any) {
+    console.error(`Error: ${err.message}`);
+    process.exit(1);
   }
-  cached.conn = await cached.promise
-  return cached.conn
 }
 
-const connectDB = async () => {}
-const closeDB = async () => {}
-
-export default dbConnect
-export { closeDB, connectDB }
+// Function to close the connection (optional)
+export async function closeDB() {
+  if (isConnected) {
+    await mongoose.disconnect();
+    isConnected = false;
+    console.log("Disconnected from MongoDB.");
+  }
+}

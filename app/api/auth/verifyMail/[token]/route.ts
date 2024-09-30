@@ -4,7 +4,6 @@ import { verifyMailToken } from "@/templates/authTemplates";
 import { closeDB, connectDB } from "@/utils/db";
 import User from "@/utils/models/Users";
 import sendEmail, { resend } from "@/utils/resend";
-import { sendMail } from "@/utils/sendMail";
 import { NextResponse } from "next/server";
 
 export async function GET(

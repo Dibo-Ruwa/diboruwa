@@ -18,8 +18,8 @@ const TermsCondition = () => {
     <Container>
       <SectionHeader className="main">Effective Date: November 27th, 2023</SectionHeader>
       <SectionText>
-        Welcome to Dibo Ruwa&rsquo;s website. These Terms and Conditions govern
-        your use of our website and the services provided by Dibo Ruwa. By
+        Welcome to Diboruwa&rsquo;s website. These Terms and Conditions govern
+        your use of our website and the services provided by Diboruwa. By
         accessing our website or using our services, you agree to comply with
         and be bound by these Terms and Conditions. If you do not agree with any
         part of these terms, please refrain from using our website or services.

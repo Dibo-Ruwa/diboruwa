@@ -542,7 +542,8 @@ export const planDetails: PlanDetails = {
         "Ideal for individual",
       ],
       total: 4990,
-      planCode: "PLN_1tjtak4lpxerj9s",
+      // planCode: "PLN_1tjtak4lpxerj9s", // live
+      planCode: "PLN_6r67obru4i4sx4l"
     },
     {
       title: "Regular Laundry",
@@ -555,7 +556,8 @@ export const planDetails: PlanDetails = {
         "Ideal for family of two",
       ],
       total: 9900,
-      planCode: "PLN_jxsf2x0hib76n0h",
+      // planCode: "PLN_jxsf2x0hib76n0h", live
+      planCode: "PLN_le8ilcvpk27uozk",
     },
     {
       title: "Family",
@@ -570,7 +572,8 @@ export const planDetails: PlanDetails = {
         "Ideal for family of four",
       ],
       total: 19400,
-      planCode: "PLN_bs7pwn74ts3jyw7",
+      // planCode: "PLN_bs7pwn74ts3jyw7", live
+      planCode: "PLN_210c1g8zmuinfp0",
     },
   ],
   Cleaning: [
@@ -1777,7 +1780,7 @@ export const products: Product[] = [
   {
     id: "2",
     title: "Jollof rice with chicken",
-    price: 2250,
+    price: 2300,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/jolof_rice_chicken_vvmvh3.png",
     categories: ["Rice and Grains"],
@@ -1975,7 +1978,7 @@ export const products: Product[] = [
   {
     id: "3",
     title: "Fried rice with chicken",
-    price: 2250,
+    price: 2300,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409369/Fried_rice_with_chicken_n7ldik.jpg",
     categories: ["Rice and Grains"],

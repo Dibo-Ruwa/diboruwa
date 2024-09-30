@@ -38,7 +38,7 @@ interface Props {
 
 const ActivateAccount: React.FC<Props> = ({ customerName, activationLink }) => {
   return (
-    <EmailTemplate subject="Welcome to Dibo Ruwa!">
+    <EmailTemplate subject="Welcome to Diboruwa">
       <div style={wrapperStyle}>
         <p style={messageStyle}>
           Hello <strong style={{ textTransform: "capitalize" }}>{customerName}</strong>,
