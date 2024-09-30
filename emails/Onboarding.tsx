@@ -34,7 +34,7 @@ interface Props {
 
 const OnboardingTemplate: React.FC<Props> = ({ customerName }) => {
   return (
-    <EmailTemplate subject="Welcome to the Diboruwa Family!">
+    <EmailTemplate subject="Welcome to the Diboruwa Family">
       {" "}
       <div style={wrapperStyle}>
         <p style={messageStyle}>

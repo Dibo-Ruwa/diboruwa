@@ -62,7 +62,7 @@ const OrderConfirmation: React.FC<OrderConfirmationProps> = ({
           ,{" "}
         </p>
         <p>
-          Thank you for your order! We&#39;ve received your payment and your
+          Thank you for your order. We&#39;ve received your payment and your
           items are now being prepared.
         </p>
 
@@ -92,7 +92,7 @@ const OrderConfirmation: React.FC<OrderConfirmationProps> = ({
           {" "}
           <strong>Estimated Delivery Time:</strong> {estimatedDeliveryTime}
         </p>
-        <p>Sit back and relax, your items are on their way!</p>
+        <p>Sit back and relax, your items are on their way. <br /> You can reach out to our support team at info@diboruwa or 08059303261</p>
         <p>
           Cheers,
           <br />

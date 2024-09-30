@@ -90,7 +90,7 @@ export async function POST(req: Request, res: Response) {
         currentAddress: data.address.from,
         destinationAddress: data.address.to,
         preferredDate: moment(data.address.date).format("MMMM D, YYYY"),
-        companyName: "Dibo Ruwa",
+        companyName: "Diboruwa",
       })
     );
 

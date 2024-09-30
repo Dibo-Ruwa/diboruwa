@@ -1777,7 +1777,7 @@ export const products: Product[] = [
   {
     id: "2",
     title: "Jollof rice with chicken",
-    price: 2250,
+    price: 2300,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/jolof_rice_chicken_vvmvh3.png",
     categories: ["Rice and Grains"],
@@ -1975,7 +1975,7 @@ export const products: Product[] = [
   {
     id: "3",
     title: "Fried rice with chicken",
-    price: 2250,
+    price: 2300,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409369/Fried_rice_with_chicken_n7ldik.jpg",
     categories: ["Rice and Grains"],

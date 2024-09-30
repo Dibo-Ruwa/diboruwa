@@ -13,10 +13,10 @@ import LocationModal from "@/component/locationModal";
 
 export const metadata: Metadata = {
   title: {
-    default: "Dibo Ruwa",
-    template: "%s | Dibo Ruwa",
+    default: "Diboruwa",
+    template: "%s | Diboruwa",
   },
-  description: "DiboRuwa - One-Stop App for Home Services | Northern Nigeria | Food | Laundry | Cleaning",
+  description: "Diboruwa - One-Stop App for Home Services | Kano | Northern Nigeria | Food | Laundry | Cleaning",
   openGraph: {
     type: "website",
     locale: "en_NG",
