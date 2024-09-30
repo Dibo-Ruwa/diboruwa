@@ -43,6 +43,8 @@ export async function PUT(req: NextRequest, res: Response) {
   } catch (err) {
     return  NextResponse.json(err);
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }

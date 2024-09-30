@@ -105,7 +105,9 @@ export async function PUT(
       { status: 500 }
     );
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }
 
@@ -133,6 +135,8 @@ export async function GET(req: Request, res: Response) {
   } catch (err) {
     return NextResponse.json({ error: "An error occurred" }, { status: 500 });
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }

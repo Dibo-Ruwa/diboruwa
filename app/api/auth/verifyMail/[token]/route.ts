@@ -25,8 +25,6 @@ export async function GET(
 
     await user.save();
 
-   
-
     await sendEmail(
       user.email,
       "Welcome",
@@ -34,6 +32,8 @@ export async function GET(
         customerName: user.firstName,
       })
     );
+
+    
 
     return NextResponse.json(
       { success: true, message: "Account activated Successfully" },
@@ -46,6 +46,8 @@ export async function GET(
       { status: 500 }
     );
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+    
   }
 }

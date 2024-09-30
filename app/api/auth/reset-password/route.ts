@@ -42,7 +42,9 @@ export async function GET(req: Request, res: Response) {
   } catch (err) {
     return NextResponse.json(err);
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }
 export async function POST(req: Request, res: Response) {
@@ -85,6 +87,8 @@ export async function POST(req: Request, res: Response) {
   } catch (err) {
     return NextResponse.json(err);
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }
