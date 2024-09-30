@@ -1,4 +1,5 @@
-import connect from "@/utils/db"
+import { connectDB } from "@/utils/db"; 
+
 export async function register() {
-  await connect()
+  await connectDB();  // Call the connectDB function
 }
