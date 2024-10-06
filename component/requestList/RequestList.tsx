@@ -7,7 +7,7 @@ import { useRouter } from "next/navigation";
 import { EmptyServices } from "@/containers/dasboard(client)/client.tyles";
 import { nanoid } from "nanoid";
 import useOrder from "@/hooks/useOrder";
-import PaymentButton from "../paymentButton/PayButton";
+import PaymentButton from "../paymentButton/orderPaymentButton";
 import BackButton from "../ui/BackButton/BackButton";
 
 // Styled Components
