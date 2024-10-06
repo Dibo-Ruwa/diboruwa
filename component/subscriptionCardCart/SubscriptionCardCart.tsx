@@ -11,7 +11,7 @@ import { v4 as uuidv4 } from "uuid";
 import { Card } from "./subscriptionCardCart.styles";
 import { toast } from "react-hot-toast";
 import { nanoid } from "nanoid";
-import PaymentButton from "../paymentButton/PayButton";
+import PaymentButton from "../paymentButton/orderPaymentButton";
 
 interface CartSubscriptionProps {
   subscription: Subscription;

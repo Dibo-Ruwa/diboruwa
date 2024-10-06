@@ -4,7 +4,7 @@ import styled from "styled-components";
 import useQuote from "@/hooks/useQuote";
 import moment from "moment";
 import Loader from "@/component/ui/loader/Loader";
-import PaymentButton from "@/component/paymentButton/PayButton";
+import PaymentButton from "@/component/paymentButton/orderPaymentButton";
 import { nanoid } from "nanoid";
 import useOrder from "@/hooks/useOrder";
 import BackButton from "@/component/ui/BackButton/BackButton";

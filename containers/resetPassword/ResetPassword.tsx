@@ -1,13 +1,13 @@
 "use client";
 
+import { useEffect, useState } from "react";
+import axios from "axios";
+import { useSession } from "next-auth/react";
+import { useRouter } from "next/navigation";
 import NotificationModal from "@/component/NotificationModal";
 import Input from "@/component/ui/input/Input";
 import useAuth from "@/hooks/useAuth";
 import useForm from "@/hooks/useForm";
-import axios from "axios";
-import { useSession } from "next-auth/react";
-import { useRouter } from "next/navigation";
-import { FormEvent, useEffect, useState } from "react";
 import { Container, Header, Form, InputField, Button } from "./style";
 
 const ResetPassword = ({ token }: { token: string | string[] | undefined }) => {
@@ -21,7 +21,7 @@ const ResetPassword = ({ token }: { token: string | string[] | undefined }) => {
   const router = useRouter();
   const { data: session } = useSession();
 
-  const { formData, handleChange, setFormData } = useForm(
+  const { formData, handleChange } = useForm(
     {
       email: email || "",
       password: "",
@@ -50,7 +50,7 @@ const ResetPassword = ({ token }: { token: string | string[] | undefined }) => {
     }
   };
 
-  const onSubmit = async (e: FormEvent) => {
+  const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true); // Set loading to true when form is submitted
 
@@ -77,14 +77,13 @@ const ResetPassword = ({ token }: { token: string | string[] | undefined }) => {
         const response = await axios.get(
           `/api/auth/reset-password?token=${token}`
         );
-        setEmail(response.data.email);
-        setFormData((prevState) => ({ ...prevState, email: response.data.email }));
+        setEmail(response.data.email); // Set the email state directly
       } catch (error) {
         console.log(error);
       }
     }
     fetchData();
-  }, [token, setEmail, session, router, setFormData]);
+  }, [token, setEmail, session, router]);
 
   return (
     <Container>

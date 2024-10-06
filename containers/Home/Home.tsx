@@ -33,7 +33,6 @@ import Image from "next/image";
 import { useRouter, } from "next/navigation";
 import { useSession, } from "next-auth/react";
 import AccordionList from "@/component/AccordionList/AccordionList";
-import sendMail from "@/utils/zeptomail";
 
 type ServiceName = 'Laundry chores.' | 'Cleaning duties' | 'Cooking responsibilities' | 'Moving/Packing stress';
 
