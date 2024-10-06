@@ -62,7 +62,7 @@ export async function POST(req: Request, res: Response) {
 
     if (!userExists) {
       return new Response(
-        "User does not exists. Try entering other email address",
+        "User does not exists. Try entering other email address.",
         { status: 400 }
       );
     }
@@ -78,7 +78,7 @@ export async function POST(req: Request, res: Response) {
 
     return NextResponse.json(
       {
-        message: "Password Changed successfuly",
+        message: "Password changed successfully",
 
         success: true,
       },

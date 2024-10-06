@@ -3,10 +3,11 @@ import React, { useEffect } from "react";
 import styled from "styled-components";
 import { Order } from "@/utils/types/types";
 import useOrder from "@/hooks/useOrder";
-import Loader from "@/component/ui/loader/Loader";
+import Loader from "@/component/ui/loader/innerLoader";
 import { BackBtn } from "../profile/profile.styles";
 import BackButton from "@/component/ui/BackButton/BackButton";
 import moment from "moment";
+
 
 // Styled Components
 const OrderContainer = styled.div`
@@ -42,7 +43,7 @@ const SingleOrderPage = ({ id }: { id: any }) => {
     getOrderById(id);
   }, []);
 
-  if (isSubmitting) return <Loader />;
+  // if (isSubmitting) return <Loader />;
 
   return (
     <OrderContainer>

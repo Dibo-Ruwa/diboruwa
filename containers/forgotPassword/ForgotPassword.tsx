@@ -4,54 +4,9 @@ import NotificationModal from "@/component/NotificationModal";
 import Input from "@/component/ui/input/Input";
 import useAuth from "@/hooks/useAuth";
 import useForm from "@/hooks/useForm";
-import axios from "axios";
 import { useState } from "react";
 import toast from "react-hot-toast";
-import styled from "styled-components";
-
-export const Container = styled.div`
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100%;
-
-  padding: 20vh 8%;
-  min-height: 80vh;
-`;
-export const Header = styled.div`
-  h3 {
-    font-size: 24px;
-    font-weight: 700;
-    margin-bottom: 10px;
-  }
-
-  p {
-    font-size: 18px;
-  }
-`;
-export const Form = styled.form`
-  border: 1px solid var(--primary);
-  padding: 20px;
-  border-radius: 12px;
-  display: grid;
-  gap: 20px;
-  max-width: 555px;
-  margin: auto;
-
-  @media screen and (max-width: 768px) {
-    width: 100%;
-  }
-`;
-export const InputField = styled.div``;
-export const Button = styled.button`
-  outline: none;
-  padding: 15px;
-  border-radius: 8px;
-  background: var(--primary);
-  color: white;
-  border: none;
-  cursor: pointer;
-`;
+import { Container, Header, Form, InputField, Button } from "./style";
 
 const ForgotPassword = () => {
   const {
@@ -62,26 +17,32 @@ const ForgotPassword = () => {
     closeModal,
   } = useAuth();
 
+  const [loading, setLoading] = useState(false); // Loading state
+
   const onSubmit = async (formData: { [key: string]: string }) => {
+    setLoading(true); // Set loading to true when form is submitted
     try {
-      forgotPassword(formData);
+      await forgotPassword(formData);
     } catch (error) {
-      toast.error("An error occurred while updating the profile");
-      // Handle the error or display an error message
+      toast.error("An error occurred while resetting the password");
+    } finally {
+      setLoading(false); // Set loading back to false after the API call is complete
     }
   };
+
   const { formData, handleChange, handleSubmit, resetForm, errors } = useForm(
     {
-      email: "",
+      email: "", // Ensure the initial formData.email is an empty string, not undefined
     },
     onSubmit
   );
+
   return (
     <Container>
       <Form onSubmit={handleSubmit}>
         <Header>
           <h3>Forgot your Password</h3>
-          <p>please enter your registered email to reset yor password.</p>
+          <p>Please enter your registered email to reset your password.</p>
         </Header>
 
         <InputField>
@@ -90,13 +51,19 @@ const ForgotPassword = () => {
             name="email"
             type="email"
             id="id"
-            value={formData.email}
-            onChange={(e) => handleChange(e, e.target.name)}
+            value={formData.email} // Real-time binding to formData
+            onChange={(e) => handleChange(e, e.target.name)} // Handle changes in real-time
           />
         </InputField>
 
-        <Button type="submit" disabled={formData.email === ""}>
-          Submit
+        <Button
+          type="submit"
+          disabled={
+            loading || // Disable button if API is loading
+            formData?.email.trim() === "" // Disable button if email is empty or whitespace
+          }
+        >
+          {loading ? "Submitting..." : "Submit"}
         </Button>
       </Form>
 

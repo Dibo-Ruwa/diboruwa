@@ -1994,7 +1994,7 @@ export const products: Product[] = [
       {
         id: "6",
         title: "Moimoi",
-        price: 550,
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
         categories: ["Protein"],
@@ -2006,7 +2006,7 @@ export const products: Product[] = [
       {
         id: "7",
         title: "Plantain",
-        price: 550,
+        price: 50,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
         categories: ["Protein"],
@@ -2192,7 +2192,7 @@ export const products: Product[] = [
       {
         id: "6",
         title: "Moimoi",
-        price: 550,
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
         categories: ["Protein"],
@@ -2204,7 +2204,7 @@ export const products: Product[] = [
       {
         id: "7",
         title: "Plantain",
-        price: 550,
+        price: 50,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
         categories: ["Protein"],
@@ -2390,7 +2390,7 @@ export const products: Product[] = [
       {
         id: "6",
         title: "Moimoi",
-        price: 550,
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
         categories: ["Protein"],
@@ -2402,7 +2402,7 @@ export const products: Product[] = [
       {
         id: "7",
         title: "Plantain",
-        price: 550,
+        price: 50,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
         categories: ["Protein"],
@@ -2587,7 +2587,7 @@ export const products: Product[] = [
       {
         id: "6",
         title: "Moimoi",
-        price: 550,
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
         categories: ["Protein"],
@@ -2599,7 +2599,7 @@ export const products: Product[] = [
       {
         id: "7",
         title: "Plantain",
-        price: 550,
+        price: 50,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
         categories: ["Protein"],
@@ -2785,7 +2785,7 @@ export const products: Product[] = [
       {
         id: "6",
         title: "Moimoi",
-        price: 550,
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
         categories: ["Protein"],
@@ -2797,7 +2797,7 @@ export const products: Product[] = [
       {
         id: "7",
         title: "Plantain",
-        price: 550,
+        price: 50,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
         categories: ["Protein"],
@@ -2983,7 +2983,7 @@ export const products: Product[] = [
       {
         id: "6",
         title: "Moimoi",
-        price: 550,
+        price: 500,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409344/Moimoi_u3vxbp.png",
         categories: ["Protein"],
@@ -2995,7 +2995,7 @@ export const products: Product[] = [
       {
         id: "7",
         title: "Plantain",
-        price: 550,
+        price: 50,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409370/Plantain_vxesqi.png",
         categories: ["Protein"],

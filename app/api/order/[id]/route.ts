@@ -23,7 +23,7 @@ export async function GET(
 
     const session = await getServerSession(authOptions);
     if (!session) {
-      return NextResponse.json({ message: "You are not logged in" });
+      return NextResponse.json({ message: "Please sign in" });
     }
 
     const user = await User.findById(session.user._id);

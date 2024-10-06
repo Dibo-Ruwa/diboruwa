@@ -1615,7 +1615,7 @@ export const SubscriptionConfirmationEmail: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="  Your Subscription with Diboruwa is Confirmed!">
+    <EmailTemplate subject=" Your Subscription with Diboruwa is Confirmed!">
       <div style={contentStyle}>
         <p>
           Hello{" "}
@@ -1668,7 +1668,7 @@ export const AdminSubscriptionEmail: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="  Your Subscription with Diboruwa is Confirmed!">
+    <EmailTemplate subject="Your Subscription with Diboruwa is Confirmed!">
       <div style={contentStyle}>
         <p>
           Hello{" "}

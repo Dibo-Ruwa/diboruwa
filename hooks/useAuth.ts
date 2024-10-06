@@ -65,7 +65,7 @@ const useAuth = (): AuthHook => {
 
       openModal(
         "success",
-        "Signup successful! \n A verification email has been sent"
+        "Signup successful. \n A verification email has been sent"
       );
       setTimeout(() => {
         router.push("/signin");

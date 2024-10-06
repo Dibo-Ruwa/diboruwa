@@ -42,7 +42,7 @@ const Navbar = () => {
   const { cartItems, getCart, getSubscriptions, subscriptions } =
     useCartStore();
 
-  const { totalQuantities } = useCart();
+  const { totalQuantities, cartData } = useCart();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -118,8 +118,8 @@ const Navbar = () => {
       </MenuList>
       {session && (
         <div className="cart">
-          {totalQuantities >= 1 ? (
-            <div className="badge">{totalQuantities}</div>
+          {cartData?.length > 0 ? (
+            <div className="badge">{cartData?.length}</div>
           ) : (
             <></>
           )}

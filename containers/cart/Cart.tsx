@@ -12,6 +12,10 @@ import useCartStore from "@/store/useCart.store";
 import { Subscription } from "@/utils/types/types";
 import React from "react";
 import styled from "styled-components";
+import LoaderComponent from "@/app/loading";
+import useOrder from "@/hooks/useOrder";
+
+
 
 const CartPageContainer = styled.div`
   display: flex;
@@ -55,14 +59,19 @@ const Cart: React.FC = () => {
   const { showModal, modalMessage, modalErrorType, openModal, closeModal } =
     useAuth();
 
+    const { isSubmitting } = useOrder();
+
     console.log(cartItems)
   const mounted = useMounted();
 
+  if (isSubmitting) {
+    return <LoaderComponent />; 
+  }
 
   return (
     <CartPageContainer>
       {mounted ? (
-        totalQuantities >= 1 ? (
+        totalQuantities >= 1 && cartData.length > 0 ? (
           <>
             <div className="cart__items">
               <CartItemsContainer>
@@ -72,7 +81,7 @@ const Cart: React.FC = () => {
                       <CartItem item={item} />
                     </div>
                   ))}
-                {subscriptions?.length > 0 &&
+                {/* {subscriptions?.length > 0 &&
                   subscriptions.map((subscription: Subscription) => (
                     <CartSubscription
                       key={subscription._id}
@@ -80,7 +89,7 @@ const Cart: React.FC = () => {
                       onDelete={() => removeSubscription(subscription._id)}
                       modal={openModal}
                     />
-                  ))}
+                  ))} */}
               </CartItemsContainer>
               <div className="btn">
                 <ClearCartButton onClick={clearCart}>

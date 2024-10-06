@@ -23,15 +23,15 @@ export const Services = styled.div`
 export const EmptyServices = styled.div`
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 15px;
   justify-content: center;
   align-items: center;
   text-align: center;
   padding: 5vh 0;
 
   .image {
-    width: 130px;
-    height: 130px;
+    width: 90px;
+    height: 90px;
     border-radius: 50%;
     background: var(--primary-20);
     display: flex;
