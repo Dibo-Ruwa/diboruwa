@@ -1,5 +1,3 @@
-// app/api/auth/signup/route.ts
-
 import { NextResponse } from "next/server";
 import { hash } from "bcrypt";
 import User from "@/utils/models/Users";
@@ -45,16 +43,22 @@ export async function POST(req: Request, res: Response) {
     // Generate activation link
     const activationLink = generateToken(user._id);
 
+    // // Debugging logs
+    // console.log("Sending email to:", email);
+    // console.log("Activation link:", activationLink);
+
     // Send activation email
     await sendEmail({
       to: email,
       subject: "Activate Your Account",
-      template: "signup",  // The HTML template you want to use
+      template: "signup",  // Make sure this matches your template name
       replacements: {
         customerName: firstName,
-        activationLink: `${process.env.BASE_URL}/verifyMail/${activationLink}`,  // Dynamic data for the email
+        activationLink: `${process.env.BASE_URL}/verifyMail/${activationLink}`,  // Ensure BASE_URL is properly set
       },
     });
+
+    console.log("Email sent successfully");
 
     return NextResponse.json(
       {
@@ -65,11 +69,9 @@ export async function POST(req: Request, res: Response) {
       { status: 201 }
     );
   } catch (err) {
-    console.error(err);
+    console.error("Error sending email:", err);
     return NextResponse.json(err);
   } finally {
-    // await closeDB();
-    console.log("Final")
-
+    console.log("Final");
   }
 }

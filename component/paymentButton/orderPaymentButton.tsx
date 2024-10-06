@@ -68,11 +68,11 @@ const PaymentButton: React.FC<PaymentButtonProps> = ({
     ) {
       paymentFn(onSuccess, onClose);
     } else {
-      toast.error("Please complete your profile before making a payment.");
+      // toast.error("Please complete your profile before continue.");
       openModal &&
         openModal(
           "info",
-          "Please complete your profile before making a payment."
+          "Please complete your profile before continue."
         );
     }
   };
