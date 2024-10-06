@@ -623,18 +623,6 @@ export interface PlanDetails {
 
 export const planDetails: PlanDetails = {
   Food: [
-    // {
-    //   title: "Starter",
-    //   features: [
-    //     "1 meal per week",
-    //     "Weekly delivery",
-    //     "Delivered once a week",
-    //     "Standard plate",
-    //     "Ideal for occasional treats",
-    //   ],
-    //   total: 4900,
-    //   planCode: "PLN_atra96ny3ftwdpn",
-    // },
     {
       title: "Regular",
       features: [
@@ -644,8 +632,7 @@ export const planDetails: PlanDetails = {
         "Ideal for weekend treats",
       ],
       total: 18600,
-      // planCode: "PLN_w988l6ia7g7dfq6",
-      planCode: "PLN_m04fkdsulh9m98p",
+      planCode: process.env.NEXT_PUBLIC_FOOD_REG as string
     },
     {
       title: "Enterprise",
@@ -657,8 +644,7 @@ export const planDetails: PlanDetails = {
         "Perfect for workweek meals",
       ],
       total: 43900,
-      // planCode: "PLN_pz6i6zhbcwvfdk7",
-      planCode: "PLN_xxcu87dxaxhmuii", // live
+      planCode: process.env.NEXT_PUBLIC_FOOD_ENT as string
     },
     {
       title: "Gold",
@@ -671,7 +657,7 @@ export const planDetails: PlanDetails = {
       ],
       total: 86400,
       // planCode: "PLN_f5nb851w9xpbtto",
-      planCode: "PLN_wgi2tzagnxmwdex", // live
+      planCode: process.env.NEXT_PUBLIC_FOOD_GOL as string
     },
   ],
   Laundry: [
@@ -686,8 +672,8 @@ export const planDetails: PlanDetails = {
         "Ideal for individual",
       ],
       total: 4990,
-      planCode: "PLN_1tjtak4lpxerj9s", // live
-      // planCode: "PLN_jjx1iqwxol2hch4"
+      planCode: process.env.NEXT_PUBLIC_LAUNDRY_LIT as string
+
     },
     {
       title: "Regular Laundry",
@@ -700,8 +686,8 @@ export const planDetails: PlanDetails = {
         "Ideal for family of two",
       ],
       total: 11960,
-      planCode: "PLN_jxsf2x0hib76n0h", // live
-      // planCode: "PLN_jd0nwcnhvifs0no",
+      planCode: process.env.NEXT_PUBLIC_LAUNDRY_REG as string
+
     },
     {
       title: "Family",
@@ -716,8 +702,8 @@ export const planDetails: PlanDetails = {
         "Ideal for family of four",
       ],
       total: 22100,
-      planCode: "PLN_bs7pwn74ts3jyw7", // live
-      // planCode: "PLN_d3km1qswvj8nbot",
+      planCode: process.env.NEXT_PUBLIC_LAUNDRY_FAM as string
+
     },
   ],
   Cleaning: [
@@ -733,8 +719,8 @@ export const planDetails: PlanDetails = {
         "Once a week",
       ],
       total: 24900,
-      // planCode: "PLN_fw9vc36viohwk6l",
-      planCode: "PLN_qsaj4llu3hfx9g9" // live
+      planCode: process.env.NEXT_PUBLIC_CLEANING_STA as string
+
     },
     {
       title: "Premium",
@@ -750,7 +736,7 @@ export const planDetails: PlanDetails = {
 
       total: 36950,
       // planCode: "PLN_b361yykypop2gfz",
-      planCode: "PLN_ainph5gw4x9lbyg" // live
+      planCode: process.env.NEXT_PUBLIC_CLEANING_PRE as string
     },
     {
       title: "Deep",
@@ -766,7 +752,7 @@ export const planDetails: PlanDetails = {
 
       total: 45900,
       // planCode: "PLN_jsbrun8t72zsbiu",
-      planCode: "PLN_qww4p0570axlg3p" // live
+      planCode: process.env.NEXT_PUBLIC_CLEANING_DEE as string
     },
   ],
 }

@@ -150,8 +150,8 @@ const useOrder = () => {
         setTimeout(() => {
           useCartStore.getState().getSubscriptions();
           setIsSuccess(true);
-          openModal("success", "Your subscription is successful");
-          toast.success("Your subscription is successful");
+          openModal("success", "Your subscription was successful");
+          // toast.success("Your subscription is successful");
         }, 500);
         router.push(`/dashboard/subscriptions/${data.subscription?._id}`);
       }

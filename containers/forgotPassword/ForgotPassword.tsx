@@ -41,7 +41,7 @@ const ForgotPassword = () => {
     <Container>
       <Form onSubmit={handleSubmit}>
         <Header>
-          <h3>Forgot your Password</h3>
+          <h3>Reset your password</h3>
           <p>Please enter your registered email to reset your password.</p>
         </Header>
 
