@@ -18,10 +18,10 @@ export const Column = styled.div`
   }
 
   strong {
-    font-size: 20px;
+    font-size: 16px;
     font-weight: bold;
     color: var(--content);
-    text-transform: capitalize;
+    // text-transform: capitalize;
   }
 
   span {

@@ -68,7 +68,7 @@ const useOrder = () => {
       const { data } = await axios.post("/api/order/cart", {
         referenceId,
       });
-      toast.loading("Cart order is being proccessed", {
+      toast.loading("Order is being proccessed..", {
         duration: 2000,
       });
 
@@ -76,7 +76,7 @@ const useOrder = () => {
         useCartStore.getState().getCart();
 
         setIsSuccess(true);
-        toast.success("Cart order submitted successfully!");
+        toast.success("Your order was successful");
       }, 500);
       router.push(`/dashboard/${data.order?._id}`);
     } catch (error) {
@@ -109,7 +109,7 @@ const useOrder = () => {
           }
         );
 
-        toast.loading("Subcription order is being proccessed", {
+        toast.loading("Subcription is being proccessed...", {
           duration: 2000,
         });
 
@@ -117,7 +117,7 @@ const useOrder = () => {
           useCartStore.getState().getSubscriptions();
 
           setIsSuccess(true);
-          toast.success("Subscription order submitted successfully!");
+          toast.success("Your subscription was successful");
         }, 500);
         router.push(`/dashboard/${data.order?._id}`);
       } else {
@@ -128,7 +128,7 @@ const useOrder = () => {
           subscription,
         });
 
-        toast.loading("Subcription order is being proccessed", {
+        toast.loading("Subcription is being proccessed...", {
           duration: 2000,
         });
 
@@ -138,15 +138,15 @@ const useOrder = () => {
           setIsSuccess(true);
           openModal(
             "success",
-            "Subscription order submitted successfully!"
+            "Your subscription was successful"
           );
-          toast.success("Subscription order submitted successfully!");
+          toast.success("Your subscription was successful");
         }, 500);
         // router.push(`/dashboard/${data.order?._id}`);
       }
     } catch (error) {
       setIsError(true);
-      toast.error("Error submitting subscription order."); // Show error toast
+      toast.error("Error submitting subscription"); // Show error toast
     } finally {
       setIsSubmitting(false);
     }

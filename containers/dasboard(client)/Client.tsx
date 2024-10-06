@@ -7,7 +7,7 @@ import {
 } from "./client.tyles";
 import useOrder from "@/hooks/useOrder";
 import OrderList from "@/component/orderListing/OrderList";
-
+import LoaderComponent from "@/app/loading";
 import { useSession } from "next-auth/react";
 import { useEffect, useState } from "react";
 import SubscriptionList from "@/component/subscriptionList/SubscriptionList";
@@ -20,10 +20,12 @@ interface TabProps {
 
 const Tab: React.FC<TabProps> = ({ tabs, defaultTab }) => {
   const [activeTab, setActiveTab] = useState<string>(defaultTab || "");
+  const { isSubmitting, orders, getOrders } = useOrder();
 
   const handleTabClick = (tab: string) => {
     setActiveTab(tab);
   };
+
 
   return (
     <div>
@@ -53,7 +55,7 @@ const Tab: React.FC<TabProps> = ({ tabs, defaultTab }) => {
 
 const Client = () => {
   const { data: session } = useSession();
-  const { orders, getOrders } = useOrder();
+  const { isSubmitting, orders, getOrders } = useOrder();
 
   useEffect(() => {
     getOrders();
@@ -70,7 +72,7 @@ const Client = () => {
             <EmptyServices>
               <div className="image"></div>
               <h3>Oh No!</h3>
-              <p>You have no services yet.</p>
+              <p>You have no Order yet.</p>
             </EmptyServices>
           )}
         </>

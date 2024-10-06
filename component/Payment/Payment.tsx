@@ -11,8 +11,9 @@ import { usePaystackPayment } from "react-paystack";
 import { nanoid } from "nanoid";
 import useAuth from "@/hooks/useAuth";
 import Cookies from 'js-cookie';
+import LoaderComponent from "@/app/loading";
 
-import PaymentButton from "../paymentButton/PayButton";
+import PaymentButton from "../paymentButton/orderPaymentButton";
 import { FC, useState } from "react";
 import CustomSelect from "../customSelect";
 
@@ -251,10 +252,15 @@ const Payment: FC<Props> = ({ modal }) => {
   };
 
   const { totalQuantities } = useCart();
+
+    // if (isSubmitting) {
+    //   return <LoaderComponent />;
+    // }
+    
   return (
     <Container>
       <Column>
-        <strong>Location:</strong>
+        <strong>Delivery location:</strong>
 
         <div className="select">
           {/* <CustomSelect
@@ -295,6 +301,7 @@ const Payment: FC<Props> = ({ modal }) => {
           onSuccess={onSuccess}
           onClose={onClose}
           referenceId={referenceId}
+
         />
       )}
     </Container>

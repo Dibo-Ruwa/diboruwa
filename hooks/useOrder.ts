@@ -8,6 +8,7 @@ import useCartStore from "@/store/useCart.store";
 import { toast } from "react-hot-toast";
 import { User } from "next-auth";
 import { useRouter } from "next/navigation";
+import LoaderComponent from "@/app/loading";
 
 interface CartOrderData {
   cartItems: CartItem[];
@@ -49,6 +50,20 @@ const useOrder = () => {
 
   const router = useRouter();
 
+  // Function to check if a user has an active subscription of the same type
+  const checkActiveSubscription = async (subscriptionType: string) => {
+    try {
+      const { data } = await axios.get(`/api/subscriptions/check?type=${subscriptionType}`);
+      if (data?.hasActiveSubscription) {
+        return true;
+      }
+      return false;
+    } catch (error) {
+      console.error("Error checking active subscription", error);
+      return false; // Assume no subscription on error
+    }
+  };
+  
   const getOrders = () => {
     setIsSubmitting(true);
     // Fetch orders
@@ -69,8 +84,8 @@ const useOrder = () => {
         deliveryFee,
         amount
       });
-      console.log(data)
-      toast.loading("Cart order is being proccessed", {
+      console.log("Order Response Data:", data);
+      toast.loading("Order is being proccessed...", {
         duration: 2000,
       });
 
@@ -78,12 +93,12 @@ const useOrder = () => {
         useCartStore.getState().getCart();
 
         setIsSuccess(true);
-        toast.success("Cart order submitted successfully!");
+        toast.success("Your order was successful");
       }, 500);
       router.push(`/dashboard/orders/${data.order?._id}`);
     } catch (error) {
       setIsError(true);
-      toast.error("Error submitting cart order."); // Show error toast
+      toast.error("Error submitting Order"); // Show error toast
     } finally {
       setIsSubmitting(false);
     }
@@ -111,7 +126,7 @@ const useOrder = () => {
           }
         );
 
-        toast.loading("Subcription order is being proccessed", {
+        toast.loading("Subcription is being proccessed...", {
           duration: 2000,
         });
 
@@ -119,7 +134,7 @@ const useOrder = () => {
           useCartStore.getState().getSubscriptions();
 
           setIsSuccess(true);
-          toast.success("Subscription order submitted successfully!");
+          toast.success("Your subscription was successful");
         }, 500);
         router.push(`/dashboard/orders/${data.order?._id}`);
       } else {
@@ -129,23 +144,20 @@ const useOrder = () => {
           referenceId,
           subscription,
         });
-
-        toast.loading("Subcription order is being proccessed", {
-          duration: 2000,
-        });
-
+        // toast.loading("Subcription order is being proccessed", {
+        //   duration: 2000,
+        // });
         setTimeout(() => {
           useCartStore.getState().getSubscriptions();
-
           setIsSuccess(true);
-          openModal("success", "Subscription order submitted successfully!");
-          toast.success("Subscription order submitted successfully!");
+          openModal("success", "Your subscription is successful");
+          toast.success("Your subscription is successful");
         }, 500);
         router.push(`/dashboard/subscriptions/${data.subscription?._id}`);
       }
     } catch (error) {
       setIsError(true);
-      toast.error("Error submitting subscription order."); // Show error toast
+      toast.error("Error submitting subscription"); // Show error toast
     } finally {
       setIsSubmitting(false);
     }
@@ -209,7 +221,8 @@ const useOrder = () => {
     getOrderById,
     handleCartOrderSubmit,
     handleSubscriptionOrderSubmit,
-    handleRequestPayment
+    handleRequestPayment,
+    checkActiveSubscription,
   };
 };
 

@@ -103,6 +103,8 @@ export async function POST(req: Request, res: Response) {
   } catch (err) {
     return NextResponse.json(err);
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }

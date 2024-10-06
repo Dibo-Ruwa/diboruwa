@@ -23,7 +23,7 @@ export async function GET(
 
     const session = await getServerSession(authOptions);
     if (!session) {
-      return NextResponse.json({ message: "You are not logged in" });
+      return NextResponse.json({ message: "Please sign in" });
     }
 
     const user = await User.findById(session.user._id);
@@ -40,6 +40,8 @@ export async function GET(
   } catch (err) {
   return NextResponse.json({ error: "An error occurred" }, { status: 500 });
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }

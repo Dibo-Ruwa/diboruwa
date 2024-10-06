@@ -1,9 +1,7 @@
 import { usePaystackPayment } from "react-paystack";
 import { toast } from "react-hot-toast";
 import { useSession } from "next-auth/react";
-
-import React from "react";
-import useAuth from "@/hooks/useAuth";
+import React, { useState } from "react";
 import Button from "../ui/button/Button";
 import useOrder from "@/hooks/useOrder";
 
@@ -12,7 +10,8 @@ interface PaymentButtonProps {
   color: string;
   totalPrice: number;
   planCode?: string;
-  buttonText: string; // New prop for button text
+  buttonText: string;
+  subscriptionType: string;
   openModal?: (
     errorType: "success" | "error" | "info",
     errorMessage: string
@@ -21,12 +20,11 @@ interface PaymentButtonProps {
   onClose: () => void;
 }
 
-// const publicKey = 'pk_test_14121288702e553e78036414c7df4b89ad7a720f';
-
 const PaymentButton: React.FC<PaymentButtonProps> = ({
   totalPrice,
   planCode,
   buttonText,
+  subscriptionType,
   openModal,
   color,
   onSuccess,
@@ -34,6 +32,8 @@ const PaymentButton: React.FC<PaymentButtonProps> = ({
   referenceId,
 }) => {
   const { data: session } = useSession();
+  const { checkActiveSubscription } = useOrder();
+  const [loading, setLoading] = useState(false); // Add loading state
 
   const getPaystackConfig = (
     referenceId: string,
@@ -51,7 +51,6 @@ const PaymentButton: React.FC<PaymentButtonProps> = ({
           ? `${session.user.firstName} ${session.user.lastName}`
           : "",
       },
-
       publicKey: process.env.NEXT_PUBLIC_PAYSTACK_KEY as string,
       plan: planCode ? planCode : undefined,
     };
@@ -59,7 +58,24 @@ const PaymentButton: React.FC<PaymentButtonProps> = ({
 
   const config = getPaystackConfig(referenceId, totalPrice, planCode);
   const paymentFn = usePaystackPayment(config);
-  const handlePayment = () => {
+
+  const handlePayment = async () => {
+    setLoading(true); // Set loading to true
+
+    // Check for active subscription before payment
+    const hasActiveSubscription = await checkActiveSubscription(subscriptionType);
+
+    if (hasActiveSubscription) {
+      openModal &&
+        openModal(
+          "error",
+          "You already have an active subscription for this service."
+        );
+      setLoading(false); // Reset loading state
+      return;
+    }
+
+    // Proceed with payment if no active subscription is found
     if (
       session?.user.phone &&
       session?.user.address &&
@@ -68,19 +84,22 @@ const PaymentButton: React.FC<PaymentButtonProps> = ({
     ) {
       paymentFn(onSuccess, onClose);
     } else {
-      toast.error("Please complete your profile before making a payment.");
       openModal &&
         openModal(
           "info",
-          "Please complete your profile before making a payment."
+          "Please complete your profile before making payment."
         );
     }
+
+    setLoading(false); // Reset loading state after process
   };
 
   return (
-    <Button size="small"  color={color} onClick={handlePayment}>
-      {buttonText}
-    </Button>
+    <>
+      <Button size="small" color={color} onClick={handlePayment}>
+        {loading ? "Loading..." : buttonText}
+      </Button>
+    </>
   );
 };
 

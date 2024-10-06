@@ -43,6 +43,8 @@ export async function GET(req: Request, res: Response) {
     console.error(err);
    return NextResponse.json({ error: "An error occurred" }, { status: 500 });
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }

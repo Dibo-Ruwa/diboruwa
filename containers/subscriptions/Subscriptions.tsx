@@ -12,6 +12,7 @@ import { useState } from "react";
 import { CheckmarkIcon } from "react-hot-toast";
 import { FaCheck } from "react-icons/fa";
 import styled from "styled-components";
+import LoaderComponent from "@/app/loading";
 
 const Container = styled.div`
   padding: 15vh 8% 5%;
@@ -237,6 +238,12 @@ const Subscriptions = () => {
   const onClose = () => {
     console.log("closed");
   };
+
+   // Show loader while data is loading
+   if (isSubmitting) {
+    return <LoaderComponent />; // Show the loader component while loading
+  }
+  
   return (
     <Container>
       <Heading>
@@ -294,6 +301,7 @@ const Subscriptions = () => {
               onSuccess={() => onSuccess(plan)}
               onClose={onClose}
               referenceId={referenceId}
+              subscriptionType={activeSubscription} 
             />
           </PlanCard>
         ))}
