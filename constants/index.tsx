@@ -644,7 +644,8 @@ export const planDetails: PlanDetails = {
         "Ideal for weekend treats",
       ],
       total: 18600,
-      planCode: "PLN_w988l6ia7g7dfq6",
+      // planCode: "PLN_w988l6ia7g7dfq6",
+      planCode: "PLN_m04fkdsulh9m98p",
     },
     {
       title: "Enterprise",
@@ -656,7 +657,8 @@ export const planDetails: PlanDetails = {
         "Perfect for workweek meals",
       ],
       total: 43900,
-      planCode: "PLN_pz6i6zhbcwvfdk7",
+      // planCode: "PLN_pz6i6zhbcwvfdk7",
+      planCode: "PLN_xxcu87dxaxhmuii", // live
     },
     {
       title: "Gold",
@@ -668,7 +670,8 @@ export const planDetails: PlanDetails = {
         "Perfect for everyday meals",
       ],
       total: 86400,
-      planCode: "PLN_f5nb851w9xpbtto",
+      // planCode: "PLN_f5nb851w9xpbtto",
+      planCode: "PLN_wgi2tzagnxmwdex", // live
     },
   ],
   Laundry: [
@@ -683,8 +686,8 @@ export const planDetails: PlanDetails = {
         "Ideal for individual",
       ],
       total: 4990,
-      // planCode: "PLN_1tjtak4lpxerj9s", // live
-      planCode: "PLN_jjx1iqwxol2hch4"
+      planCode: "PLN_1tjtak4lpxerj9s", // live
+      // planCode: "PLN_jjx1iqwxol2hch4"
     },
     {
       title: "Regular Laundry",
@@ -697,8 +700,8 @@ export const planDetails: PlanDetails = {
         "Ideal for family of two",
       ],
       total: 11960,
-      // planCode: "PLN_jxsf2x0hib76n0h", live
-      planCode: "PLN_jd0nwcnhvifs0no",
+      planCode: "PLN_jxsf2x0hib76n0h", // live
+      // planCode: "PLN_jd0nwcnhvifs0no",
     },
     {
       title: "Family",
@@ -713,8 +716,8 @@ export const planDetails: PlanDetails = {
         "Ideal for family of four",
       ],
       total: 22100,
-      // planCode: "PLN_bs7pwn74ts3jyw7", live
-      planCode: "PLN_d3km1qswvj8nbot",
+      planCode: "PLN_bs7pwn74ts3jyw7", // live
+      // planCode: "PLN_d3km1qswvj8nbot",
     },
   ],
   Cleaning: [
@@ -730,7 +733,8 @@ export const planDetails: PlanDetails = {
         "Once a week",
       ],
       total: 24900,
-      planCode: "PLN_fw9vc36viohwk6l",
+      // planCode: "PLN_fw9vc36viohwk6l",
+      planCode: "PLN_qsaj4llu3hfx9g9" // live
     },
     {
       title: "Premium",
@@ -745,7 +749,8 @@ export const planDetails: PlanDetails = {
       ],
 
       total: 36950,
-      planCode: "PLN_b361yykypop2gfz",
+      // planCode: "PLN_b361yykypop2gfz",
+      planCode: "PLN_ainph5gw4x9lbyg" // live
     },
     {
       title: "Deep",
@@ -760,7 +765,8 @@ export const planDetails: PlanDetails = {
       ],
 
       total: 45900,
-      planCode: "PLN_jsbrun8t72zsbiu",
+      // planCode: "PLN_jsbrun8t72zsbiu",
+      planCode: "PLN_qww4p0570axlg3p" // live
     },
   ],
 }
