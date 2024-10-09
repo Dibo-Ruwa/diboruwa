@@ -480,20 +480,9 @@ export interface PlanDetails {
   [subscription: string]: Plan[]
 }
 
+// Live Env
 // export const planDetails: PlanDetails = {
 //   Food: [
-//     // {
-//     //   title: "Starter",
-//     //   features: [
-//     //     "1 meal per week",
-//     //     "Weekly delivery",
-//     //     "Delivered once a week",
-//     //     "Standard plate",
-//     //     "Ideal for occasional treats",
-//     //   ],
-//     //   total: 4900,
-//     //   planCode: "PLN_atra96ny3ftwdpn",
-//     // },
 //     {
 //       title: "Regular",
 //       features: [
@@ -541,8 +530,8 @@ export interface PlanDetails {
 //         "Picked up once a month",
 //         "Ideal for individual",
 //       ],
-//       total: 4990,
-//       planCode: "PLN_1tjtak4lpxerj9s",
+//       total: 7200,
+//       planCode: "PLN_1tjtak4lpxerj9s", // live
 //     },
 //     {
 //       title: "Regular Laundry",
@@ -554,7 +543,7 @@ export interface PlanDetails {
 //         "Picked up and delivery twice a month",
 //         "Ideal for family of two",
 //       ],
-//       total: 9900,
+//       total: 13900,
 //       planCode: "PLN_jxsf2x0hib76n0h",
 //     },
 //     {
@@ -569,7 +558,7 @@ export interface PlanDetails {
 //         "Picked up and delivery 4 times a month",
 //         "Ideal for family of four",
 //       ],
-//       total: 19400,
+//       total: 29900,
 //       planCode: "PLN_bs7pwn74ts3jyw7",
 //     },
 //   ],
@@ -600,7 +589,7 @@ export interface PlanDetails {
 //         "Once a week",
 //       ],
 
-//       total: 36950,
+//       total: 36900,
 //       planCode: "PLN_ainph5gw4x9lbyg",
 //     },
 //     {
@@ -621,6 +610,7 @@ export interface PlanDetails {
 //   ],
 // }
 
+// test
 export const planDetails: PlanDetails = {
   Food: [
     {
@@ -632,7 +622,7 @@ export const planDetails: PlanDetails = {
         "Ideal for weekend treats",
       ],
       total: 18600,
-      planCode: process.env.NEXT_PUBLIC_FOOD_REG as string
+      planCode: "PLN_w988l6ia7g7dfq6"
     },
     {
       title: "Enterprise",
@@ -644,7 +634,7 @@ export const planDetails: PlanDetails = {
         "Perfect for workweek meals",
       ],
       total: 43900,
-      planCode: process.env.NEXT_PUBLIC_FOOD_ENT as string
+      planCode: "PLN_pz6i6zhbcwvfdk7"
     },
     {
       title: "Gold",
@@ -657,7 +647,7 @@ export const planDetails: PlanDetails = {
       ],
       total: 86400,
       // planCode: "PLN_f5nb851w9xpbtto",
-      planCode: process.env.NEXT_PUBLIC_FOOD_GOL as string
+      planCode: "PLN_f5nb851w9xpbtto" 
     },
   ],
   Laundry: [
@@ -671,8 +661,8 @@ export const planDetails: PlanDetails = {
         "Picked up once a month",
         "Ideal for individual",
       ],
-      total: 4990,
-      planCode: process.env.NEXT_PUBLIC_LAUNDRY_LIT as string
+      total: 7200,
+      planCode: "PLN_jjx1iqwxol2hch4a"
 
     },
     {
@@ -685,8 +675,8 @@ export const planDetails: PlanDetails = {
         "Picked up and delivery twice a month",
         "Ideal for family of two",
       ],
-      total: 11960,
-      planCode: process.env.NEXT_PUBLIC_LAUNDRY_REG as string
+      total: 13900,
+      planCode: "PLN_jd0nwcnhvifs0no"
 
     },
     {
@@ -701,9 +691,8 @@ export const planDetails: PlanDetails = {
         "Picked up and delivery 4 times a month",
         "Ideal for family of four",
       ],
-      total: 22100,
-      planCode: process.env.NEXT_PUBLIC_LAUNDRY_FAM as string
-
+      total: 29900,
+      planCode: "PLN_d3km1qswvj8nbot"
     },
   ],
   Cleaning: [
@@ -719,7 +708,7 @@ export const planDetails: PlanDetails = {
         "Once a week",
       ],
       total: 24900,
-      planCode: process.env.NEXT_PUBLIC_CLEANING_STA as string
+      planCode: "PLN_fw9vc36viohwk6l"
 
     },
     {
@@ -734,9 +723,9 @@ export const planDetails: PlanDetails = {
         "Once a week",
       ],
 
-      total: 36950,
+      total: 36900,
       // planCode: "PLN_b361yykypop2gfz",
-      planCode: process.env.NEXT_PUBLIC_CLEANING_PRE as string
+      planCode: "PLN_b361yykypop2gfz"
     },
     {
       title: "Deep",
@@ -751,8 +740,7 @@ export const planDetails: PlanDetails = {
       ],
 
       total: 45900,
-      // planCode: "PLN_jsbrun8t72zsbiu",
-      planCode: process.env.NEXT_PUBLIC_CLEANING_DEE as string
+      planCode: "PLN_jsbrun8t72zsbiu",
     },
   ],
 }

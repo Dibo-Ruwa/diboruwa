@@ -2,7 +2,11 @@
 
 import NotificationModal from "@/component/NotificationModal";
 import PaymentButton from "@/component/paymentButton/PayButton";
-import { planDetails } from "@/constants";
+import { 
+  // planDetailsTest, 
+  // planDetailsLive
+  planDetails,
+ } from "@/constants";
 import useAuth from "@/hooks/useAuth";
 import useOrder from "@/hooks/useOrder";
 import { CheckIcon } from "@radix-ui/react-icons";
@@ -216,6 +220,16 @@ const Subscriptions = () => {
   const [activeSubscription, setActiveSubscription] = useState(
     tabName ? tabName : subscriptions[0]
   );
+  
+
+   // If live environment
+    // const isLiveEnvironment =
+    // typeof window !== "undefined" &&
+    // window.location.hostname === "www.diboruwa.com";
+
+    // const planDetails = isLiveEnvironment ? planDetailsLive:  planDetailsTest;
+
+// console.log("PLANS", planDetails)
 
   const handleSubscriptionChange = (subscription: string) => {
     setActiveSubscription(subscription);
