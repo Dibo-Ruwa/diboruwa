@@ -10,6 +10,8 @@ import axios from "axios";
 import { Subscription } from "@/utils/types/types";
 import { interceptor } from "@/axios.config";
 import moment from "moment";
+import Link from "next/link";
+import { ArrowLeftIcon } from "@radix-ui/react-icons";
 
 // Styled Components
 const SubscriptionContainer = styled.div`
@@ -49,7 +51,10 @@ const SingleSubscriptionPage = ({ id }: { id: any }) => {
   return (
     <SubscriptionContainer>
       <BackBtn>
-        <BackButton />
+      <Link className="back" href={{ pathname: "/dashboard", query: { tabName: "Subscriptions" } }}>
+            <ArrowLeftIcon /> <span>Back</span>
+          </Link>
+
       </BackBtn>
       <SubscriptionTitle>Subscription Details</SubscriptionTitle>
 

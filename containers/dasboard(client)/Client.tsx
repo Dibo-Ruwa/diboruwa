@@ -12,6 +12,7 @@ import { useSession } from "next-auth/react";
 import { useEffect, useState } from "react";
 import SubscriptionList from "@/component/subscriptionList/SubscriptionList";
 import RequestList from "@/component/requestList/RequestList";
+import { useSearchParams } from "next/navigation"; // Import useSearchParams
 
 interface TabProps {
   tabs: { title: string; content: React.ReactNode }[];
@@ -19,13 +20,20 @@ interface TabProps {
 }
 
 const Tab: React.FC<TabProps> = ({ tabs, defaultTab }) => {
-  const [activeTab, setActiveTab] = useState<string>(defaultTab || "");
-  const { isSubmitting, orders, getOrders } = useOrder();
+  const [activeTab, setActiveTab] = useState<string>(
+    defaultTab ? defaultTab : tabs[0].title
+  );
 
   const handleTabClick = (tab: string) => {
     setActiveTab(tab);
   };
 
+  useEffect(() => {
+    // Update activeTab when defaultTab changes
+    if (defaultTab) {
+      setActiveTab(defaultTab);
+    }
+  }, [defaultTab]);
 
   return (
     <div>
@@ -53,9 +61,11 @@ const Tab: React.FC<TabProps> = ({ tabs, defaultTab }) => {
   );
 };
 
-const Client = () => {
+const ClientDashboard = () => {
   const { data: session } = useSession();
   const { isSubmitting, orders, getOrders } = useOrder();
+  const searchParams = useSearchParams(); // Use useSearchParams to get query parameters
+  const tabName = searchParams.get("tabName"); // Get tabName from query params
 
   useEffect(() => {
     getOrders();
@@ -72,7 +82,7 @@ const Client = () => {
             <EmptyServices>
               <div className="image"></div>
               <h3>Oh No!</h3>
-              <p>You have no Order yet.</p>
+              <p>You have no order yet.</p>
             </EmptyServices>
           )}
         </>
@@ -80,16 +90,27 @@ const Client = () => {
     },
     {
       title: "Subscriptions",
-      content: <div><SubscriptionList /></div>,
+      content: (
+        <div>
+          <SubscriptionList />
+        </div>
+      ),
     },
-    { title: "Requests", content: <div><RequestList /></div> },
+    {
+      title: "Requests",
+      content: (
+        <div>
+          <RequestList />
+        </div>
+      ),
+    },
   ];
 
   return (
     <Container>
-      <Tab tabs={tabs} defaultTab="Orders" />
+      <Tab tabs={tabs} defaultTab={tabName ? tabName : "Orders"} />
     </Container>
   );
 };
 
-export default Client;
+export default ClientDashboard;

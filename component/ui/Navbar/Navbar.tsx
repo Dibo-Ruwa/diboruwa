@@ -121,7 +121,10 @@ const Navbar = () => {
       {session && (
         <div className="cart">
           {cartData?.length > 0 ? (
-            <div className="badge">{cartData?.length}</div>
+            // <div className="badge">{cartData?.length}</div>
+            <div className="badge">{totalQuantities}</div>
+
+
           ) : (
             <></>
           )}

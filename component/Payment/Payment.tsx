@@ -283,6 +283,7 @@ const Payment: FC<Props> = ({ modal }) => {
         </div>
       </Column>
       <Column>
+        {/* <strong>Items</strong> <span>{totalQuantities}</span>  */}
         <strong>Items</strong> <span>{totalQuantities}</span>
       </Column>
       <Column>
@@ -296,7 +297,7 @@ const Payment: FC<Props> = ({ modal }) => {
         <PaymentButton
           totalPrice={totalPriceWithDelivery}
           openModal={modal}
-          buttonText="Pay Now"
+          buttonText="Pay now"
           color="primary"
           onSuccess={onSuccess}
           onClose={onClose}

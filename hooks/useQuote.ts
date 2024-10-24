@@ -77,7 +77,7 @@ const useQuote = (): QuoteHook => {
     try {
       // Fetch quotes using axios
       const response = await interceptor.get(`/quotes`);
-      setQuotes(response.data.quotes);
+      setQuotes(response.data?.quotes);
 
       setLoading(false);
     } catch (error) {
@@ -100,23 +100,47 @@ const useQuote = (): QuoteHook => {
     }
   };
 
+  // const payQuote = async (referenceId: string, amount: number) => {
+  //   setLoading(true);
+
+  //   try {
+  //     // Send payment request using axios
+  //     const response = await interceptor.post(`quotes/pay`, {
+  //       referenceId,
+  //       amount,
+  //     });
+  //     // Handle the payment response, e.g., show a success message
+  //     openModal("success", "Payment successful");
+  //     setLoading(false);
+  //   } catch (error) {
+  //     setError("Error processing payment");
+  //     setLoading(false);
+  //   }
+  // };
+
   const payQuote = async (referenceId: string, amount: number) => {
     setLoading(true);
-
+  
     try {
       // Send payment request using axios
       const response = await interceptor.post(`quotes/pay`, {
         referenceId,
         amount,
       });
-      // Handle the payment response, e.g., show a success message
+  
+      // Handle the payment response
       openModal("success", "Payment successful");
+  
+      // Fetch the updated list of quotes
+      await getQuotes();  // Ensure the quotes are refreshed immediately after payment
+  
       setLoading(false);
     } catch (error) {
       setError("Error processing payment");
       setLoading(false);
     }
   };
+  
 
   const handleQuote = async (data: any): Promise<void> => {
     setLoading(true);
@@ -134,19 +158,19 @@ const useQuote = (): QuoteHook => {
           const res = await interceptor.post(`/quotes/moving`, { data });
           setLoading(false);
           setError(null);
-          openModal("success", "Submitted successfully");
+          openModal("success", "Your request for a moving service was recieved successfully.");
 
           setTimeout(() => {
-            router.push(`/dashboard/requests/${res.data.quote._id}`);
-          }, 2000);
+            router.push(`/dashboard/requests/${res.data?.quote._id}`);
+          }, 4000);
         } else {
          const res = await interceptor.post(`/quotes`, { data });
           setLoading(false);
           setError(null);
-          openModal("success", "Submitted successfully");
+          openModal("success", `Your request for a ${data.type} service was recieved successfully.`);
           setTimeout(() => {
-            router.push(`/dashboard/requests/${res.data.quote._id}`);
-          }, 2000);
+            router.push(`/dashboard/requests/${res.data?.quote._id}`);
+          }, 4000);
         }
       } else {
         openModal && openModal("info", "Please complete your profile.");
@@ -179,3 +203,5 @@ const useQuote = (): QuoteHook => {
 };
 
 export default useQuote;
+
+

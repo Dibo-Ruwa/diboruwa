@@ -199,6 +199,9 @@
             },
           });
   
+    // const adminDashboardLink = `https://www.diboruwa.com/dashboard/requests/${id}`;
+    const adminDashboardLink = `https://admin.diboruwa.com/dashboard/${order._id}`
+
           // Step 2: Send admin notification email afterward
           await sendEmail({
             to: "ibrahim.saliman.zainab@gmail.com",
@@ -214,7 +217,7 @@
               customerPhone: `${user?.phone}`,
               partnerFullName: `un-assigned`,
               orderTimestamp: moment(order.createdAt).format("MMMM D, YYYY"),
-              adminDashboardLink: `${process.env.ADMIN_URL}/dashboard/${order._id}`,
+              adminDashboardLink
             },
           });
           

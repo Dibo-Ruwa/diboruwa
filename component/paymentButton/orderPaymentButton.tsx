@@ -13,6 +13,7 @@ interface PaymentButtonProps {
   totalPrice: number;
   planCode?: string;
   buttonText: string; // New prop for button text
+  customStyle?: React.CSSProperties; // Add this for custom styles
   openModal?: (
     errorType: "success" | "error" | "info",
     errorMessage: string
@@ -32,6 +33,8 @@ const PaymentButton: React.FC<PaymentButtonProps> = ({
   onSuccess,
   onClose,
   referenceId,
+  customStyle
+  
 }) => {
   const { data: session } = useSession();
 
@@ -78,7 +81,7 @@ const PaymentButton: React.FC<PaymentButtonProps> = ({
   };
 
   return (
-    <Button size="small"  color={color} onClick={handlePayment}>
+    <Button size="small"  color={color} onClick={handlePayment} customStyle={customStyle}>
       {buttonText}
     </Button>
   );

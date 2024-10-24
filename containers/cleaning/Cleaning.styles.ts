@@ -323,3 +323,21 @@ export const SubscriptionCard = styled.div`
     width: 100%;
   }
 `;
+
+
+export const QuoteButton = styled.button`
+  background: var(--primary);
+  padding: 15px 20px;
+  width: 100%;
+  border-radius: 8px;
+  color: #fff;
+  margin-top: auto;
+  margin-left: auto;
+  outline: none;
+  border: none;
+  cursor: pointer;
+
+  &:disabled {
+    background: var(--primary-20);
+  }
+`;

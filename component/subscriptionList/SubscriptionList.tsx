@@ -120,7 +120,7 @@ const SubscriptionList: React.FC = () => {
         ) :        <EmptyServices>
         {/* <div className="image"></div> */}
         <h3>Oh No!</h3>
-        <p>You have no Subscription yet.</p>
+        <p>You have no subscription yet.</p>
       </EmptyServices>}
       </SubscriptionListingContainer>
     </SubscriptionHistoryContainer>

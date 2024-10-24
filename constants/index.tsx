@@ -232,42 +232,70 @@ export const WygMoving = [
 ];
 
 
+// export const subscriptionPlans = [
+//   {
+//     title: "One-Off Cleaning Plan",
+//     content: "For regular upkeep and a consistently clean home.",
+//     features: [
+//       "1 Bedrooms",
+//       "1 Living Rooms/ Dining Areas",
+//       "Bathroom sanitization",
+//       "Kitchen cleanup",
+//       "Vacuuming and mopping",
+//       "Dusting of all surfaces",
+//     ],
+//     cta: {
+//       label: "Subscribe Now",
+//       path: "/subscribe/standard",
+//     },
+//   },
+//   // {
+//   //   image: "/path/to/deep-image.png",
+//   //   title: "Deep Cleaning",
+//   //   content: "A thorough clean for homes that need some extra attention.",
+//   //   features: [
+//   //     "Everything from Standard Cleaning... Plus",
+//   //     "2 Bedrooms",
+//   //     "1 Living Rooms/ Dining Areas",
+//   //     "2 toilet/bathrooms",
+//   //     "1 kitchen",
+//   //     "Deep floor scrubbing",
+//   //     "Window and sill cleaning",
+//   //   ],
+//   //   cta: {
+//   //     label: "Subscribe Now",
+//   //     path: "/subscribe/deep",
+//   //   },
+//   // },
+// ]
+
 export const subscriptionPlans = [
   {
     title: "One-Off Cleaning Plan",
     content: "For regular upkeep and a consistently clean home.",
     features: [
-      "1 Bedrooms",
-      "1 Living Rooms/ Dining Areas",
+      "2 Bedrooms",
+      "1 Living Room/Dining Area",
       "Bathroom sanitization",
       "Kitchen cleanup",
       "Vacuuming and mopping",
       "Dusting of all surfaces",
+    ],
+    predefinedData: [
+      { id: 1, name: "Bedroom", amount: 2 }, 
+      { id: 2, name: "Living Room/Dining Area", amount: 1 },
+      { id: 3, name: "Bathroom", amount: 1 },
+      { id: 4, name: "Kitchen", amount: 1 },   
+      { id: 5, name: "Veranda", amount: 1 },
     ],
     cta: {
       label: "Subscribe Now",
       path: "/subscribe/standard",
     },
   },
-  // {
-  //   image: "/path/to/deep-image.png",
-  //   title: "Deep Cleaning",
-  //   content: "A thorough clean for homes that need some extra attention.",
-  //   features: [
-  //     "Everything from Standard Cleaning... Plus",
-  //     "2 Bedrooms",
-  //     "1 Living Rooms/ Dining Areas",
-  //     "2 toilet/bathrooms",
-  //     "1 kitchen",
-  //     "Deep floor scrubbing",
-  //     "Window and sill cleaning",
-  //   ],
-  //   cta: {
-  //     label: "Subscribe Now",
-  //     path: "/subscribe/deep",
-  //   },
-  // },
-]
+  // Add more plans as needed
+];
+
 
 export const DashboradServices = [
   {
@@ -1901,7 +1929,7 @@ export const products: Product[] = [
   {
     id: "2",
     title: "Jollof rice with chicken",
-    price: 2300,
+    price: 2600,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409377/jolof_rice_chicken_vvmvh3.png",
     categories: ["Rice and Grains"],
@@ -1914,7 +1942,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Chicken",
-        price: 1400,
+        price: 1600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
         categories: ["Protein"],
@@ -1998,7 +2026,7 @@ export const products: Product[] = [
       {
         id: "8",
         title: "Cowleg",
-        price: 550,
+        price: 600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
         categories: ["Protein"],
@@ -2099,7 +2127,7 @@ export const products: Product[] = [
   {
     id: "3",
     title: "Fried rice with chicken",
-    price: 2300,
+    price: 2600,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409369/Fried_rice_with_chicken_n7ldik.jpg",
     categories: ["Rice and Grains"],
@@ -2112,7 +2140,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Chicken",
-        price: 1400,
+        price: 1600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
         categories: ["Protein"],
@@ -2196,7 +2224,7 @@ export const products: Product[] = [
       {
         id: "8",
         title: "Cowleg",
-        price: 550,
+        price: 600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
         categories: ["Protein"],
@@ -2310,7 +2338,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Chicken",
-        price: 1400,
+        price: 1600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
         categories: ["Protein"],
@@ -2394,7 +2422,7 @@ export const products: Product[] = [
       {
         id: "8",
         title: "Cowleg",
-        price: 550,
+        price: 600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
         categories: ["Protein"],
@@ -2507,7 +2535,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Chicken",
-        price: 1400,
+        price: 1600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
         categories: ["Protein"],
@@ -2591,7 +2619,7 @@ export const products: Product[] = [
       {
         id: "8",
         title: "Cowleg",
-        price: 550,
+        price: 600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
         categories: ["Protein"],
@@ -2705,7 +2733,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Chicken",
-        price: 1400,
+        price: 1600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
         categories: ["Protein"],
@@ -2789,7 +2817,7 @@ export const products: Product[] = [
       {
         id: "8",
         title: "Cowleg",
-        price: 550,
+        price: 600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
         categories: ["Protein"],
@@ -2903,7 +2931,7 @@ export const products: Product[] = [
       {
         id: "1",
         title: "Chicken",
-        price: 1400,
+        price: 1600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409375/Extra_Chicken_a2bghp.jpg",
         categories: ["Protein"],
@@ -2987,7 +3015,7 @@ export const products: Product[] = [
       {
         id: "8",
         title: "Cowleg",
-        price: 550,
+        price: 600,
         imageURL:
           "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409379/cowleg_buvrwt.png",
         categories: ["Protein"],
@@ -3091,7 +3119,7 @@ export const products: Product[] = [
   {
     id: "8",
     title: "Chicken Shawarma",
-    price: 2000,
+    price: 2300,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726441880/shawarma_sp9avs.png",
     categories: ["Snacks"],
@@ -3273,7 +3301,7 @@ export const products: Product[] = [
   {
     id: "9",
     title: "Mixed Shawarma",
-    price: 2200,
+    price: 2500,
     imageURL:
       "https://res.cloudinary.com/do8rhsyvi/image/upload/v1726409388/chicken_shawarma_ykbsko.png",
     categories: ["Snacks"],

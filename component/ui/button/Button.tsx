@@ -10,6 +10,7 @@ type ButtonProps = {
   onClick?: () => void;
   children: React.ReactNode;
   disabled?: boolean;
+  customStyle?: React.CSSProperties; // Add this for custom styles
 };
 
 const ButtonContainer = styled(motion.button)<{
@@ -53,6 +54,7 @@ const Button: React.FC<ButtonProps> = ({
   onClick,
   children,
   disabled,
+  customStyle,
 }) => {
   return (
     <ButtonContainer
@@ -61,6 +63,7 @@ const Button: React.FC<ButtonProps> = ({
       onClick={onClick}
       whileTap={{ scale: 0.95 }}
       disabled={disabled}
+      style={customStyle}
     >
       {children}
     </ButtonContainer>

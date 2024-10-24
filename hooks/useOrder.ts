@@ -183,7 +183,7 @@ const useOrder = () => {
       setTimeout(() => {
         useCartStore.getState().getSubscriptions();
         setIsSuccess(true);
-        toast.success("Payment submitted successfully!");
+        toast.success("Payment was made successfully");
       }, 500);
     } catch (error) {
       setIsError(true);

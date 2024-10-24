@@ -250,12 +250,21 @@ export const LocationInput = styled.input`
 
 const QuoteButton = styled.div`
   background: var(--primary);
-  padding: 10px 20px;
+  padding: 15px 20px;
+  width: 100%;
   border-radius: 8px;
   color: #fff;
   margin-top: auto;
   margin-left: auto;
+  outline: none;
+  border: none;
   cursor: pointer;
+  text-align: center;
+  margin-top: 20px;
+  
+   &:disabled {
+    background: var(--primary-20);
+  }
 `;
 
 const validateForm = (formData: any) => {

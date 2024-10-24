@@ -262,7 +262,7 @@ export const AdminEmailComponent: React.FC<{
   };
 
   return (
-    <EmailTemplate subject="  New Partner Notification">
+    <EmailTemplate subject="New Partner Notification">
       <div style={emailStyles}>
         <div style={contentStyles}>
           <p>
@@ -1344,7 +1344,9 @@ export const UserQuoteRequestConfirmation: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="Request confirmation">
+    <EmailTemplate subject="Request Confirmation">
+
+      
       <div style={userEmailStyle}>
         <p>
           Hello{" "}
@@ -1768,7 +1770,7 @@ export const UserQuotePaymentConfirmation: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="Request confirmation">
+    <EmailTemplate subject="Request Confirmation">
       <div style={userEmailStyle}>
         <p>
           Hello{" "}
@@ -1818,7 +1820,7 @@ export const AdminQuotePaymentConfirmation: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="Request confirmation">
+    <EmailTemplate subject="Request Confirmation">
       <div style={userEmailStyle}>
         <p>Hello Admin,</p>
         <p>

@@ -65,7 +65,7 @@ const useCartStore = create<CartState>()((set) => ({
           subscriptions: [...response.data.subscriptions],
           modal: {
             isOpen: true,
-            message: "session added successfully",
+            message: "Your request for a cleaning session was recieved successfully",
             type: "success",
           },
         }));
@@ -79,7 +79,7 @@ const useCartStore = create<CartState>()((set) => ({
         //   });
         // }
       } else {
-        toast.loading("adding subcription to cart", {
+        toast.loading("Adding subcription to cart...", {
           position: "top-center",
           duration: 1000,
         });
@@ -113,7 +113,7 @@ const useCartStore = create<CartState>()((set) => ({
   },
   removeSubscription: async (id) => {
     try {
-      toast.loading("removing subscription from cart", {
+      toast.loading("Removing subscription from cart...", {
         position: "top-center",
         duration: 1000,
       });

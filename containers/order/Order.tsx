@@ -7,6 +7,9 @@ import Loader from "@/component/ui/loader/innerLoader";
 import { BackBtn } from "../profile/profile.styles";
 import BackButton from "@/component/ui/BackButton/BackButton";
 import moment from "moment";
+import Link from "next/link";
+import { ArrowLeftIcon } from "@radix-ui/react-icons";
+
 
 
 // Styled Components
@@ -50,7 +53,10 @@ const SingleOrderPage = ({ id }: { id: any }) => {
   return (
     <OrderContainer>
       <BackBtn>
-        <BackButton />
+      <Link className="back" href={{ pathname: "/dashboard", query: { tabName: "Orders" } }}>
+            <ArrowLeftIcon /> <span>Back</span>
+          </Link>
+
       </BackBtn>
       <OrderTitle>Order Details</OrderTitle>
 

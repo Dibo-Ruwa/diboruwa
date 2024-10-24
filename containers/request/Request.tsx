@@ -7,12 +7,38 @@ import Loader from "@/component/ui/loader/Loader";
 import PaymentButton from "@/component/paymentButton/orderPaymentButton";
 import { nanoid } from "nanoid";
 import useOrder from "@/hooks/useOrder";
+import { ArrowLeftIcon } from "@radix-ui/react-icons";
 import BackButton from "@/component/ui/BackButton/BackButton";
+import Link from "next/link";
 
 const QuoteContainer = styled.div`
   margin: 0 auto;
   padding: 2% 8%;
   border-radius: 8px;
+
+  .back{
+    padding: 10px 25px;
+  border-radius: 8px;
+  border: 1px solid var(--primary);
+  outline: none;
+  background: transparent;
+  color: var(--primary);
+  display: flex;
+  width: 120px;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+   text-decoration: none;
+
+   svg{
+   margin-bottom: -2px;
+   }
+
+  &:hover {
+    border: 1px solid var(--primary);
+
+    color: var(--primary);
+  }}
 `;
 
 const QuoteHeader = styled.h1`
@@ -98,7 +124,9 @@ const QuotePage = ({ id }: { id: string }) => {
       ) : (
         quote !== null && (
           <div>
-              <BackButton />
+              <Link className="back" href={{ pathname: "/dashboard", query: { tabName: "Requests" } }}>
+            <ArrowLeftIcon /> <span>Back</span>
+          </Link>
               <br />
             <QuoteHeader>Quote Details</QuoteHeader>
             <QuoteDetail>
@@ -126,7 +154,7 @@ const QuotePage = ({ id }: { id: string }) => {
             )}
 
             <QuoteDetail>
-              <strong>Total: </strong> ₦ {quote.total || "N/A"}
+              <strong>Total: </strong> {quote?.total ? `₦${quote.total}` : "Not paid yet"}
             </QuoteDetail>
             <QuoteDetail>
               <strong>Date: </strong>
@@ -134,7 +162,7 @@ const QuotePage = ({ id }: { id: string }) => {
             </QuoteDetail>
 
             <QuoteDetail>
-              <strong>Status: </strong> {quote.status}
+              <strong>Status: </strong> {quote?.status}
             </QuoteDetail>
             {quote.isPaid && (
               <QuoteDetail>
@@ -152,6 +180,13 @@ const QuotePage = ({ id }: { id: string }) => {
                 referenceId={referenceId}
               />
             )}
+            
+              {!quote.total &&
+              <p style={{marginTop: "20px"}}>
+                Your quote is currently being prepared. 
+              </p>
+              }
+               
           </div>
         )
       )}
