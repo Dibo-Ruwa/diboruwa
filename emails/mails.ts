@@ -398,11 +398,11 @@ export function onBoarding(data: any) {
       }
 
       .email-footer {
-        display: grid;
-        grid-template-columns: repeat(1, 1fr);
+        // display: grid;
+        // grid-template-columns: repeat(1, 1fr);
         justify-content: center;
-        align-items: center;
-        text-align: center;
+        // align-items: center;
+        // text-align: center;
         gap: 20px;
         margin: 20px auto;
         width: 100%;
@@ -472,7 +472,7 @@ export function onBoarding(data: any) {
             laundry services, we promise to deliver the best.
           </p>
           <p>
-            A big thank you for joining us! If you have any questions or need
+            A big thank you for joining us. If you have any questions or need
             assistance, our team is here to help.
           </p>
           <p>Cheers to an easier life with Diboruwa!</p>

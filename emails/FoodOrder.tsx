@@ -9,6 +9,7 @@ const colors = {
 interface OrderConfirmationProps {
   customerName: string;
   type: string;
+  deliveryFee: string;
   orderItem: {
     orderItems: any;
     total: number;
@@ -29,8 +30,20 @@ interface SessionConfirmationProps {
 const OrderConfirmation: React.FC<OrderConfirmationProps> = ({
   customerName,
   type,
+  deliveryFee,
   orderItem: { orderItems, total, estimatedDeliveryTime },
 }) => {
+
+
+  let amountPaid;
+
+if (typeof deliveryFee === 'number' && !isNaN(deliveryFee)) {
+  amountPaid = deliveryFee + total;
+} else {
+  amountPaid = total;
+}
+
+
   const containerStyle: React.CSSProperties = {
     lineHeight: "2",
   };
@@ -62,7 +75,7 @@ const OrderConfirmation: React.FC<OrderConfirmationProps> = ({
           ,{" "}
         </p>
         <p>
-          Thank you for your order! We&#39;ve received your payment and your
+          Thank you for your order. We&#39;ve received your payment and your
           items are now being prepared.
         </p>
 
@@ -84,15 +97,17 @@ const OrderConfirmation: React.FC<OrderConfirmationProps> = ({
           </div>
         )}
 
+        <p> <strong> Delivery Fee: </strong> ₦{deliveryFee}</p>
+
         <p>
           {" "}
-          <strong>Total Amount:</strong> ₦{total}
+          <strong>Total Amount:</strong> ₦{amountPaid}
         </p>
         <p>
           {" "}
           <strong>Estimated Delivery Time:</strong> {estimatedDeliveryTime}
         </p>
-        <p>Sit back and relax, your items are on their way!</p>
+        <p>Sit back and relax, your items are on their way. <br /> You can reach out to our support team at info@diboruwa or 08059303261</p>
         <p>
           Cheers,
           <br />

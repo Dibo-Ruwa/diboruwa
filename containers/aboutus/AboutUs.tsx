@@ -447,7 +447,7 @@ const AboutUsPage: React.FC = () => {
         <LeftColumn>
           <SectionTitle>Join Our Team</SectionTitle>
           {/* <ParagraphText>
-          Are you passionate about making a difference? We&#39;re looking for people who share our values of compassion, responsibility, and growth. At Dibo Ruwa, we strive to make a positive impact on the world through our commitment to sustainability and our dedication to our employees&#39; development. If you&#39;re ready to join a team that&#39;s passionate about making life easier, simpler, and more fulfilling, we&#39;d love to hear from you
+          Are you passionate about making a difference? We&#39;re looking for people who share our values of compassion, responsibility, and growth. At Diboruwa, we strive to make a positive impact on the world through our commitment to sustainability and our dedication to our employees&#39; development. If you&#39;re ready to join a team that&#39;s passionate about making life easier, simpler, and more fulfilling, we&#39;d love to hear from you
           </ParagraphText> */}
           <ParagraphText>
             Embark on this journey of innovation with us. As a startup redefining home services, we offer:
@@ -489,7 +489,7 @@ const AboutUsPage: React.FC = () => {
         <LeftColumn>
           <SectionTitle>Let&apos;s Collaborate as Partners </SectionTitle>
           {/* <ParagraphText>
-          Are you passionate about making a difference? We&#39;re looking for people who share our values of compassion, responsibility, and growth. At Dibo Ruwa, we strive to make a positive impact on the world through our commitment to sustainability and our dedication to our employees&#39; development. If you&#39;re ready to join a team that&#39;s passionate about making life easier, simpler, and more fulfilling, we&#39;d love to hear from you
+          Are you passionate about making a difference? We&#39;re looking for people who share our values of compassion, responsibility, and growth. At Diboruwa, we strive to make a positive impact on the world through our commitment to sustainability and our dedication to our employees&#39; development. If you&#39;re ready to join a team that&#39;s passionate about making life easier, simpler, and more fulfilling, we&#39;d love to hear from you
           </ParagraphText> */}
           <ParagraphText>
           Do you have a laundry service, are you a chef or do you own a restaurant, 

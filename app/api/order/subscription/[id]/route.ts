@@ -77,6 +77,8 @@ export async function PUT(
         })
       );
 
+      
+
       await sendEmail(
         "ibrahim.saliman.zainab@gmail.com",
         "New Order Notification",
@@ -85,11 +87,13 @@ export async function PUT(
           orderNumber: order.paymentId,
           itemsOrdered: order.orderItems,
           type: order.type,
+          deliveryFee: order?.deliveryFee,
           totalAmount: order.total,
           customerAddress: `${user.address}, ${user.lga}, ${user.state}`,
+          customerPhone: `${user?.phone}`,
           partnerFullName: `un-assigned`,
           orderTimestamp: moment(order.createdAt).format("MMMM D, YYYY"),
-          adminDashboardLink: `${process.env.ADMIN_URL}/dashboard/${order._id}`,
+          adminDashboardLink: `${process.env.BASE_URL}/dashboard/${order._id}`,
         })
       );
 
@@ -104,7 +108,9 @@ export async function PUT(
       { status: 500 }
     );
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }
 
@@ -132,6 +138,8 @@ export async function GET(req: Request, res: Response) {
   } catch (err) {
     return NextResponse.json({ error: "An error occurred" }, { status: 500 });
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }

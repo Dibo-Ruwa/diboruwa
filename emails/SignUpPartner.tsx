@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export const AdminEmailComponent: React.FC<{
@@ -688,6 +689,7 @@ export const PartnerOrderAssignmentNotificationComponent: React.FC<{
     textDecoration: "none",
     width: "max-content",
   };
+  console.log(partnerDashboardLink)
 
   return (
     <div style={emailStyles}>
@@ -736,6 +738,10 @@ export const PartnerOrderAssignmentNotificationComponent: React.FC<{
         <a href={partnerDashboardLink} style={buttonStyles}>
           View & Manage Order
         </a>
+        {/* <Link href={partnerDashboardLink} style={buttonStyles}>
+        View & Manage Order
+
+        </Link> */}
         <p>
           <strong> Note:</strong>
           The button will direct you to the specific order in your dashboard.
@@ -807,14 +813,14 @@ export const DispatchStatusNotificationComponent: React.FC<{
           alignItems: "center",
         }}
       >
-        Your Order #{orderNumber} Has Been Dispatched!
+        Your Order #{orderNumber} Has Been Dispatched.
       </header>
 
       <div style={contentStyles}>
         <p>Dear {customerFirstName},</p>
         <p>
           Great news! Your order with Diboruwa has been dispatched and is on
-          its way to you!
+          its way to you.
         </p>
         <p>
           <strong>Order Details:</strong>
@@ -1059,10 +1065,10 @@ export const PaymentNotificationAdmin: React.FC<{
         Please ensure that all necessary documents and records related to this
         transaction are stored and filed appropriately.
       </p>
-      <p>
+      {/* <p>
         Should there be any queries or follow-up required, the finance team can
         be reached at {contactInfo}.
-      </p>
+      </p> */}
       <p>
         Thank you for ensuring our partners are compensated timely and
         accurately.

@@ -38,7 +38,7 @@ interface Props {
 
 const ActivateAccount: React.FC<Props> = ({ customerName, activationLink }) => {
   return (
-    <EmailTemplate subject="Welcome to Dibo Ruwa!">
+    <EmailTemplate subject="Welcome to Diboruwa">
       <div style={wrapperStyle}>
         <p style={messageStyle}>
           Hello <strong style={{ textTransform: "capitalize" }}>{customerName}</strong>,
@@ -46,9 +46,6 @@ const ActivateAccount: React.FC<Props> = ({ customerName, activationLink }) => {
         <p>
           We&#39;re excited to have you on board. To activate your account and start enjoying our services, simply click the button below:
         </p>
-        <a href={activationLink} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
-          <button style={buttonStyle}>Activate Account</button>
-        </a>
         <p style={messageStyle}>
           If the button doesn&#39;t work, you can also copy and paste the following link into your browser&#39;s address bar:
           <br />

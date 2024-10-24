@@ -9,6 +9,30 @@ export const Container = styled.div`
 
 export const BackBtn = styled.div`
   margin-bottom: 30px;
+
+   .back{
+    padding: 10px 25px;
+  border-radius: 8px;
+  border: 1px solid var(--primary);
+  outline: none;
+  background: transparent;
+  color: var(--primary);
+  display: flex;
+  width: 120px;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+   text-decoration: none;
+
+   svg{
+   margin-bottom: -2px;
+   }
+
+  &:hover {
+    border: 1px solid var(--primary);
+
+    color: var(--primary);
+  }}
 `;
 
 export const Form = styled.form`

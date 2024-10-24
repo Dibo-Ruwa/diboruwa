@@ -18,10 +18,11 @@ export const useCart = () => {
       totalQuantities += cartItem.quantity;
       totalPrice += cartItem.total;
     }
+    
 
-    const subCount = subscriptions ? subscriptions.length : 0;
+    // const subCount = subscriptions ? subscriptions.length : 0;
 
-    totalQuantities += subCount;
+    // totalQuantities += subCount;
 
     return { totalQuantities, totalPrice };
   }

@@ -44,6 +44,7 @@ export const Header = styled.div`
   display: flex;
   justify-content: space-between;
   align-items: center;
+  z-index: 999990;
 
   @media screen and (max-width: 768px) {
     flex-direction: column;
@@ -120,7 +121,8 @@ const FoodList: React.FC<IFoodListProps> = ({}) => {
       hour12: false,
     });
     const currentHour = parseInt(currentTime);
-    return currentHour >= 10 && currentHour < 19;
+    return currentHour >= 10 ;
+    // return currentHour >= 10 && currentHour < 18;
   };
 
   useEffect(() => {

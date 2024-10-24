@@ -47,7 +47,9 @@ export async function GET(req: Request, res: Response) {
     console.log(err);
     return NextResponse.json(err);
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }
 

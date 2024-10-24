@@ -13,7 +13,7 @@ const sendEmail = async (
     const data = await resend.emails.send({
       from: "donotreply@teams.diboruwa.com",
       to,
-      text: "DiboRuwa Team",
+      text: "Diboruwa Home Services",
       subject,
       react,
     });

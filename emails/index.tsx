@@ -88,12 +88,9 @@ export const EmailTemplate: React.FC<EmailTemplateProps> = ({
         <div
           className="contact"
           style={{
-            display: "flex",
-            justifyContent: "center",
-            alignItems: "center",
-            flexDirection: "column",
+           
             textAlign: "center",
-            margin: "auto",
+           
             width: "100%",
             marginBottom: "20px",
           }}
@@ -108,13 +105,13 @@ export const EmailTemplate: React.FC<EmailTemplateProps> = ({
           </p>
 
           <div
-            className="socials"
+            // className="socials"
             style={{
               display: "flex",
               justifyContent: "center",
               alignItems: "center",
-              width: "90%",
-              gap: "20px",
+              width: 'fit-content',
+              gap: "40px",
               margin: "auto",
               fontSize: "20px",
               textAlign: "center",
@@ -265,7 +262,7 @@ export const AdminEmailComponent: React.FC<{
   };
 
   return (
-    <EmailTemplate subject="  New Partner Notification">
+    <EmailTemplate subject="New Partner Notification">
       <div style={emailStyles}>
         <div style={contentStyles}>
           <p>
@@ -591,8 +588,10 @@ export const AdminOrderNotificationComponent: React.FC<{
   orderNumber: string;
   itemsOrdered: any;
   type: string;
+  deliveryFee: any;
   totalAmount: string;
   customerAddress: string;
+  customerPhone: string;
   partnerFullName: string;
   orderTimestamp: string;
   adminDashboardLink: string;
@@ -601,8 +600,10 @@ export const AdminOrderNotificationComponent: React.FC<{
   orderNumber,
   itemsOrdered,
   type,
+  deliveryFee,
   totalAmount,
   customerAddress,
+  customerPhone,
   partnerFullName,
   orderTimestamp,
   adminDashboardLink,
@@ -655,7 +656,7 @@ export const AdminOrderNotificationComponent: React.FC<{
   };
 
   return (
-    <EmailTemplate subject=" New Order Placed">
+    <EmailTemplate subject="New Order Placed">
       <div style={emailStyles}>
         <div style={contentStyles}>
           <p>Admin Team,</p>
@@ -688,12 +689,22 @@ export const AdminOrderNotificationComponent: React.FC<{
                 ))}
               </div>
             )}
+             
+                     
+
+             <li>
+              <strong> Delivery Fee: </strong>₦{deliveryFee}
+            </li>
             <li>
-              <strong> Total Amount: </strong>₦{totalAmount}
+              <strong> Total Amount: </strong> ₦{totalAmount + deliveryFee}
             </li>
             <li>
               <strong>Delivery Address: </strong>
               {customerAddress}
+            </li>
+            <li>
+              <strong>Phone Number: </strong>
+              {customerPhone}
             </li>
             <li>
               <strong> Assigned Partner:</strong>
@@ -1333,7 +1344,9 @@ export const UserQuoteRequestConfirmation: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="Request confirmation">
+    <EmailTemplate subject="Request Confirmation">
+
+      
       <div style={userEmailStyle}>
         <p>
           Hello{" "}
@@ -1360,13 +1373,13 @@ export const UserQuoteRequestConfirmation: React.FC<{
         </ul>
         <p>
           Our team is committed to providing you with a comprehensive and
-          competitive quote. You can expect to hear back from us within{" "}
-          <strong>{turnaroundTime}</strong>.
+          competitive quote. You can expect to hear back from us.
         </p>
         <p>
           If you have any immediate questions or require further information,
           please don&#39;t hesitate to contact us at{" "}
-          <strong>{adminContact}</strong>.
+          <strong>{adminContact}</strong> or <strong>08059303261</strong> 
+          .
         </p>
         <p>
           Thank you for considering Diboruwa for your{" "}
@@ -1609,7 +1622,7 @@ export const SubscriptionConfirmationEmail: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="  Your Subscription with Diboruwa is Confirmed!">
+    <EmailTemplate subject=" Your Subscription with Diboruwa is Confirmed!">
       <div style={contentStyle}>
         <p>
           Hello{" "}
@@ -1642,7 +1655,6 @@ export const SubscriptionConfirmationEmail: React.FC<{
             <strong>End Date: </strong> {endDate}
           </li>
         </ul>
-        <p>Please review this subscription and take any necessary action.</p>
 
         <p>Thank you for trusting Diboruwa. We&#39;re excited to serve you!</p>
         <p>Warmly,</p>
@@ -1662,7 +1674,7 @@ export const AdminSubscriptionEmail: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="  Your Subscription with Diboruwa is Confirmed!">
+    <EmailTemplate subject="Your Subscription with Diboruwa is Confirmed!">
       <div style={contentStyle}>
         <p>
           Hello{" "}
@@ -1758,7 +1770,7 @@ export const UserQuotePaymentConfirmation: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="Request confirmation">
+    <EmailTemplate subject="Request Confirmation">
       <div style={userEmailStyle}>
         <p>
           Hello{" "}
@@ -1808,7 +1820,7 @@ export const AdminQuotePaymentConfirmation: React.FC<{
     lineHeight: "2",
   };
   return (
-    <EmailTemplate subject="Request confirmation">
+    <EmailTemplate subject="Request Confirmation">
       <div style={userEmailStyle}>
         <p>Hello Admin,</p>
         <p>

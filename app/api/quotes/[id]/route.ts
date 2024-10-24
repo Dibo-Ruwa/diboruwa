@@ -4,7 +4,8 @@ import { connectDB, closeDB } from "@/utils/db";
 import { Cart } from "@/utils/models/Cart";
 import { generateToken } from "@/templates/authTemplates";
 import ActivateAccount from "@/emails/ActivateAccount";
-import sendEmail from "@/utils/resend";
+// import sendEmail from "@/utils/resend";
+import sendEmail from "@/utils/sendSmtpMail";
 import { sendMail } from "@/utils/sendMail";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/utils/helpers/authOptions";
@@ -54,7 +55,9 @@ export async function GET(
     console.error(err);
     return NextResponse.json({ error: "An error occurred" }, { status: 500 });
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }
 
@@ -95,32 +98,78 @@ export async function PUT(
 
     await request.save();
 
-    await sendEmail(
-      request.user.email,
-      " Payment Confirmation",
-      UserQuotePaymentConfirmation({
+    // await sendEmail(
+    //   request.user.email,
+    //   " Payment Confirmation",
+    //   UserQuotePaymentConfirmation({
+    //     firstName: request.user.firstName,
+    //     serviceName: request.type,
+    //     paymentAmount: request.total,
+    //     paymentDate: moment().format("MMMM DD, YYYY"),
+    //     adminEmail: "info@diboruwa.com",
+    //   })
+    // );
+    // await sendEmail(
+    //   "ibrahim.saliman.zainab@gmail.com",
+    //   "Payment Confirmation",
+    //   AdminQuotePaymentConfirmation({
+    //     firstName: request.user.firstName,
+    //     serviceName: request.type,
+    //     paymentAmount: request.total,
+    //     paymentDate: moment().format("MMMM DD, YYYY"),
+    //     userEmail: "info@diboruwa.com",
+    //   })
+    // );
+    // await sendEmail(
+    //   request.courier.email,
+    //   "Payment Confirmation",
+    //   CourierQuoteRequestNotification({
+    //     courier: request.courier.businessName,
+    //     fullName: request.user.firstName,
+    //     total: request.deliveryFee,
+    //     userEmail: request.user.email,
+    //     userContact: request.user.phone,
+    //     serviceType: request.type,
+    //     description: quoteText,
+    //     timestamp: moment().format("MMMM DD, YYYY"),
+
+    //   })
+    // );
+
+     // First, send an email to the user
+     await sendEmail({
+      to: request.user.email,
+      subject: "Payment Confirmation",
+      template: "userQuotePayment",
+      replacements: {
         firstName: request.user.firstName,
         serviceName: request.type,
         paymentAmount: request.total,
         paymentDate: moment().format("MMMM DD, YYYY"),
         adminEmail: "info@diboruwa.com",
-      })
-    );
-    await sendEmail(
-      "ibrahim.saliman.zainab@gmail.com",
-      "Payment Confirmation",
-      AdminQuotePaymentConfirmation({
+      },
+    });
+
+    // After sending the email to the user, send the email to the admin
+    await sendEmail({
+      to: "ibrahim.saliman.zainab@gmail.com",
+      subject: `Payment Confirmation`,
+      template: "adminQuotePayment",
+      replacements: {
         firstName: request.user.firstName,
         serviceName: request.type,
         paymentAmount: request.total,
         paymentDate: moment().format("MMMM DD, YYYY"),
         userEmail: "info@diboruwa.com",
-      })
-    );
-    await sendEmail(
-      request.courier.email,
-      "Payment Confirmation",
-      CourierQuoteRequestNotification({
+      },
+    });
+
+    // Courier email
+    await sendEmail({
+      to:  request.courier.email,
+      subject: `New Moving Assignment`,
+      template: "courierQuotePayment",
+      replacements: {
         courier: request.courier.businessName,
         fullName: request.user.firstName,
         total: request.deliveryFee,
@@ -129,9 +178,41 @@ export async function PUT(
         serviceType: request.type,
         description: quoteText,
         timestamp: moment().format("MMMM DD, YYYY"),
+      },
+    });
 
-      })
-    );
+
+    //  // First, send an email to the user
+    //  await sendEmail({
+    //   to: user?.email,
+    //   subject: "Your Moving Request",
+    //   template: "userMoveRequest",
+    //   replacements: {
+    //     firstName: user.firstName,
+    //     serviceType: data.type,
+    //     description: quoteText,
+    //     timestamp: timestamp,
+    //     turnaroundTime: turnaroundTime,
+    //     adminContact: "info@diboruwa.com",
+    //   },
+    // });
+
+    // // After sending the email to the user, send the email to the admin
+    // await sendEmail({
+    //   to: "ibrahim.saliman.zainab@gmail.com",
+    //   subject: `New Moving Request from ${user.firstName} ${user.lastName}`,
+    //   template: "adminMovingRequest",
+    //   replacements: {
+    //     customerName: `${user.firstName} ${user.lastName}`,
+    //     customerEmail: user.email,
+    //     customerPhone: user.phone,
+    //     itemsForMoving: quoteText,
+    //     currentAddress: data.address.from,
+    //     destinationAddress: data.address.to,
+    //     preferredDate: moment(data.address.date).format("MMMM D, YYYY"),
+    //     companyName: "Diboruwa",
+    //   },
+    // });
 
     return NextResponse.json(
       { message: "Request status updated successfully", success: true },
@@ -141,6 +222,8 @@ export async function PUT(
     console.error(err);
     return NextResponse.json({ error: "An error occurred" }, { status: 500 });
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }

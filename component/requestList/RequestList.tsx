@@ -1,14 +1,16 @@
 "use client";
 import React, { useEffect } from "react";
 import styled from "styled-components";
+import { MdArrowForward } from "react-icons/md";
 import useQuote, { Quote } from "@/hooks/useQuote";
 import { EyeOpenIcon } from "@radix-ui/react-icons";
 import { useRouter } from "next/navigation";
 import { EmptyServices } from "@/containers/dasboard(client)/client.tyles";
 import { nanoid } from "nanoid";
 import useOrder from "@/hooks/useOrder";
-import PaymentButton from "../paymentButton/PayButton";
+import PaymentButton from "../paymentButton/orderPaymentButton";
 import BackButton from "../ui/BackButton/BackButton";
+import LoaderComponent from "@/app/loading";
 
 // Styled Components
 const RequestHistoryContainer = styled.div`
@@ -70,7 +72,7 @@ const ColumnData = styled.div`
 
 // Request History Component
 const RequestList: React.FC = () => {
-  const { quotes, getQuotes, getQuoteById } = useQuote(); // Use the useQuote hook
+  const { quotes, getQuotes, getQuoteById, loading } = useQuote(); // Use the useQuote hook
   const { openModal, handleRequestPayment } = useOrder();
 
   const router = useRouter();
@@ -85,17 +87,30 @@ const RequestList: React.FC = () => {
 
   const referenceId = nanoid(8);
 
-  const onSuccess = (id: string) => {
-    handleRequestPayment(referenceId, id);
+  // const onSuccess = (id: string) => {
+  //   handleRequestPayment(referenceId, id);
 
-    setTimeout(() => {
-      getQuotes();
-    }, 1500);
+  //   setTimeout(() => {
+  //     getQuotes();
+  //   }, 1500);
+  // };
+
+  const onSuccess = async (id: string) => {
+    await handleRequestPayment(referenceId, id);
+  
+    // Immediately refresh the quotes after the payment
+    await getQuotes();
   };
+  
 
   const onClose = () => {
     console.log("closed");
   };
+
+ // Show loader while data is loading
+ if (loading) {
+  return <LoaderComponent />; 
+}
 
   return (
     <RequestHistoryContainer>
@@ -133,16 +148,18 @@ const RequestList: React.FC = () => {
                 </ColumnData>
                 <ColumnData>
                   {!quote.isPaid && quote.total && (
-                    <div className="btn">
+                    <div className="btn" style={{cursor: "pointer"}} >
                        <PaymentButton
                       totalPrice={quote.total}
                       openModal={openModal}
-                      buttonText="Pay Now"
+                      buttonText="Pay now"
                       color="primary"
                       onSuccess={() => onSuccess(quote._id)}
                       onClose={onClose}
                       referenceId={referenceId}
+                      customStyle={{ backgroundColor: 'transparent', color: "green", fontSize: "14px" }} 
                     />
+                    <MdArrowForward style={{ marginBottom: "-4px", color: "green" }} />
                     </div>
                    
                   )}
@@ -152,9 +169,9 @@ const RequestList: React.FC = () => {
           </RequestListing>
         ) : (
           <EmptyServices>
-            <div className="image"></div>
+            {/* <div className="image"></div> */}
             <h3>Oh No!</h3>
-            <p>You have no services yet.</p>
+            <p>You have no request yet.</p>
           </EmptyServices>
         )}
       </RequestListingContainer>

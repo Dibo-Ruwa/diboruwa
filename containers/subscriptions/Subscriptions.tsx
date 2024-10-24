@@ -2,7 +2,11 @@
 
 import NotificationModal from "@/component/NotificationModal";
 import PaymentButton from "@/component/paymentButton/PayButton";
-import { planDetails } from "@/constants";
+import { 
+  // planDetailsTest, 
+  // planDetailsLive
+  planDetails,
+ } from "@/constants";
 import useAuth from "@/hooks/useAuth";
 import useOrder from "@/hooks/useOrder";
 import { CheckIcon } from "@radix-ui/react-icons";
@@ -12,6 +16,7 @@ import { useState } from "react";
 import { CheckmarkIcon } from "react-hot-toast";
 import { FaCheck } from "react-icons/fa";
 import styled from "styled-components";
+import LoaderComponent from "@/app/loading";
 
 const Container = styled.div`
   padding: 15vh 8% 5%;
@@ -215,6 +220,16 @@ const Subscriptions = () => {
   const [activeSubscription, setActiveSubscription] = useState(
     tabName ? tabName : subscriptions[0]
   );
+  
+
+   // If live environment
+    // const isLiveEnvironment =
+    // typeof window !== "undefined" &&
+    // window.location.hostname === "www.diboruwa.com";
+
+    // const planDetails = isLiveEnvironment ? planDetailsLive:  planDetailsTest;
+
+// console.log("PLANS", planDetails)
 
   const handleSubscriptionChange = (subscription: string) => {
     setActiveSubscription(subscription);
@@ -237,6 +252,12 @@ const Subscriptions = () => {
   const onClose = () => {
     console.log("closed");
   };
+
+   // Show loader while data is loading
+   if (isSubmitting) {
+    return <LoaderComponent />; // Show the loader component while loading
+  }
+  
   return (
     <Container>
       <Heading>
@@ -294,6 +315,7 @@ const Subscriptions = () => {
               onSuccess={() => onSuccess(plan)}
               onClose={onClose}
               referenceId={referenceId}
+              subscriptionType={activeSubscription} 
             />
           </PlanCard>
         ))}

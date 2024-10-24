@@ -42,7 +42,7 @@ const Navbar = () => {
   const { cartItems, getCart, getSubscriptions, subscriptions } =
     useCartStore();
 
-  const { totalQuantities } = useCart();
+  const { totalQuantities, cartData } = useCart();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -88,6 +88,7 @@ const Navbar = () => {
       <MenuList className="menu">
         {routes.map((link, index) => {
           return (
+            
             <li key={index}>
               {link.subroutes ? (
                 <>
@@ -106,6 +107,7 @@ const Navbar = () => {
             <Link className="link" href="/signin">
               Sign In
             </Link>
+            
           </li>
         )}
         {!session && (
@@ -118,8 +120,11 @@ const Navbar = () => {
       </MenuList>
       {session && (
         <div className="cart">
-          {totalQuantities >= 1 ? (
+          {cartData?.length > 0 ? (
+            // <div className="badge">{cartData?.length}</div>
             <div className="badge">{totalQuantities}</div>
+
+
           ) : (
             <></>
           )}

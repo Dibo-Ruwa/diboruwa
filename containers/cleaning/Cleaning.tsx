@@ -16,6 +16,7 @@ import {
   CTAButton,
   CTAButtonWrapper,
   CTAIcon,
+  QuoteButton,
 } from "./Cleaning.styles";
 import Button from "@/component/ui/button/Button";
 import Image from "next/image";
@@ -36,6 +37,7 @@ import useQuote from "@/hooks/useQuote";
 import NotificationModal from "@/component/NotificationModal";
 import Moving from "@/component/movingRequestCard/Moving";
 import Link from "next/link";
+import Loader from "@/component/Loader";
 
 const Cleaning = () => {
   const { addSubscription, subscriptions, modal, closeModal } = useCartStore();
@@ -64,17 +66,19 @@ const Cleaning = () => {
     // Add more laundry items as needed
   ];
 
-  const ChoosePlan = (plan: string) => {
-    const data = {
-      type: "cleaning",
-      plan,
-      total: 5000,
-    };
+  // const ChoosePlan = (plan: string) => {
+  //   const data = {
+  //     type: "cleaning",
+  //     plan,
+  //     total: 5000,
+  //   };
 
-    addSubscription(data);
-  };
+  //   addSubscription(data);
+  // };
 
-  const { handleQuote, showModal, modalErrorType, modalMessage,  } =
+
+
+  const { handleQuote, showModal, modalErrorType, modalMessage, loading  } =
     useQuote();
 
   const { formData, handleChange, resetForm, errors } = useForm(
@@ -93,6 +97,39 @@ const Cleaning = () => {
     };
     handleQuote(data);
   };
+
+  const ChoosePlan = (plan: string) => {
+    const selectedPlan = subscriptionPlans.find((p) => p.title === plan);
+    if (!selectedPlan) return;
+  
+    const data = {
+      type: "cleaning",
+      quote: selectedPlan?.predefinedData,
+    };
+    // console.log("DATA=====", data)
+    handleQuote(data);
+  };
+
+  const handleGetQuote = async (plan: string) => {
+    const selectedPlan = subscriptionPlans.find((p) => p.title === plan);
+    if (!selectedPlan) return;
+    
+    if (selectedPlan?.predefinedData?.length <= 0) {
+      setNotification("Please add item amounts before getting a quote.");
+    } else {
+      setNotification(null);
+      try {
+        const data = {
+          type: "cleaning",
+          quote: selectedPlan?.predefinedData,
+        };
+        handleQuote(data);
+      } catch (error) {
+        console.log(error);
+      }
+    }
+  };
+
 
   return (
     <Container>
@@ -186,9 +223,10 @@ const Cleaning = () => {
         </div>
       </WYGSection>
 
+
       <SubscriptionSection id="cleaning">
-        <h2>Don&apos;t want to subscribe yet? We&apos;ve  got you covered </h2>
-        <p>Try out our cleaning service before you subscribe. Get a cleaning quote?</p>
+        <h2>Don&apos;t want to subscribe yet? We&apos;ve  got you covered. </h2>
+        <p>Try out our cleaning service before you subscribe. Get a cleaning quote today.</p>
         <SubscriptionList>
           {subscriptionPlans.map((plan, index) => (
             <div className="card" key={index}>
@@ -204,12 +242,12 @@ const Cleaning = () => {
                       </li>
                     ))}
                 </ul>
-                <Button
+                {/* <Button
                   size="medium"
                   color="primary"
                   onClick={() => {
                     if (session) {
-                      ChoosePlan(plan.title);
+                      handleGetQuote(plan?.title);
                     } else {
                       router.push("signin");
                       toast("please sign in to add item to cart");
@@ -217,7 +255,19 @@ const Cleaning = () => {
                   }}
                 >
                   <span>Get a quote</span>
-                </Button>
+                </Button> */}
+                <QuoteButton
+                  onClick={() => {
+                    if (session) {
+                      handleGetQuote(plan?.title);
+                    } else {
+                      router.push("signin");
+                      toast("please sign in to add item to cart");
+                    }
+                  }}
+                >
+                {loading ? <Loader /> : " Get a Quote"}
+                </QuoteButton>
               </SubscriptionCard>
             </div>
           ))}
@@ -237,7 +287,14 @@ const Cleaning = () => {
         message={modal.message}
         onClose={closeModal}
       />
-     
+
+      {showModal && (
+        <NotificationModal
+          message={modalMessage}
+          errorType={modalErrorType}
+          onClose={closeModal}
+        />
+      )}
     </Container>
   );
 };

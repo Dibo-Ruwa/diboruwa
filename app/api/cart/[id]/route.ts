@@ -79,7 +79,9 @@ export async function PUT(
   } catch (err) {
     return NextResponse.json({ error: "An error occurred" }, { status: 500 });
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }
 
@@ -138,6 +140,8 @@ export async function DELETE(
   } catch (err) {
    return NextResponse.json({ error: "An error occurred" }, { status: 500 });
   } finally {
-    await closeDB();
+    // await closeDB();
+    console.log("Final")
+
   }
 }
