@@ -25,7 +25,7 @@ export const routes: Route[] = [
     subroutes: [
       { name: "Laundry", path: "/laundry", icon: assets.soap },
       { name: "Food", path: "/food", icon: assets.food },
-      { name: "Cleaning", path: "cleaning", icon: assets.cleaningImg },
+      { name: "Cleaning", path: "/cleaning", icon: assets.cleaningImg },
       { name: "Moving", path: "/moving", icon: assets.scooter },
     ],
   },
@@ -176,15 +176,17 @@ export const sublinks = [
     ],
   },
   {
-    title: "Services",
+    title: "DiboVerse",
     links: [
-      { name: "Food", path: "/food" },
-      { name: "Laundry", path: "/laundry" },
-      { name: "Cleaning", path: "/cleaning" },
+      { name: "Dibo Food", path: "/food" },
+      { name: "Dibo Fresh", path: "/laundry" },
+      { name: "Dibo Clean", path: "/cleaning" },
+      { name: "Dibo Move", path: "/moving" },
+
     ],
   },
   {
-    title: "Other",
+    title: "Learn More",
     links: [
       // { name: "Blog", path: "/comingsoon" },
       // { name: "Contact Us", path: "/comingsoon" },
@@ -509,136 +511,6 @@ export interface PlanDetails {
 }
 
 // Live Env
-// export const planDetails: PlanDetails = {
-//   Food: [
-//     {
-//       title: "Regular",
-//       features: [
-//         "2 meal per week",
-//         "Standard plate",
-//         "Delivered once a week",
-//         "Ideal for weekend treats",
-//       ],
-//       total: 18600,
-//       planCode: "PLN_m04fkdsulh9m98p",
-//     },
-//     {
-//       title: "Enterprise",
-//       features: [
-//         "5 meal per week",
-//         "Standard plate + extra",
-//         "Weekdays Delivery",
-//         "Delivered 5 times a week",
-//         "Perfect for workweek meals",
-//       ],
-//       total: 43900,
-//       planCode: "PLN_xxcu87dxaxhmuii",
-//     },
-//     {
-//       title: "Gold",
-//       features: [
-//         "7 meal per week",
-//         "Standard plate + extra",
-//         "Daily Delivery",
-//         "Delivered 7 times a week",
-//         "Perfect for everyday meals",
-//       ],
-//       total: 86400,
-//       planCode: "PLN_wgi2tzagnxmwdex",
-//     },
-//   ],
-//   Laundry: [
-//     {
-//       title: "Lite Laundry",
-//       features: [
-//         // "Diboruwa Laundry Bag",
-//         "20 clothing materials",
-//         "Gentle washing for delicate fabrics",
-//         "Stain treatment",
-//         "Picked up once a month",
-//         "Ideal for individual",
-//       ],
-//       total: 7200,
-//       planCode: "PLN_1tjtak4lpxerj9s", // live
-//     },
-//     {
-//       title: "Regular Laundry",
-//       features: [
-//         "Diboruwa Laundry Bag",
-//         "45 clothing materials",
-//         "Gentle washing for delicate fabrics",
-//         "Stain treatment",
-//         "Picked up and delivery twice a month",
-//         "Ideal for family of two",
-//       ],
-//       total: 13900,
-//       planCode: "PLN_jxsf2x0hib76n0h",
-//     },
-//     {
-//       title: "Family",
-//       features: [
-//         "Diboruwa Laundry Bag",
-//         "100 clothing materials",
-//         "Gentle washing for delicate fabrics",
-//         "Stain treatment",
-//         "Quick-dry service",
-//         "Emergencies",
-//         "Picked up and delivery 4 times a month",
-//         "Ideal for family of four",
-//       ],
-//       total: 29900,
-//       planCode: "PLN_bs7pwn74ts3jyw7",
-//     },
-//   ],
-//   Cleaning: [
-//     {
-//       title: "Standard",
-//       features: [
-//         "1 Bedroom",
-//         "1 Living Rooms/ Dining Areas",
-//         "Bathroom sanitization",
-//         "Kitchen cleanup",
-//         "Vacuuming and mopping",
-//         "Dusting of all surfaces",
-//         "Once a week",
-//       ],
-//       total: 24900,
-//       planCode: "PLN_qsaj4llu3hfx9g9",
-//     },
-//     {
-//       title: "Premium",
-//       features: [
-//         "2 Bedrooms",
-//         "1 Living Rooms/ Dining Areas",
-//         "2 Bathroom sanitization",
-//         "Kitchen cleanup",
-//         "Vacuuming and mopping",
-//         "Dusting of all surfaces",
-//         "Once a week",
-//       ],
-
-//       total: 36900,
-//       planCode: "PLN_ainph5gw4x9lbyg",
-//     },
-//     {
-//       title: "Deep",
-//       features: [
-//         "3 Bedrooms",
-//         "1 Living Rooms/ Dining Areas",
-//         "2 Bathroom sanitization",
-//         "2 Kitchen cleanup",
-//         "Vacuuming and mopping",
-//         "Dusting of all surfaces",
-//         "Once a week",
-//       ],
-
-//       total: 45900,
-//       planCode: "PLN_qww4p0570axlg3p",
-//     },
-//   ],
-// }
-
-// test
 export const planDetails: PlanDetails = {
   Food: [
     {
@@ -650,7 +522,7 @@ export const planDetails: PlanDetails = {
         "Ideal for weekend treats",
       ],
       total: 18600,
-      planCode: "PLN_w988l6ia7g7dfq6"
+      planCode: "PLN_m04fkdsulh9m98p",
     },
     {
       title: "Enterprise",
@@ -662,7 +534,7 @@ export const planDetails: PlanDetails = {
         "Perfect for workweek meals",
       ],
       total: 43900,
-      planCode: "PLN_pz6i6zhbcwvfdk7"
+      planCode: "PLN_xxcu87dxaxhmuii",
     },
     {
       title: "Gold",
@@ -674,8 +546,7 @@ export const planDetails: PlanDetails = {
         "Perfect for everyday meals",
       ],
       total: 86400,
-      // planCode: "PLN_f5nb851w9xpbtto",
-      planCode: "PLN_f5nb851w9xpbtto" 
+      planCode: "PLN_wgi2tzagnxmwdex",
     },
   ],
   Laundry: [
@@ -690,8 +561,7 @@ export const planDetails: PlanDetails = {
         "Ideal for individual",
       ],
       total: 7200,
-      planCode: "PLN_jjx1iqwxol2hch4a"
-
+      planCode: "PLN_1tjtak4lpxerj9s", // live
     },
     {
       title: "Regular Laundry",
@@ -704,8 +574,7 @@ export const planDetails: PlanDetails = {
         "Ideal for family of two",
       ],
       total: 13900,
-      planCode: "PLN_jd0nwcnhvifs0no"
-
+      planCode: "PLN_jxsf2x0hib76n0h",
     },
     {
       title: "Family",
@@ -720,7 +589,7 @@ export const planDetails: PlanDetails = {
         "Ideal for family of four",
       ],
       total: 29900,
-      planCode: "PLN_d3km1qswvj8nbot"
+      planCode: "PLN_bs7pwn74ts3jyw7",
     },
   ],
   Cleaning: [
@@ -736,8 +605,7 @@ export const planDetails: PlanDetails = {
         "Once a week",
       ],
       total: 24900,
-      planCode: "PLN_fw9vc36viohwk6l"
-
+      planCode: "PLN_qsaj4llu3hfx9g9",
     },
     {
       title: "Premium",
@@ -752,8 +620,7 @@ export const planDetails: PlanDetails = {
       ],
 
       total: 36900,
-      // planCode: "PLN_b361yykypop2gfz",
-      planCode: "PLN_b361yykypop2gfz"
+      planCode: "PLN_ainph5gw4x9lbyg",
     },
     {
       title: "Deep",
@@ -768,10 +635,145 @@ export const planDetails: PlanDetails = {
       ],
 
       total: 45900,
-      planCode: "PLN_jsbrun8t72zsbiu",
+      planCode: "PLN_qww4p0570axlg3p",
     },
   ],
 }
+
+// test
+// export const planDetails: PlanDetails = {
+//   Food: [
+//     {
+//       title: "Regular",
+//       features: [
+//         "2 meal per week",
+//         "Standard plate",
+//         "Delivered once a week",
+//         "Ideal for weekend treats",
+//       ],
+//       total: 18600,
+//       planCode: "PLN_w988l6ia7g7dfq6"
+//     },
+//     {
+//       title: "Enterprise",
+//       features: [
+//         "5 meal per week",
+//         "Standard plate + extra",
+//         "Weekdays Delivery",
+//         "Delivered 5 times a week",
+//         "Perfect for workweek meals",
+//       ],
+//       total: 43900,
+//       planCode: "PLN_pz6i6zhbcwvfdk7"
+//     },
+//     {
+//       title: "Gold",
+//       features: [
+//         "7 meal per week",
+//         "Standard plate + extra",
+//         "Daily Delivery",
+//         "Delivered 7 times a week",
+//         "Perfect for everyday meals",
+//       ],
+//       total: 86400,
+//       // planCode: "PLN_f5nb851w9xpbtto",
+//       planCode: "PLN_f5nb851w9xpbtto" 
+//     },
+//   ],
+//   Laundry: [
+//     {
+//       title: "Lite Laundry",
+//       features: [
+//         // "Diboruwa Laundry Bag",
+//         "20 clothing materials",
+//         "Gentle washing for delicate fabrics",
+//         "Stain treatment",
+//         "Picked up once a month",
+//         "Ideal for individual",
+//       ],
+//       total: 7200,
+//       planCode: "PLN_jjx1iqwxol2hch4a"
+
+//     },
+//     {
+//       title: "Regular Laundry",
+//       features: [
+//         "Diboruwa Laundry Bag",
+//         "45 clothing materials",
+//         "Gentle washing for delicate fabrics",
+//         "Stain treatment",
+//         "Picked up and delivery twice a month",
+//         "Ideal for family of two",
+//       ],
+//       total: 13900,
+//       planCode: "PLN_jd0nwcnhvifs0no"
+
+//     },
+//     {
+//       title: "Family",
+//       features: [
+//         "Diboruwa Laundry Bag",
+//         "100 clothing materials",
+//         "Gentle washing for delicate fabrics",
+//         "Stain treatment",
+//         "Quick-dry service",
+//         "Emergencies",
+//         "Picked up and delivery 4 times a month",
+//         "Ideal for family of four",
+//       ],
+//       total: 29900,
+//       planCode: "PLN_d3km1qswvj8nbot"
+//     },
+//   ],
+//   Cleaning: [
+//     {
+//       title: "Standard",
+//       features: [
+//         "1 Bedroom",
+//         "1 Living Rooms/ Dining Areas",
+//         "Bathroom sanitization",
+//         "Kitchen cleanup",
+//         "Vacuuming and mopping",
+//         "Dusting of all surfaces",
+//         "Once a week",
+//       ],
+//       total: 24900,
+//       planCode: "PLN_fw9vc36viohwk6l"
+
+//     },
+//     {
+//       title: "Premium",
+//       features: [
+//         "2 Bedrooms",
+//         "1 Living Rooms/ Dining Areas",
+//         "2 Bathroom sanitization",
+//         "Kitchen cleanup",
+//         "Vacuuming and mopping",
+//         "Dusting of all surfaces",
+//         "Once a week",
+//       ],
+
+//       total: 36900,
+//       // planCode: "PLN_b361yykypop2gfz",
+//       planCode: "PLN_b361yykypop2gfz"
+//     },
+//     {
+//       title: "Deep",
+//       features: [
+//         "3 Bedrooms",
+//         "1 Living Rooms/ Dining Areas",
+//         "2 Bathroom sanitization",
+//         "2 Kitchen cleanup",
+//         "Vacuuming and mopping",
+//         "Dusting of all surfaces",
+//         "Once a week",
+//       ],
+
+//       total: 45900,
+//       planCode: "PLN_jsbrun8t72zsbiu",
+//     },
+//   ],
+// }
 
 export const teamMembers = [
   // {
