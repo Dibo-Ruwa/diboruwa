@@ -25,7 +25,7 @@ export const routes: Route[] = [
     subroutes: [
       { name: "Laundry", path: "/laundry", icon: assets.soap },
       { name: "Food", path: "/food", icon: assets.food },
-      { name: "Cleaning", path: "cleaning", icon: assets.cleaningImg },
+      { name: "Cleaning", path: "/cleaning", icon: assets.cleaningImg },
       { name: "Moving", path: "/moving", icon: assets.scooter },
     ],
   },
@@ -176,15 +176,17 @@ export const sublinks = [
     ],
   },
   {
-    title: "Services",
+    title: "DiboVerse",
     links: [
-      { name: "Food", path: "/food" },
-      { name: "Laundry", path: "/laundry" },
-      { name: "Cleaning", path: "/cleaning" },
+      { name: "Dibo Food", path: "/food" },
+      { name: "Dibo Fresh", path: "/laundry" },
+      { name: "Dibo Clean", path: "/cleaning" },
+      { name: "Dibo Move", path: "/moving" },
+
     ],
   },
   {
-    title: "Other",
+    title: "Learn More",
     links: [
       // { name: "Blog", path: "/comingsoon" },
       // { name: "Contact Us", path: "/comingsoon" },
