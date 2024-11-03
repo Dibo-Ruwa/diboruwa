@@ -49,6 +49,8 @@ const Title = styled.h3`
   font-weight: 600;
   margin-bottom: 16px;
   color: var(--primary);
+   text-transform: uppercase;
+  
 `;
 
 const SublinkList = styled.ul`

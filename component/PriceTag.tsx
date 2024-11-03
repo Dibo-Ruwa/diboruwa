@@ -42,13 +42,21 @@ const ContentContainer = styled.div`
 // `;
 
 const PriceTag = styled.h3`
-  font-size: 2rem;
+  font-size: 1.5rem;
   font-weight: bold;
   margin-bottom: 0.5rem;
   color: var(--color4);
 
-  @media screen and (max-width: 768px) {
-    font-size: 1.6rem;
+  @media screen and (max-width: 1200px) {
+    font-size: 1.3rem;
+  }
+
+   @media screen and (max-width: 1100px) {
+    font-size: 1rem;
+  }
+
+   @media screen and (max-width: 768px) {
+    font-size: 1.5rem;
   }
 `;
 
@@ -57,6 +65,14 @@ const OriginalPrice = styled.span`
   color: var(--color2);
   text-decoration: line-through;
   margin-right: 1rem;
+
+   @media screen and (max-width: 1200px) {
+    font-size: 1.2rem;
+  }
+
+   @media screen and (max-width: 1100px) {
+    font-size: 0.8rem;
+  }
 
   @media screen and (max-width: 768px) {
     font-size: 1.2rem;
