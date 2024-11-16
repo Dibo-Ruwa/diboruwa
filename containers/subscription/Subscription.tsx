@@ -3,8 +3,8 @@ import React, { useEffect, useState } from "react";
 import styled from "styled-components";
 
 import Loader from "@/component/ui/loader/Loader";
-import { BackBtn } from "../profile/profile.styles";
-import BackButton from "@/component/ui/BackButton/BackButton";
+// import { BackBtn } from "../profile/profile.styles";
+import {BackButton} from "@/component/ui/BackButton/BackButton";
 import useCartStore from "@/store/useCart.store";
 import axios from "axios";
 import { Subscription } from "@/utils/types/types";
@@ -48,9 +48,9 @@ const SingleSubscriptionPage = ({ id }: { id: any }) => {
 
   return (
     <SubscriptionContainer>
-      <BackBtn>
+      {/* <BackBtn> */}
         <BackButton />
-      </BackBtn>
+      {/* </BackBtn> */}
       <SubscriptionTitle>Subscription Details</SubscriptionTitle>
 
       {subscription && (

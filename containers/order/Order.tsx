@@ -4,8 +4,8 @@ import styled from "styled-components";
 import { Order } from "@/utils/types/types";
 import useOrder from "@/hooks/useOrder";
 import Loader from "@/component/ui/loader/Loader";
-import { BackBtn } from "../profile/profile.styles";
-import BackButton from "@/component/ui/BackButton/BackButton";
+// import { BackBtn } from "../profile/profile.styles";
+import {BackButton} from "@/component/ui/BackButton/BackButton";
 import moment from "moment";
 
 // Styled Components
@@ -48,9 +48,9 @@ const SingleOrderPage = ({ id }: { id: any }) => {
 
   return (
     <OrderContainer>
-      <BackBtn>
+      {/* <BackBtn> */}
         <BackButton />
-      </BackBtn>
+      {/* </BackBtn> */}
       <OrderTitle>Order Details</OrderTitle>
 
       {order && (

@@ -1,6 +1,8 @@
+// app/(auth)/reset-password/[token]/page.tsx
+
 import ResetPassword from "@/containers/resetPassword/ResetPassword";
 
-const page = ({
+const Page = ({
   params,
   searchParams,
 }: {
@@ -9,9 +11,10 @@ const page = ({
 }) => {
   return (
     <div>
-      <ResetPassword token={searchParams.token} />
+      {/* Pass the token from params */}
+      <ResetPassword token={params.token} />
     </div>
   );
 };
 
-export default page;
+export default Page;
