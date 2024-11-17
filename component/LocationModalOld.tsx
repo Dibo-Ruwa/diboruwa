@@ -142,7 +142,11 @@ console.log(url)
         <ModalWrapper>
           <ModalContent>
             <Header>
-              <FaMapMarkerAlt size={70} style={{ marginBottom: "20px" }} color="green" />
+              <FaMapMarkerAlt size={70} style={{ 
+                marginBottom: "40px",
+                margin: 'auto',
+
+               }} color="green" />
               <h2>Set your Delivery location</h2>
               <p>Hello! DiboRuwa currently provides services in key cities across Nigeria.</p>
               <small className="small">
