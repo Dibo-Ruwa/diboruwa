@@ -10,7 +10,6 @@ export const metadata: Metadata = {
 };
 
 export default async function Page({ searchParams }: Props) {
-  // Use Promise.resolve to properly handle searchParams
   const token = await Promise.resolve(searchParams.token);
 
   if (!token || Array.isArray(token)) {
