@@ -1,22 +1,25 @@
+import { Metadata } from 'next';
 import ResetPassword from "@/containers/resetPassword/ResetPassword";
 
-interface PageProps {
-  params: { token: string };
+type Props = {
   searchParams: { [key: string]: string | string[] | undefined };
 }
 
-const Page = ({ params, searchParams }: PageProps) => {
+export const metadata: Metadata = {
+  title: 'Reset Password',
+};
 
-    if (!params.token) {
-      return <div>Error: Token is missing!</div>;
-    }
+export default async function Page({ searchParams }: Props) {
+  // Use Promise.resolve to properly handle searchParams
+  const token = await Promise.resolve(searchParams.token);
+
+  if (!token || Array.isArray(token)) {
+    return <div>Error: Invalid token!</div>;
+  }
 
   return (
     <div>
-      {/* Pass the token from params */}
-      <ResetPassword token={params.token} />
+      <ResetPassword token={token} />
     </div>
   );
-};
-
-export default Page;
+}

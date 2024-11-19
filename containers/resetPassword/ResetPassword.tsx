@@ -76,7 +76,11 @@ export const Button = styled.input`
   }
 `;
 
-const ResetPassword = ({ token }: { token: string | string[] | undefined }) => {
+interface ResetPasswordProps {
+  token: string;
+}
+
+const ResetPassword = ({ token }: ResetPasswordProps) => {
   const { resetPassword, showModal, modalErrorType, modalMessage, closeModal } =
     useAuth();
   const [email, setEmail] = useState("");

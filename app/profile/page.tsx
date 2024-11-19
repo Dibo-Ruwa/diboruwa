@@ -1,18 +1,15 @@
 import Profile from "@/containers/profile/Profile";
 import "../../containers/profile/profile.css";
-import styled from "styled-components";
+import { Metadata } from 'next'
 
-const ProfilePage = styled.div`
-  background: var(--Background-color, #f8f8f8);
-`;
+export const metadata: Metadata = {
+  title: 'Profile',
+}
 
-
-const page = () => {
+export default function Page() {
   return (
-    <ProfilePage>
-        <Profile />
-    </ProfilePage>
+    <div style={{ background: 'var(--Background-color, #f8f8f8)' }}>
+      <Profile />
+    </div>
   );
-};
-
-export default page;
+}
