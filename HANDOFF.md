@@ -1,0 +1,198 @@
+# Diboruwa Drone - Development Handoff
+
+Last updated: 2026-11-28
+
+## Project Status
+
+**Overall stage:** Marketing, early-access, and careers MVP with privacy and terms pages.
+
+The repository currently contains a working Next.js site for Diboruwa Drone Delivery with public marketing, careers, privacy, and terms routes. Contact, early-access, and job-application submissions are stored in MongoDB, with notification emails sent through ZeptoMail.
+
+This repository is the company’s marketing and intake site, not a logistics dispatch or flight-operations platform. It communicates the delivery business, collects inquiries and applications, and stores submissions.
+
+## Current Progress
+
+### Completed
+
+- Next.js 15 App Router application with React 18 and strict TypeScript.
+- Responsive site shell with header, footer, skip link, and Poppins typography.
+- Home/overview page:
+  - Drone-delivery positioning
+  - Hero image and optional motion-controlled video
+  - Delivery partner/audience cards
+  - Delivery need categories
+  - Early-access calls to action
+- Public routes:
+  - `/`
+  - `/who-we-serve`
+  - `/about`
+  - `/contact`
+  - `/early-access`
+- Careers and application routes:
+  - `/careers`
+  - `/careers/[slug]`
+  - `/careers/[slug]/apply`
+- Legal routes:
+  - `/privacy`
+  - `/terms`
+- Shared lead form supporting:
+  - Contact submissions
+  - Waitlist submissions
+  - Client-side feedback
+  - Required-field behavior and length limits
+- Lead API route at `POST /api/leads`.
+- Server-side request validation for form type, required fields, email format, organization type, and field lengths.
+- Careers listings, job-detail pages, and job applications with server-side validation.
+- Career application form collects country/state and a resume URL; it does not upload or store the resume file. LinkedIn profile is optional.
+- MongoDB/Mongoose integration using `MONGO_URI` and optional `DB_NAME`.
+- Lead and career-application schemas with timestamps.
+- ZeptoMail email notifications for the admin and submitter/applicant after submissions.
+- Original `/privacy` and `/terms` pages cover the delivery and logistics business, including drone operations, as well as current forms and recruitment. The Privacy Policy is linked from the footer and submission forms.
+- Policies identify Diboruwa Home Services and the address provided for legal contact, and use Nigerian law for the Terms of Service.
+- Reference review: [Terra Industries' Privacy Notice](https://www.terraindustries.co/privacy-policy), [Zipline's Privacy Policy](https://www.zipline.com/privacy-policy), and [Zipline's Terms of Service](https://www.zipline.com/terms-of-service) informed the topics covered; the wording is original. A public general Terms page for Terra Industries was not located.
+- Local media/assets for logo, hero poster/video, and drone illustrations.
+- Reduced-motion handling for the hero video.
+- Production build configuration for standalone Next.js file tracing.
+
+### Partially Implemented
+
+- Submission notifications are implemented, but there is no CRM integration, lead dashboard, or admin/export workflow.
+- No fixed data-retention schedule or database storage region has been confirmed; the Privacy Policy does not claim a fixed period or specific region.
+- The privacy and terms copy needs review by a qualified Nigerian legal professional before public launch.
+- The README describes the project as a standalone foundation and points to `localhost:3001`, although the package scripts do not explicitly set port 3001.
+
+## Technology and Structure
+
+| Area | Implementation |
+| --- | --- |
+| Framework | Next.js 15.5.29 |
+| UI | React 18.2.0 |
+| Language | TypeScript 5.1 with strict mode |
+| Database | MongoDB with Mongoose 8 |
+| Email | ZeptoMail via SMTP |
+| Styling | Global CSS in `app/globals.css` |
+| Fonts | `@fontsource/poppins` |
+| Media | Public assets and Next.js Image/Video |
+
+Key locations:
+
+- `app/page.tsx` - Home page
+- `app/who-we-serve/page.tsx` - Target audiences
+- `app/about/page.tsx` - Project story and approach
+- `app/early-access/page.tsx` - Waitlist page
+- `app/contact/page.tsx` - Contact page
+- `app/careers/` - Careers, role details, and application pages
+- `app/privacy/page.tsx` - Privacy Policy
+- `app/terms/page.tsx` - Terms of Service
+- `components/legal-page.tsx` - Shared legal-page layout
+- `app/api/leads/route.ts` - Lead submission API
+- `app/api/careers/apply/route.ts` - Career application API
+- `components/lead-form.tsx` - Shared lead form
+- `components/career-application-form.tsx` - Career application form
+- `lib/mongodb.ts` - MongoDB connection/cache
+- `lib/email/` - ZeptoMail email transport and rendering
+- `lib/lead-types.ts` - Form types and organization types
+- `models/Lead.ts` - Mongoose lead model
+- `models/CareerApplication.ts` - Career application model
+- `public/` - Images and video assets
+
+## Data Flow
+
+### Contact and early access
+
+1. A visitor submits the contact or waitlist form.
+2. `LeadForm` sends the form data to `POST /api/leads`.
+3. The API validates the data and stores it in MongoDB collection `drone_delivery_leads`.
+4. ZeptoMail sends a notification to the configured team inbox and a confirmation to the submitter.
+
+### Careers
+
+1. An applicant submits the application form to `POST /api/careers/apply`.
+2. The API validates the selected role, country/state, contact details, experience, and HTTPS links.
+3. The application is stored in MongoDB collection `drone_career_applications`; only the resume URL is stored, not the file.
+4. ZeptoMail sends the application details to the hiring inbox and a confirmation to the applicant.
+
+MongoDB and ZeptoMail configuration are required for successful submissions and notifications. `.env.example` documents the required environment variables without credentials.
+
+## Verification Results
+
+Last checked: 2026-11-28
+
+- `yarn tsc --noEmit`: Passed after expanding the policies to cover delivery operations and updating link labels.
+- Local browser checks: `/privacy`, `/terms`, `/contact`, and `/careers/drone-pilot/apply` rendered. Privacy Policy links appeared in the footer and both checked forms.
+- `npm run build`: Previously could not complete because Next.js received `EPERM` while opening `.next/trace`. Not rerun during this feature while the development server was active.
+- `npm run lint`: Existing script uses `next lint`, which is deprecated and prompted for interactive ESLint setup. No project ESLint configuration was completed; lint validation remains pending.
+- Automated tests: No project test files or test script are present.
+- Repository: This directory is not currently a Git repository, so branch and worktree status could not be verified.
+
+## Known Gaps and Risks
+
+1. Add lead review/export/admin capabilities or integrate with a CRM.
+2. Verify MongoDB and ZeptoMail configuration in the production environment.
+3. Add automated validation tests for `POST /api/leads`.
+4. Add component/page tests for form and navigation behavior.
+5. Configure ESLint and replace the deprecated `next lint` script.
+6. Confirm the data-retention schedule and database/email processing locations.
+7. Decide whether the forms require anti-spam protection and rate limiting.
+8. Confirm the local and production ports.
+9. Obtain Nigerian legal review of the Privacy Policy and Terms of Service before public launch.
+10. Verify build while active development servers are stopped.
+11. Add production deployment configuration and environment documentation.
+
+## Image Assets
+
+The previously requested hero and supporting images have been added to `public/`, including:
+
+- `about-diboruwa-team.jpg` and `about-ground-delivery.jpg`
+- `who-we-serve-hero.jpg`
+- `contact-diboruwa.jpg` and `early-access-diboruwa.jpg`
+- `audience-healthcare.jpg`, `audience-humanitarian.jpg`, `audience-government.jpg`, and `audience-local-business.jpg`
+- `careers-team-hero.png`
+
+No further image request is currently pending.
+
+## Completion Roadmap
+
+### Phase 1 - Stable MVP
+
+- [ ] Stop the development server and confirm a clean production build.
+- [ ] Configure ESLint and pass lint.
+- [ ] Add API validation tests.
+- [x] Verify contact and waitlist submissions against MongoDB.
+- [x] Add delivery-focused Privacy Policy and Terms of Service, contact details, and links from forms/footer.
+- [ ] Obtain Nigerian legal review and confirm the data-retention schedule.
+
+### Phase 2 - Lead Operations
+
+- [ ] Choose lead follow-up system: dashboard, CRM, or email workflow.
+- [x] Add submission notifications.
+- [ ] Add duplicate/rate-limit protection.
+- [ ] Add lead status and export support.
+- [ ] Define data-retention and consent behavior.
+
+### Phase 3 - Product Expansion
+
+- [ ] Validate marketing imagery and service-area details as pilot routes are confirmed.
+- [ ] Add drone/platform capability and service-area information.
+- [ ] Add route feasibility/coverage discovery.
+- [ ] Add partnership and pilot-program workflows.
+- [ ] Add real delivery tracking or booking features only after operational scope is confirmed.
+
+### Phase 4 - Launch Readiness
+
+- [ ] Configure production environment variables.
+- [ ] Run end-to-end tests against production-like infrastructure.
+- [ ] Complete accessibility and mobile QA.
+- [ ] Complete SEO and analytics setup.
+- [ ] Document deployment and rollback procedures.
+
+## Handoff Usage
+
+Update this document when a feature or milestone is complete, rather than after every prompt:
+
+1. Move completed items from roadmap sections to **Completed**.
+2. Update verification results with command, date, and outcome.
+3. Record newly discovered blockers and risks.
+4. Replace assumptions with confirmed implementation details.
+5. Keep secrets out of this file and out of commits.
+6. Reference the files changed and the next highest-priority task.
