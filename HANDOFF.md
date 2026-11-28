@@ -124,10 +124,11 @@ Last checked: 2026-11-28
 - `yarn tsc --noEmit`: Passed after the security changes.
 - Local browser check: `/privacy` returned HTTP 200 with CSP and HSTS headers; browser reload had no console or page errors.
 - Honeypot probes to both submission APIs returned the expected HTTP 400 before persistence or email.
+- Security hardening commit `5cb27b0` was pushed to `Dibo-Ruwa/diboruwa` `main`; the previous `main` is preserved on `backup-before-drone-replacement-2026-11-28`. Vercel deployment status has not been verified.
 - `npm run build`: Not run during this feature because the Next.js development server was active; a previous attempt received `EPERM` while opening `.next/trace`.
 - `npm run lint`: Existing script uses `next lint`, which is deprecated and prompted for interactive ESLint setup. No project ESLint configuration was completed; lint validation remains pending.
 - Automated tests: No project test files or test script are present.
-- Repository: This directory is the `Dibo-Ruwa/drone` Git repository on `main`, tracking `origin/main`. The security-hardening changes listed above are currently uncommitted.
+- Repository: This local worktree originated from `Dibo-Ruwa/drone`; its `diboruwa` remote points to the Vercel-connected `Dibo-Ruwa/diboruwa`, and local `main` tracks `diboruwa/main`. `origin` still points to `Dibo-Ruwa/drone`.
 
 ## Known Gaps and Risks
 
