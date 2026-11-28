@@ -58,6 +58,7 @@ export default function CareerApplicationForm({
       salaryExpectation: String(formData.get("salaryExpectation") ?? ""),
       resumeLink: String(formData.get("resumeLink") ?? "").trim(),
       linkedinUrl: String(formData.get("linkedinUrl") ?? "").trim(),
+      companyWebsite: String(formData.get("companyWebsite") ?? ""),
     };
 
     try {
@@ -168,6 +169,16 @@ export default function CareerApplicationForm({
 
   return (
     <form className="lead-form career-application-form" onSubmit={handleSubmit}>
+      <div aria-hidden="true" className="form-trap">
+        <label htmlFor="career-company-website">Website</label>
+        <input
+          autoComplete="off"
+          id="career-company-website"
+          name="companyWebsite"
+          tabIndex={-1}
+          type="text"
+        />
+      </div>
       <div className="career-form-role">{roleTitle}</div>
       <div className="form-grid">
         <FormField id="career-applicant-name" label="Full name" required>

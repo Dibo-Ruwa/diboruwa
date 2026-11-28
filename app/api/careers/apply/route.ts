@@ -3,6 +3,7 @@ import { allCountries } from "country-region-data";
 import { connectToDatabase } from "@/lib/mongodb";
 import { getCareerRole } from "@/lib/career-roles";
 import { sendEmail, type LeadEmailTemplate } from "@/lib/email/send-email";
+import { consumeSubmissionQuota } from "@/lib/submission-rate-limit";
 import { CareerApplication } from "@/models/CareerApplication";
 
 export const runtime = "nodejs";
@@ -42,6 +43,16 @@ export async function POST(request: Request) {
   }
 
   const data = payload;
+  if (
+    typeof data.companyWebsite === "string" &&
+    data.companyWebsite.trim()
+  ) {
+    return NextResponse.json(
+      { error: "We couldn't accept this application." },
+      { status: 400 },
+    );
+  }
+
   const fieldErrors: Record<string, string> = {};
 
   function readText(
@@ -159,6 +170,16 @@ export async function POST(request: Request) {
   let application;
   try {
     await connectToDatabase();
+    const quota = await consumeSubmissionQuota(request, "career");
+    if (!quota.allowed) {
+      return NextResponse.json(
+        { error: "Too many submissions. Please wait before trying again." },
+        {
+          status: 429,
+          headers: { "Retry-After": String(quota.retryAfterSeconds) },
+        },
+      );
+    }
     application = await CareerApplication.create({
       roleSlug: role.slug,
       roleTitle: role.title,
@@ -177,7 +198,9 @@ export async function POST(request: Request) {
     });
   } catch (error) {
     const errorName = error instanceof Error ? error.name : "UnknownError";
-    console.error(`Career application could not be saved (${errorName}).`);
+    console.error(
+      `Career application could not be processed (${errorName}).`,
+    );
     return NextResponse.json(
       {
         error:

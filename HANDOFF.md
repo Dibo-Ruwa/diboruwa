@@ -47,6 +47,9 @@ This repository is the company’s marketing and intake site, not a logistics di
 - MongoDB/Mongoose integration using `MONGO_URI` and optional `DB_NAME`.
 - Lead and career-application schemas with timestamps.
 - ZeptoMail email notifications for the admin and submitter/applicant after submissions.
+- Submission abuse protection on both public APIs: hidden honeypot fields and a MongoDB-backed limit of five valid submissions per IP per route scope in each 15-minute window. IPs are HMAC-hashed; `RATE_LIMIT_SECRET` is optional and defaults to `MONGO_URI`.
+- Security response headers in `next.config.ts`, including CSP, HSTS, frame/content-type/referrer/permissions policies. Development CSP allows the directives needed for local Next.js tooling; production omits `unsafe-eval`.
+- Career email-template tracing for Vercel deployment.
 - Original `/privacy` and `/terms` pages cover the delivery and logistics business, including drone operations, as well as current forms and recruitment. The Privacy Policy is linked from the footer and submission forms.
 - Policies identify Diboruwa Home Services and the address provided for legal contact, and use Nigerian law for the Terms of Service.
 - Reference review: [Terra Industries' Privacy Notice](https://www.terraindustries.co/privacy-policy), [Zipline's Privacy Policy](https://www.zipline.com/privacy-policy), and [Zipline's Terms of Service](https://www.zipline.com/terms-of-service) informed the topics covered; the wording is original. A public general Terms page for Terra Industries was not located.
@@ -112,18 +115,19 @@ Key locations:
 3. The application is stored in MongoDB collection `drone_career_applications`; only the resume URL is stored, not the file.
 4. ZeptoMail sends the application details to the hiring inbox and a confirmation to the applicant.
 
-MongoDB and ZeptoMail configuration are required for successful submissions and notifications. `.env.example` documents the required environment variables without credentials.
+MongoDB and ZeptoMail configuration are required for successful submissions and notifications. `.env.example` documents the required environment variables without credentials. Vercel documents that it overwrites `x-forwarded-for` with the public client IP; the rate limiter depends on this trusted proxy behavior in production.
 
 ## Verification Results
 
 Last checked: 2026-11-28
 
-- `yarn tsc --noEmit`: Passed after expanding the policies to cover delivery operations and updating link labels.
-- Local browser checks: `/privacy`, `/terms`, `/contact`, and `/careers/drone-pilot/apply` rendered. Privacy Policy links appeared in the footer and both checked forms.
-- `npm run build`: Previously could not complete because Next.js received `EPERM` while opening `.next/trace`. Not rerun during this feature while the development server was active.
+- `yarn tsc --noEmit`: Passed after the security changes.
+- Local browser check: `/privacy` returned HTTP 200 with CSP and HSTS headers; browser reload had no console or page errors.
+- Honeypot probes to both submission APIs returned the expected HTTP 400 before persistence or email.
+- `npm run build`: Not run during this feature because the Next.js development server was active; a previous attempt received `EPERM` while opening `.next/trace`.
 - `npm run lint`: Existing script uses `next lint`, which is deprecated and prompted for interactive ESLint setup. No project ESLint configuration was completed; lint validation remains pending.
 - Automated tests: No project test files or test script are present.
-- Repository: This directory is not currently a Git repository, so branch and worktree status could not be verified.
+- Repository: This directory is the `Dibo-Ruwa/drone` Git repository on `main`, tracking `origin/main`. The security-hardening changes listed above are currently uncommitted.
 
 ## Known Gaps and Risks
 
@@ -133,7 +137,7 @@ Last checked: 2026-11-28
 4. Add component/page tests for form and navigation behavior.
 5. Configure ESLint and replace the deprecated `next lint` script.
 6. Confirm the data-retention schedule and database/email processing locations.
-7. Decide whether the forms require anti-spam protection and rate limiting.
+7. Exercise rate limiting with controlled staging data; confirm the MongoDB TTL index is created and client-IP headers behave as expected on the deployed Vercel environment.
 8. Confirm the local and production ports.
 9. Obtain Nigerian legal review of the Privacy Policy and Terms of Service before public launch.
 10. Verify build while active development servers are stopped.
@@ -166,7 +170,7 @@ No further image request is currently pending.
 
 - [ ] Choose lead follow-up system: dashboard, CRM, or email workflow.
 - [x] Add submission notifications.
-- [ ] Add duplicate/rate-limit protection.
+- [x] Add honeypot and rate-limit protection to public submission APIs.
 - [ ] Add lead status and export support.
 - [ ] Define data-retention and consent behavior.
 
@@ -180,7 +184,7 @@ No further image request is currently pending.
 
 ### Phase 4 - Launch Readiness
 
-- [ ] Configure production environment variables.
+- [ ] Configure production environment variables, including `MONGO_URI`, `DB_NAME`, `ZEPTOMAIL_API_KEY`, `EMAIL_FROM`, and `LEAD_NOTIFICATION_TO`; set `RATE_LIMIT_SECRET` if a separate signing secret is desired.
 - [ ] Run end-to-end tests against production-like infrastructure.
 - [ ] Complete accessibility and mobile QA.
 - [ ] Complete SEO and analytics setup.

@@ -8,6 +8,7 @@ import {
   type OrganizationType,
 } from "@/lib/lead-types";
 import { sendEmail, type LeadEmailTemplate } from "@/lib/email/send-email";
+import { consumeSubmissionQuota } from "@/lib/submission-rate-limit";
 import { Lead } from "@/models/Lead";
 
 export const runtime = "nodejs";
@@ -58,6 +59,16 @@ export async function POST(request: Request) {
   }
 
   const data = payload;
+  if (
+    typeof data.companyWebsite === "string" &&
+    data.companyWebsite.trim()
+  ) {
+    return NextResponse.json(
+      { error: "We couldn't accept this submission." },
+      { status: 400 },
+    );
+  }
+
   const formTypeValue = data.formType;
   if (!isLeadFormType(formTypeValue)) {
     return NextResponse.json(
@@ -148,10 +159,20 @@ export async function POST(request: Request) {
   let lead;
   try {
     await connectToDatabase();
+    const quota = await consumeSubmissionQuota(request, "lead");
+    if (!quota.allowed) {
+      return NextResponse.json(
+        { error: "Too many submissions. Please wait before trying again." },
+        {
+          status: 429,
+          headers: { "Retry-After": String(quota.retryAfterSeconds) },
+        },
+      );
+    }
     lead = await Lead.create(submission);
   } catch (error) {
     const errorName = error instanceof Error ? error.name : "UnknownError";
-    console.error(`Lead submission could not be saved (${errorName}).`);
+    console.error(`Lead submission could not be processed (${errorName}).`);
     return NextResponse.json(
       {
         error:

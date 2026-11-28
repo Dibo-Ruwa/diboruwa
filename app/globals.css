@@ -2835,6 +2835,16 @@ h2 {
   text-underline-offset: 3px;
 }
 
+.form-trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 @media (max-width: 980px) {
   .audience-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

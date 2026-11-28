@@ -41,6 +41,7 @@ export default function LeadForm({ formType }: LeadFormProps) {
       service: String(formData.get("service") ?? ""),
       serviceLocation: String(formData.get("serviceLocation") ?? ""),
       message: String(formData.get("message") ?? ""),
+      companyWebsite: String(formData.get("companyWebsite") ?? ""),
     };
 
     try {
@@ -95,6 +96,16 @@ export default function LeadForm({ formType }: LeadFormProps) {
 
   return (
     <form className="lead-form" onSubmit={handleSubmit}>
+      <div aria-hidden="true" className="form-trap">
+        <label htmlFor={`${formType}-company-website`}>Website</label>
+        <input
+          autoComplete="off"
+          id={`${formType}-company-website`}
+          name="companyWebsite"
+          tabIndex={-1}
+          type="text"
+        />
+      </div>
       <div className="form-grid">
         <FormField id={`${formType}-name`} label="Full name" required>
           <input
